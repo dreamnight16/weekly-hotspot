@@ -1,74 +1,144 @@
 **语言 / Language:** [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md)
 
-# 格物（Dianalyze）— 辩证周报
+# 格物（Dianalyze）— 每周热点与证据分析
 
-[![Tests](https://img.shields.io/badge/tests-70%20unit%20%2B%209%20integration-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
-[![Coverage](https://img.shields.io/badge/coverage-82%25-brightgreen)](https://github.com/dreamnight16/weekly-hotspot/actions)
+[![Tests](https://img.shields.io/badge/tests-pytest-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org/)
 
-每周热点素材收集与可选分析工具。无模型时仍可抓取或读取缓存，并输出带来源的 JSON + Markdown 素材报告；配置模型后再运行现有的五阶段分析、证据验证和情景梳理。
+收集每周热点素材，在分析之前建立证据档案，可以选择运行五阶段辩证/经验分析流水线。只走证据路径时，不需要模型即可从抓取或缓存的来源生成 JSON 和 Markdown；启用分析后，断言会被分类并评估风险，审阅结论会真正作用到文本，最后由确定性发布门禁决定结果能否发布。
 
 ## 架构
 
 ```
-微博 / 知乎 / Hacker News（实时抓取）
-  ↓ 获取热点话题 + 去重
-[Phase 0] 抓取 & 缓存
-  ↓ 抓取全失败时回退缓存
-[Phase 1] 可选相关性筛选
-  ↓ 排除娱乐八卦 / 政治敏感内容
-[Phase 2] 可选评分筛选
-  ↓ 事件影响 × 信息增量 → 前 8 个
-[Phase 3] 可选逐事件梳理（并行 3 线程）
-  ↓ DuckDuckGo + Bing 搜索 → 时间线 + 证据 + 关系
-[Phase 4] 跨事件综合梳理
-  ↓ 主题 + 趋势 + 矛盾运动
-输出 → JSON + Markdown 文章 → Blog-mizuki 仓库
+微博 / 知乎 / Hacker News
+  ↓ Phase 0：抓取 + 去重 + 缓存回退
+  ↓ Phase 0.5：证据建档（来源、片段、断言）
+  ↓ Phase 1-5：辩证分析 + 经验检验（可选模型）
+  ↓ 断言分类 → 修订（KEEP / QUALIFY / REWRITE / REMOVE）
+  ↓ 发布门禁：ALLOW / DEGRADE / BLOCK
+输出 → JSON + Markdown → Blog-mizuki；每周数据 → Astro 站点
 ```
 
 ## 项目结构
 
 ```
-weekly-cli/          # Python CLI 流水线
-  main.py            # 编排器：5 阶段流水线驱动
-  config.py           # 环境变量配置 + 路径安全校验
-  schema.py           # Pydantic v2 数据模型（14 个模型）
-  censor.py           # Phase 1：政审过滤
-  scorer.py           # Phase 2：评分筛选
-  analyzer.py         # Phase 3：逐事件深度梳理
-  search.py           # 并行 DDG + Bing 搜索 + 去重
-  synthesizer.py      # Phase 4：跨事件综合梳理
-  article.py          # Markdown 文章生成器
-  cache.py            # 抓取缓存回退
-  test_*.py           # 单元测试 & 集成测试（80%+ 覆盖率）
-prompts/              # 外部化 LLM 提示词模板
+weekly-cli/              # Python CLI 流水线
+  main.py                # 编排器，Phase 0-5 以及 Phase 0.5 证据建档
+  config.py              # 环境变量配置 + 路径安全校验
+  schema.py              # Pydantic v2 模型（来源、断言、周报）
+  merger.py              # 合并辩证与经验阶段的输出
+  quality.py             # 发布门禁、引用存在性、引用支持校验
+  search.py              # DuckDuckGo + Bing 搜索与去重
+
+  scraper/               # 热点抓取与缓存回退
+  evidence/              # 事实层，先于分析运行
+    sources.py           #   来源记录、页面抓取、转载识别
+    claims.py            #   断言分类、风险评级、模糊限定
+    collector.py         #   查询扩展、检索、档案组装
+    store.py             #   按内容指纹缓存的档案
+    citation.py          #   确定性的断言—来源支持校验
+  dialectical/           # grasping、contradiction、unfolding、positioning、practice
+  empirical/             # verifier、adversary、causal、connections、quantitative、scenarios
+  narrative/             # 文章生成与修订应用
+  tracking/events.py     # 稳定事件 ID、聚类、跨周修订
+  evaluation/
+    runner.py            #   回放集（66 例，CI 门禁）
+    holdout.py           #   引用留出集 + 泄漏检查
+    metrics.py           #   回放指标
+    cases/               #   从历史周报产出中抽取的回放案例
+    holdout/             #   W21-W29 的独立引用案例
+  prompts/               # 外部化 LLM 提示词模板
+  tests/                 # 单元与集成测试
+  test_config.py test_main.py test_search.py
+
+web/                     # Astro 静态站点
+  src/pages/             #   周列表、周详情、方法页
+  src/components/        #   .astro 组件
+  src/data/weekly/       #   站点读取的每周 JSON
+  src/lib/weeks.ts       #   数据加载与类型
+```
+
+### 证据链
+
+检索发生在分析之前，每条关键断言都带有类型、核验状态和证据 ID。对动机的推断只能作为假设发布；审阅结论会作用到正文，而不只是打印在报告里。发布门禁会阻断悬空引用和残留的高风险断言，并在引用不能支持断言时降级输出。详见 [docs/dianalyze-v3-evidence-layer.md](docs/dianalyze-v3-evidence-layer.md)。
+
+## 评测
+
+两套样本分开维护，都不是真实世界基准：
+
+- **回放集**：66 个固定案例，来自历史周报产出（62 个种子案例、4 个构造案例），用于防止规则回归，不用来估计新主题上的准确率。
+- **引用留出集**：37 个来自 W21-W29 的案例，未参与回放规则调参。每条由一名标注者对照被引来源标为 `support`、`insufficient` 或 `refute`。
+
+当前结果：
+
+| 指标 | 数值 |
+|---|---|
+| 回放：无依据事实断言率 | 0.939 |
+| 回放：错误动机归因率 | 0.000 |
+| 回放：高风险断言证据覆盖率 | n/a（66 例修订后均无高风险断言） |
+| 回放：严重错误拦截率 | 0.727 |
+| 回放：有效分析保留率 | 0.979 |
+| 留出：引用支持精确率 | 0.808（21 / 预测支持 26） |
+| 留出：引用支持召回率 | 0.913（21 / 金标支持 23） |
+| 留出：F1 / 准确率 | 0.857 / 0.811 |
+| 留出：反驳识别 | 1 / 4 |
+
+覆盖率返回 `n/a` 而不是 1.0 是刻意设计：空的高风险集合不能证明分析有据。留出集规模小且只有单人标注；检查器是词法级的（字符二元组重合，加数字与否定校验），会漏掉改写，也会被转述动词误导。7 条错误案例列在 [docs/evaluation-protocol.md](docs/evaluation-protocol.md)。
 
 ## 使用
 
-### 手动执行
+### 手动运行
 
 ```bash
 # 可选：启用分析阶段
 export DEEPSEEK_API_KEY=sk-your-key
 export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
-cd weekly-cli && pip install -r requirements.txt && python main.py
+
+python -m pip install -r weekly-cli/requirements.txt
+cd weekly-cli && python main.py
 ```
 
-### 自动执行（GitHub Actions）
+只走证据路径不需要 `DEEPSEEK_API_KEY`；模型分析还需要 `weekly-cli/requirements-llm.txt`。
 
-每周一 00:00 UTC 自动运行，结果推送到 Blog-mizuki repo。
+### 站点
 
-可选的 GitHub Secrets：
-- `DEEPSEEK_API_KEY` — 启用分析；素材收集和证据报告不需要此密钥
-- `pip install -r requirements-llm.txt` — 可选的模型分析依赖
-- `BLOG_PAT` — 对 Blog-mizuki repo 有写权限的 Personal Access Token
+```bash
+cd web
+npm install
+npm run build
+npm run dev
+```
+
+### 测试与评测
+
+```bash
+python -m pytest -q
+
+# 回放集；案例违反规则时退出码非零
+python weekly-cli/evaluation/runner.py
+
+# 引用留出集；与回放集发生泄漏时退出码非零
+python weekly-cli/evaluation/holdout.py
+```
+
+### 自动运行
+
+`.github/workflows/weekly-analysis.yml` 每周运行，把结果写入 Blog-mizuki。可选 GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。
 
 ## 技术栈
 
-- **可选分析**: DeepSeek API (deepseek-chat)
-- **后端**: Python 3 + Pydantic；模型分析才需要 OpenAI SDK
-- **前端**: Astro 4 + React 18 + TypeScript + Tailwind CSS
-- **可视化**: react-force-graph-2d (D3-force)
+- **核心**：Python 3.11+、Pydantic v2、httpx、ddgs、固定提交的 chinese-scraper-utils
+- **可选分析**：通过 OpenAI SDK 调用 DeepSeek API（`deepseek-chat`）
+- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、静态 `.astro` 组件；无客户端框架
+- **存储**：仓库内 JSON 文件；无数据库
+
+## 限制
+
+- 引用检查器是确定性的词法校验，不证明语义蕴含，不能当作事实核查系统。
+- 留出集只测引用支持，不测检索覆盖、断言抽取完整性和生成文本质量。
+- 66 例回放集是调参材料，其指标描述规则在已知产出上的行为，不代表新主题上的表现。
+- 留出集只有 37 例、单人标注，精确率与召回率的不确定性较大；反驳识别偏弱。
+- 模型分析需要 API Key。测试不调用在线模型或付费 API。
 
 ## 相关项目
 

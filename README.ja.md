@@ -1,49 +1,91 @@
 **言語 / Language:** [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md)
 
-# 格物（Dianalyze）— 弁証法的週次分析
+# 格物（Dianalyze）— 週次ホットスポットと証拠分析
 
-[![Tests](https://img.shields.io/badge/tests-70%20unit%20%2B%209%20integration-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
-[![Coverage](https://img.shields.io/badge/coverage-82%25-brightgreen)](https://github.com/dreamnight16/weekly-hotspot/actions)
+[![Tests](https://img.shields.io/badge/tests-pytest-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org/)
 
-毎週のホットスポット素材を収集し、必要に応じて分析するツールです。モデルがなくても取得またはキャッシュの読み込みと、出典付き JSON + Markdown レポートの出力ができます。モデルを設定した場合は、既存の分析、証拠確認、シナリオ整理を追加します。
+週次のホットスポット素材を収集し、分析の前に証拠ドシエを構築します。必要に応じて五段階の弁証法・実証パイプラインを実行できます。証拠のみの経路では、モデルなしで取得済みまたはキャッシュ済みの情報源から JSON と Markdown を生成します。分析を有効にすると、主張を分類してリスクを評価し、レビュー結果を本文に反映し、最後に決定的な公開ゲートが公開可否を判定します。
 
 ## アーキテクチャ
 
 ```
-Weibo / Zhihu / Hacker News（リアルタイムスクレイピング）
-  ↓ ホットトピック取得 + 重複排除
-[Phase 0] スクレイピング & キャッシュ
-  ↓ 全ソース失敗時はキャッシュにフォールバック
-[Phase 1] 思想審査フィルタリング（MLM 関連性）
-  ↓ エンタメ / 政治的にセンシティブな内容を除外
-[Phase 2] 任意のスコアリング選別
-  ↓ イベント影響度 × 情報付加価値 → 上位 8 件
-[Phase 3] イベントごとの深掘り分析（並列 3 スレッド）
-  ↓ DuckDuckGo + Bing 検索 → タイムライン + 証拠 + 関係
-[Phase 4] イベント間の総合整理
-  ↓ テーマ + トレンド + 矛盾の運動
-出力 → JSON + Markdown 記事 → Blog-mizuki リポジトリ
+Weibo / Zhihu / Hacker News
+  ↓ Phase 0：取得 + 重複排除 + キャッシュフォールバック
+  ↓ Phase 0.5：証拠ドシエ（情報源、スニペット、主張）
+  ↓ Phase 1-5：弁証法分析 + 実証チェック（任意のモデル）
+  ↓ 主張の分類 → 修正（KEEP / QUALIFY / REWRITE / REMOVE）
+  ↓ 公開ゲート：ALLOW / DEGRADE / BLOCK
+出力 → JSON + Markdown → Blog-mizuki；週次データ → Astro サイト
 ```
 
 ## プロジェクト構成
 
 ```
-weekly-cli/          # Python CLI パイプライン
-  main.py            # オーケストレーター：5 フェーズパイプライン
-  config.py           # 環境変数設定 + パスセーフティ
-  schema.py           # Pydantic v2 データモデル（14 モデル）
-  censor.py           # Phase 1：思想審査フィルタリング
-  scorer.py           # Phase 2：スコアリング選別
-  analyzer.py         # Phase 3：イベントごとの深掘り分析
-  search.py           # 並列 DDG + Bing 検索 + 重複排除
-  synthesizer.py      # Phase 4：イベント間総合整理
-  article.py          # Markdown 記事生成
-  cache.py            # スクレイピングキャッシュ
-  test_*.py           # 単体テスト & 統合テスト（80%+ カバレッジ）
-prompts/              # 外部化 LLM プロンプトテンプレート
+weekly-cli/              # Python CLI パイプライン
+  main.py                # オーケストレーター、Phase 0-5 と Phase 0.5 証拠構築
+  config.py              # 環境変数設定 + パス安全性
+  schema.py              # Pydantic v2 モデル（情報源、主張、週報）
+  merger.py              # 弁証法と実証フェーズの出力を統合
+  quality.py             # 公開ゲート、引用の存在確認、引用支持チェック
+  search.py              # DuckDuckGo + Bing 検索と重複排除
 
-## 使用方法
+  scraper/               # ホットトピック取得とキャッシュフォールバック
+  evidence/              # 事実層。分析より前に実行
+    sources.py           #   情報源レコード、ページ取得、転載検出
+    claims.py            #   主張の分類、リスク評価、ヘッジ
+    collector.py         #   クエリ拡張、検索、ドシエ組み立て
+    store.py             #   内容フィンガープリント別のドシエキャッシュ
+    citation.py          #   決定的な主張—情報源の支持チェック
+  dialectical/           # grasping、contradiction、unfolding、positioning、practice
+  empirical/             # verifier、adversary、causal、connections、quantitative、scenarios
+  narrative/             # 記事生成と修正の適用
+  tracking/events.py     # 安定したイベント ID、クラスタリング、週をまたぐ修正
+  evaluation/
+    runner.py            #   リプレイセット（66 例、CI ゲート）
+    holdout.py           #   引用ホールドアウトセット + リーク検査
+    metrics.py           #   リプレイ指標
+    cases/               #   過去の週報出力から抽出したリプレイ事例
+    holdout/             #   W21-W29 の独立した引用事例
+  prompts/               # 外部化した LLM プロンプトテンプレート
+  tests/                 # 単体・統合テスト
+  test_config.py test_main.py test_search.py
+
+web/                     # Astro 静的サイト
+  src/pages/             #   週一覧、週詳細、方法ページ
+  src/components/        #   .astro コンポーネント
+  src/data/weekly/       #   サイトが読む週次 JSON
+  src/lib/weeks.ts       #   データ読み込みと型
+```
+
+### 証拠チェーン
+
+検索は分析より前に実行され、主要な主張には種類、検証状態、証拠 ID が付きます。意図についての推論は仮説としてのみ公開できます。レビュー結果はレポートに表示するだけでなく本文に適用されます。公開ゲートは 参照切れと残留する高リスク主張を阻止し、引用が主張を支持しない場合は出力を降格します。詳細は [docs/dianalyze-v3-evidence-layer.md](docs/dianalyze-v3-evidence-layer.md) を参照してください。
+
+## 評価
+
+二つのセットは分離して維持しており、どちらも実世界のベンチマークではありません。
+
+- **リプレイセット**：過去の週報出力から抽出した固定 66 事例（seed 62、構築 4）。ルールの回帰を防ぐためのもので、新しい話題での精度推定には使いません。
+- **引用ホールドアウトセット**：W21-W29 の 37 事例。リプレイのルール調整には使っていません。各事例を一人のアノテータが引用した情報源と照合し、`support`、`insufficient`、`refute` のいずれかにラベル付けしました。
+
+現在の結果：
+
+| 指標 | 値 |
+|---|---|
+| リプレイ：根拠なし事実主張率 | 0.939 |
+| リプレイ：誤った動機帰属率 | 0.000 |
+| リプレイ：高リスク主張の証拠カバレッジ | n/a（66 例すべて修正後に高リスク主張なし） |
+| リプレイ：重大エラー阻止率 | 0.727 |
+| リプレイ：有効分析の保持率 | 0.979 |
+| ホールドアウト：引用支持の適合率 | 0.808（21 / 支持と予測 26） |
+| ホールドアウト：引用支持の再現率 | 0.913（21 / 正解 support 23） |
+| ホールドアウト：F1 / 正解率 | 0.857 / 0.811 |
+| ホールドアウト：反駁の検出 | 1 / 4 |
+
+カバレッジが 1.0 ではなく `n/a` を返すのは意図的です。高リスク集合が空であることは、分析に根拠がある証明にはなりません。ホールドアウトは小規模で単一アノテータです。チェッカーは字句的（文字バイグラムの重なりに数値と否定の検査を加える）で、言い換えを見逃し、伝聞動詞に影響されます。7 件の誤りは [docs/evaluation-protocol.md](docs/evaluation-protocol.md) に記載しています。
+
+## 使い方
 
 ### 手動実行
 
@@ -51,35 +93,63 @@ prompts/              # 外部化 LLM プロンプトテンプレート
 # 任意：分析フェーズを有効にする
 export DEEPSEEK_API_KEY=sk-your-key
 export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
-cd weekly-cli && pip install -r requirements.txt && python main.py
+
+python -m pip install -r weekly-cli/requirements.txt
+cd weekly-cli && python main.py
 ```
 
-### 自動実行（GitHub Actions）
+証拠のみの経路には `DEEPSEEK_API_KEY` は不要です。モデル分析には `weekly-cli/requirements-llm.txt` も必要です。
 
-毎週月曜 00:00 UTC に自動実行され、結果が Blog-mizuki リポジトリにプッシュされます。
+### サイト
 
-任意の GitHub Secrets：
-- `DEEPSEEK_API_KEY` — 分析を有効にする。素材収集と証拠レポートには不要
-- `pip install -r requirements-llm.txt` — モデル分析用のオプション依存関係
-- `BLOG_PAT` — Blog-mizuki リポジトリへの書き込み権限を持つ Personal Access Token
+```bash
+cd web
+npm install
+npm run build
+npm run dev
+```
+
+### テストと評価
+
+```bash
+python -m pytest -q
+
+# リプレイセット。事例がルールに違反すると終了コード非ゼロ
+python weekly-cli/evaluation/runner.py
+
+# 引用ホールドアウト。リプレイセットとのリークがあると終了コード非ゼロ
+python weekly-cli/evaluation/holdout.py
+```
+
+### 自動実行
+
+`.github/workflows/weekly-analysis.yml` が毎週実行され、結果を Blog-mizuki に書き込みます。任意の GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。
 
 ## 技術スタック
 
-- **任意の分析**: DeepSeek API (deepseek-chat)
-- **バックエンド**: Python 3 + Pydantic。モデル分析時のみ OpenAI SDK が必要
-- **フロントエンド**: Astro 4 + React 18 + TypeScript + Tailwind CSS
-- **可視化**: react-force-graph-2d (D3-force)
+- **コア**：Python 3.11+、Pydantic v2、httpx、ddgs、コミット固定の chinese-scraper-utils
+- **任意の分析**：OpenAI SDK 経由の DeepSeek API（`deepseek-chat`）
+- **フロントエンド**：Astro ^7.3.7、TypeScript ^7.0.2、静的 `.astro` コンポーネント。クライアント側フレームワークなし
+- **保存**：リポジトリ内の JSON ファイル。データベースなし
+
+## 制約
+
+- 引用チェッカーは決定的な字句検査であり、意味的含意を証明しません。ファクトチェックシステムとして扱えません。
+- ホールドアウトは引用支持のみを測ります。検索カバレッジ、主張抽出の完全性、生成文の品質は測りません。
+- 66 例のリプレイセットは調整済みの材料です。指標は既知の出力に対するルールの挙動を示すもので、未知の話題での性能ではありません。
+- ホールドアウトは 37 例、単一アノテータです。適合率と再現率の不確実性は大きく、反駁の検出は弱いままです。
+- モデル分析には API キーが必要です。テストはオンラインモデルや有料 API を呼びません。
 
 ## 関連プロジェクト
 
-- [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — 本プロジェクトで使用する汎用ユーティリティライブラリ
-- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 毎週のレポートは dreamnight.net.cn で公開
+- [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — 本プロジェクトが使う共通ユーティリティ
+- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 週次レポートは dreamnight.net.cn で公開
 
 ---
 
 <div align="center">
 
-**Language / 語言 / 言語**
+**Language / 语言 / 言語**
 
 [**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**繁體中文**](README.zh-Hant.md) | [**日本語**](README.ja.md)
 

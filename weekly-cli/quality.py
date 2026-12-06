@@ -273,7 +273,33 @@ def publication_gate(
                 f"{getattr(claim, 'statement', '')[:40]}"
             )
 
-    # 4. Evidence sufficiency across the selected events.
+    # 4. Citations that resolve but do not support the sentence they are on.
+    #    Downgrade rather than block: the checker is lexical and can be wrong,
+    #    so a mismatch should send the issue to review, not kill it.
+    sources = [
+        source
+        for dossier in dossier_list
+        for source in (getattr(dossier, "sources", []) or [])
+    ]
+    if sources:
+        from evidence.citation import (
+            CONTRADICTED,
+            UNSUPPORTED,
+            check_claim_citation,
+        )
+
+        for claim in claim_list:
+            if not getattr(claim, "evidenceIds", None):
+                continue
+            check = check_claim_citation(claim, sources)
+            if check.status in (UNSUPPORTED, CONTRADICTED):
+                degraded.append(
+                    f"{getattr(claim, 'claimId', '?')} 引用未支持断言"
+                    f"（{check.status}）："
+                    f"{getattr(claim, 'statement', '')[:40]}"
+                )
+
+    # 5. Evidence sufficiency across the selected events.
     statuses = [assess_evidence(d) for d in dossier_list]
     absent = sum(1 for status, _ in statuses if status == "absent")
     thin = sum(1 for status, _ in statuses if status == "thin")

@@ -108,6 +108,7 @@ def run_case(case: dict) -> dict:
         for c in detected
         if c.publicationDecision in ("REMOVE", "REWRITE", "QUALIFY")
     )
+    coverage = evidence_coverage(after_claims)
 
     return {
         "caseId": case_id,
@@ -121,7 +122,7 @@ def run_case(case: dict) -> dict:
         "unfounded_attribution_rate": round(
             unfounded_attribution_rate(after_claims), 4
         ),
-        "evidence_coverage": round(evidence_coverage(after_claims), 4),
+        "evidence_coverage": round(coverage, 4) if coverage is not None else None,
         "interception_rate": round(interception_rate(len(detected), intercepted), 4),
         "analysis_retention": round(
             analysis_retention(
@@ -161,18 +162,27 @@ def main() -> int:
     return 0
 
 
+def _format_rate(value: float | None) -> str:
+    return "n/a" if value is None else f"{value:.3f}"
+
+
 def format_report(report: dict) -> str:
     """Render the report as readable text for CI logs."""
     lines = [
-        "格物 内容回归评测",
+        "格物 内容回归评测（内部回放集，非真实世界评测）",
         f"案例数: {report.get('cases', 0)}",
         "",
-        f"无依据事实断言率   {report.get('unsupported_fact_rate', 0):.3f}",
-        f"错误动机归因率     {report.get('unfounded_attribution_rate', 0):.3f}",
-        f"关键断言证据覆盖率 {report.get('evidence_coverage', 0):.3f}",
-        f"严重错误拦截率     {report.get('interception_rate', 0):.3f}",
-        f"有效分析保留率     {report.get('analysis_retention', 0):.3f}",
+        f"无依据事实断言率   {_format_rate(report.get('unsupported_fact_rate'))}",
+        f"错误动机归因率     {_format_rate(report.get('unfounded_attribution_rate'))}",
+        f"关键断言证据覆盖率 {_format_rate(report.get('evidence_coverage'))}",
+        f"严重错误拦截率     {_format_rate(report.get('interception_rate'))}",
+        f"有效分析保留率     {_format_rate(report.get('analysis_retention'))}",
     ]
+    coverage_na = report.get("evidence_coverage_na", 0)
+    if coverage_na:
+        lines.append(
+            f"  （{coverage_na} 个案例无高风险断言，覆盖率记 n/a，未计入均值）"
+        )
     failed = report.get("failed_cases") or []
     if failed:
         lines.append("")

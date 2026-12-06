@@ -1,47 +1,89 @@
 **語言 / Language:** [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md)
 
-# 格物（Dianalyze）— 辯證週報
+# 格物（Dianalyze）— 每週熱點與證據分析
 
-[![Tests](https://img.shields.io/badge/tests-70%20unit%20%2B%209%20integration-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
-[![Coverage](https://img.shields.io/badge/coverage-82%25-brightgreen)](https://github.com/dreamnight16/weekly-hotspot/actions)
+[![Tests](https://img.shields.io/badge/tests-pytest-green)](https://github.com/dreamnight16/weekly-hotspot/actions)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](https://www.python.org/)
 
-每週熱點素材收集與可選分析工具。沒有模型時仍可抓取或讀取快取，輸出帶來源的 JSON + Markdown 素材報告；設定模型後再執行現有的分析、證據驗證和情境梳理。
+收集每週熱點素材，在分析之前建立證據檔案，可選擇執行五階段辯證／經驗分析流程。只走證據路徑時，不需要模型即可從抓取或快取的來源產生 JSON 與 Markdown；啟用分析後，斷言會被分類並評估風險，審閱結論會實際套用到文本，最後由確定性的發布閘門決定結果能否發布。
 
 ## 架構
 
 ```
-微博 / 知乎 / Hacker News（即時抓取）
-  ↓ 獲取熱點話題 + 去重
-[Phase 0] 抓取 & 快取
-  ↓ 抓取全失敗時回退快取
-[Phase 1] 政審過濾（MLM 相關性）
-  ↓ 排除娛樂八卦 / 政治敏感內容
-[Phase 2] 可選評分篩選
-  ↓ 事件影響 × 資訊增量 → 前 8 個
-[Phase 3] 逐事件深度梳理（並行 3 執行緒）
-  ↓ DuckDuckGo + Bing 搜尋 → 時間線 + 證據 + 關係
-[Phase 4] 跨事件綜合梳理
-  ↓ 主題 + 趨勢 + 矛盾運動
-輸出 → JSON + Markdown 文章 → Blog-mizuki 倉庫
+微博 / 知乎 / Hacker News
+  ↓ Phase 0：抓取 + 去重 + 快取回退
+  ↓ Phase 0.5：證據建檔（來源、片段、斷言）
+  ↓ Phase 1-5：辯證分析 + 經驗檢驗（可選模型）
+  ↓ 斷言分類 → 修訂（KEEP / QUALIFY / REWRITE / REMOVE）
+  ↓ 發布閘門：ALLOW / DEGRADE / BLOCK
+輸出 → JSON + Markdown → Blog-mizuki；每週資料 → Astro 網站
 ```
 
 ## 專案結構
 
 ```
-weekly-cli/          # Python CLI 流水線
-  main.py            # 編排器：5 階段流水線驅動
-  config.py           # 環境變數配置 + 路徑安全校驗
-  schema.py           # Pydantic v2 資料模型（14 個模型）
-  censor.py           # Phase 1：政審過濾
-  scorer.py           # Phase 2：評分篩選
-  analyzer.py         # Phase 3：逐事件深度梳理
-  search.py           # 並行 DDG + Bing 搜尋 + 去重
-  synthesizer.py      # Phase 4：跨事件綜合梳理
-  article.py          # Markdown 文章生成器
-  cache.py            # 抓取快取回退
-  test_*.py           # 單元測試 & 整合測試（80%+ 覆蓋率）
-prompts/              # 外部化 LLM 提示詞模板
+weekly-cli/              # Python CLI 流程
+  main.py                # 編排器，Phase 0-5 以及 Phase 0.5 證據建檔
+  config.py              # 環境變數設定 + 路徑安全檢查
+  schema.py              # Pydantic v2 模型（來源、斷言、週報）
+  merger.py              # 合併辯證與經驗階段的輸出
+  quality.py             # 發布閘門、引用存在性、引用支持檢查
+  search.py              # DuckDuckGo + Bing 搜尋與去重
+
+  scraper/               # 熱點抓取與快取回退
+  evidence/              # 事實層，先於分析執行
+    sources.py           #   來源記錄、頁面抓取、轉載辨識
+    claims.py            #   斷言分類、風險評級、模糊限定
+    collector.py         #   查詢擴展、檢索、檔案組裝
+    store.py             #   依內容指紋快取的檔案
+    citation.py          #   確定性的斷言—來源支持檢查
+  dialectical/           # grasping、contradiction、unfolding、positioning、practice
+  empirical/             # verifier、adversary、causal、connections、quantitative、scenarios
+  narrative/             # 文章生成與修訂套用
+  tracking/events.py     # 穩定事件 ID、聚類、跨週修訂
+  evaluation/
+    runner.py            #   回放集（66 例，CI 閘門）
+    holdout.py           #   引用留出集 + 洩漏檢查
+    metrics.py           #   回放指標
+    cases/               #   從歷史週報產出抽取的回放案例
+    holdout/             #   W21-W29 的獨立引用案例
+  prompts/               # 外部化 LLM 提示詞範本
+  tests/                 # 單元與整合測試
+  test_config.py test_main.py test_search.py
+
+web/                     # Astro 靜態網站
+  src/pages/             #   週列表、週詳情、方法頁
+  src/components/        #   .astro 元件
+  src/data/weekly/       #   網站讀取的每週 JSON
+  src/lib/weeks.ts       #   資料載入與型別
+```
+
+### 證據鏈
+
+檢索發生在分析之前，每條關鍵斷言都帶有類型、核驗狀態與證據 ID。對動機的推斷只能作為假設發布；審閱結論會套用到正文，而不只是列印在報告裡。發布閘門會阻擋懸空引用與殘留的高風險斷言，並在引用無法支持斷言時降級輸出。詳見 [docs/dianalyze-v3-evidence-layer.md](docs/dianalyze-v3-evidence-layer.md)。
+
+## 評測
+
+兩套樣本分開維護，都不是真實世界基準：
+
+- **回放集**：66 個固定案例，來自歷史週報產出（62 個種子案例、4 個建構案例），用於防止規則回歸，不用來估計新主題上的準確率。
+- **引用留出集**：37 個來自 W21-W29 的案例，未參與回放規則調參。每條由一名標註者對照被引來源標為 `support`、`insufficient` 或 `refute`。
+
+目前結果：
+
+| 指標 | 數值 |
+|---|---|
+| 回放：無依據事實斷言率 | 0.939 |
+| 回放：錯誤動機歸因率 | 0.000 |
+| 回放：高風險斷言證據覆蓋率 | n/a（66 例修訂後均無高風險斷言） |
+| 回放：嚴重錯誤攔截率 | 0.727 |
+| 回放：有效分析保留率 | 0.979 |
+| 留出：引用支持精確率 | 0.808（21 / 預測支持 26） |
+| 留出：引用支持召回率 | 0.913（21 / 金標支持 23） |
+| 留出：F1 / 準確率 | 0.857 / 0.811 |
+| 留出：反駁辨識 | 1 / 4 |
+
+覆蓋率回傳 `n/a` 而非 1.0 是刻意設計：空的高風險集合不能證明分析有據。留出集規模小且只有單人標註；檢查器是詞法層級的（字元二元組重合，加上數字與否定檢查），會漏掉改寫，也會被轉述動詞誤導。7 條錯誤案例列在 [docs/evaluation-protocol.md](docs/evaluation-protocol.md)。
 
 ## 使用
 
@@ -51,35 +93,63 @@ prompts/              # 外部化 LLM 提示詞模板
 # 可選：啟用分析階段
 export DEEPSEEK_API_KEY=sk-your-key
 export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
-cd weekly-cli && pip install -r requirements.txt && python main.py
+
+python -m pip install -r weekly-cli/requirements.txt
+cd weekly-cli && python main.py
 ```
 
-### 自動執行（GitHub Actions）
+只走證據路徑不需要 `DEEPSEEK_API_KEY`；模型分析還需要 `weekly-cli/requirements-llm.txt`。
 
-每週一 00:00 UTC 自動執行，結果推送到 Blog-mizuki repo。
+### 網站
 
-可選的 GitHub Secrets：
-- `DEEPSEEK_API_KEY` — 啟用分析；素材收集和證據報告不需要此金鑰
-- `pip install -r requirements-llm.txt` — 可選的模型分析依賴
-- `BLOG_PAT` — 對 Blog-mizuki repo 有寫入權限的 Personal Access Token
+```bash
+cd web
+npm install
+npm run build
+npm run dev
+```
+
+### 測試與評測
+
+```bash
+python -m pytest -q
+
+# 回放集；案例違反規則時退出碼非零
+python weekly-cli/evaluation/runner.py
+
+# 引用留出集；與回放集發生洩漏時退出碼非零
+python weekly-cli/evaluation/holdout.py
+```
+
+### 自動執行
+
+`.github/workflows/weekly-analysis.yml` 每週執行，把結果寫入 Blog-mizuki。可選 GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。
 
 ## 技術棧
 
-- **可選分析**: DeepSeek API (deepseek-chat)
-- **後端**: Python 3 + Pydantic；模型分析才需要 OpenAI SDK
-- **前端**: Astro 4 + React 18 + TypeScript + Tailwind CSS
-- **視覺化**: react-force-graph-2d (D3-force)
+- **核心**：Python 3.11+、Pydantic v2、httpx、ddgs、固定提交的 chinese-scraper-utils
+- **可選分析**：透過 OpenAI SDK 呼叫 DeepSeek API（`deepseek-chat`）
+- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、靜態 `.astro` 元件；無客戶端框架
+- **儲存**：倉庫內 JSON 檔案；無資料庫
+
+## 限制
+
+- 引用檢查器是確定性的詞法檢查，不證明語意蘊含，不能當作事實查核系統。
+- 留出集只測引用支持，不測檢索覆蓋、斷言抽取完整性與生成文本品質。
+- 66 例回放集是調參材料，其指標描述規則在已知產出上的行為，不代表新主題上的表現。
+- 留出集只有 37 例、單人標註，精確率與召回率的不確定性較大；反駁辨識偏弱。
+- 模型分析需要 API Key。測試不呼叫線上模型或付費 API。
 
 ## 相關專案
 
 - [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — 本專案使用的通用工具庫
-- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 每週報告發佈在 dreamnight.net.cn
+- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 每週報告發布在 dreamnight.net.cn
 
 ---
 
 <div align="center">
 
-**Language / 語言 / 言語**
+**Language / 语言 / 言語**
 
 [**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**繁體中文**](README.zh-Hant.md) | [**日本語**](README.ja.md)
 

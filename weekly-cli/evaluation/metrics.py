@@ -52,11 +52,17 @@ def unfounded_attribution_rate(claims: Iterable) -> float:
     return _rate(len(asserted), len(motives))
 
 
-def evidence_coverage(claims: Iterable) -> float:
-    """Share of high-risk claims that cite at least one source."""
+def evidence_coverage(claims: Iterable) -> float | None:
+    """Share of high-risk claims that cite at least one source.
+
+    Returns None when there are no high-risk claims.  An empty risk set is not
+    evidence of grounding, and reporting it as 1.0 lets a case that produced no
+    claims pass the gate.  Callers that aggregate results must skip the None
+    values and report the count of cases they skipped.
+    """
     risky = [c for c in claims if getattr(c, "riskLevel", "") == "high"]
     if not risky:
-        return 1.0
+        return None
     covered = [c for c in risky if getattr(c, "evidenceIds", None)]
     return _rate(len(covered), len(risky))
 
@@ -91,8 +97,11 @@ def summarize(results: list[dict]) -> dict:
     )
     summary: dict = {"cases": len(results)}
     for key in keys:
-        values = [r[key] for r in results if key in r]
-        summary[key] = round(sum(values) / len(values), 4) if values else 0.0
+        present = [r[key] for r in results if key in r]
+        values = [v for v in present if v is not None]
+        summary[key] = round(sum(values) / len(values), 4) if values else None
+        if len(values) < len(present):
+            summary[f"{key}_na"] = len(present) - len(values)
     summary["failed_cases"] = [
         r["caseId"] for r in results if r.get("violations")
     ]

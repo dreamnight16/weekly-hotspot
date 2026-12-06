@@ -102,6 +102,32 @@ class TestPublicationGate:
         gate = publication_gate(dossiers=[_dossier(kind="REPUBLISHED")], claims=[])
         assert gate.decision == "DEGRADE"
 
+    def test_resolving_but_unsupported_citation_degrades(self):
+        dossier = EvidenceDossier(
+            eventId="e1",
+            title="事件",
+            sources=[
+                SourceRecord(
+                    sourceId="s1",
+                    kind="INDEPENDENT",
+                    content="极兔速递发布一季度运营数据，日均单量继续增长。",
+                )
+            ],
+        )
+        gate = publication_gate(
+            dossiers=[dossier],
+            claims=[
+                ClaimRecord(
+                    claimId="c1",
+                    type="FACT",
+                    statement="极兔速递被国家邮政局立案调查",
+                    evidenceIds=["s1"],
+                )
+            ],
+        )
+        assert gate.decision == "DEGRADE"
+        assert any("引用未支持断言" in reason for reason in gate.degradedClaims)
+
     def test_dangling_citation_blocks(self):
         gate = publication_gate(
             dossiers=[_dossier()],

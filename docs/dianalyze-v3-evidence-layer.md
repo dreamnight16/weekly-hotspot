@@ -101,18 +101,26 @@ Phase 6    发布门禁（ALLOW / DEGRADE / BLOCK）+ 由已验证断言驱动�
 - 判断变化写入 `revisionLog`，并在文章中以"必须说明为什么改变"的形式呈现，
   而不是静默覆盖历史文章。
 
-### `evaluation/` — 内容回归评测
+### `evaluation/` — 回放集与引用留出评测
 
-66 个案例，其中 62 个由 `seed_cases.py` 从历史周报的真实产出中抽取，
-4 个为针对性构造。指标：
+回放集 66 例，其中 62 个由 `seed_cases.py` 从历史周报的真实产出中抽取，
+4 个为针对性构造。它只用于规则回归，不用于估计真实世界准确率：
 
-| 指标 | 含义 |
-|---|---|
-| 无依据事实断言率 | FACT/ATTRIBUTED 中无来源支持的比例 |
-| 错误动机归因率 | 未加限定的动机归因占比（**当前 0.000**） |
-| 关键断言证据覆盖率 | 高风险断言中至少有一个来源的比例 |
-| 严重错误拦截率 | 被检出并被改写的严重缺陷占比 |
-| 有效分析保留率 | 修订后保留的文本比例（**当前 0.998**，防过度保守） |
+| 指标 | 含义 | 当前值 |
+|---|---|---|
+| 无依据事实断言率 | FACT/ATTRIBUTED 中无来源支持的比例 | 0.939 |
+| 错误动机归因率 | 未加限定的动机归因占比 | 0.000 |
+| 关键断言证据覆盖率 | 高风险断言中带来源的比例；没有高风险断言时记 n/a | n/a（66 例均无高风险断言） |
+| 严重错误拦截率 | 被检出并被改写的严重缺陷占比 | 0.727 |
+| 有效分析保留率 | 修订后保留的文本比例（防过度保守） | 0.979 |
+
+覆盖率没有高风险断言时返回 `None` 并在报告中记 `n/a`。此前的 1.000 来自空集合
+兜底，是空洞值，不能当作证据充分的证明。
+
+引用留出集 37 例来自 W21-W29，用于估计"引用来源是否支持断言"：精确率 0.808、
+召回率 0.913、F1 0.857、准确率 0.811，反驳识别 1/4。样本为单人标注，词法检查器
+仍会把"未否认"和"4,000"这类写法判错。切分、标签规则、泄漏检查与错误清单见
+[evaluation-protocol.md](evaluation-protocol.md)。
 
 评测在 CI 中执行且不需要 API key：检索不参与评测，否则比较提示词版本时
 测到的会是搜索引擎的差异。
@@ -134,8 +142,9 @@ Phase 6    发布门禁（ALLOW / DEGRADE / BLOCK）+ 由已验证断言驱动�
 uv run python weekly-cli/main.py                    # 完整流水线
 uv run python weekly-cli/main.py --dry-run          # 不写文件，只报告费用与判定
 uv run python weekly-cli/main.py --max-page-fetches 0   # 只用检索摘要，不抓正文
-uv run python weekly-cli/evaluation/runner.py       # 内容回归评测（CI 门禁）
-uv run python weekly-cli/evaluation/seed_cases.py   # 从历史周报补充案例
+uv run python weekly-cli/evaluation/runner.py       # 回放集（CI 门禁）
+uv run python weekly-cli/evaluation/holdout.py      # 引用留出评测 + 泄漏检查
+uv run python weekly-cli/evaluation/seed_cases.py   # 从历史周报补充回放案例
 ```
 
 ## 六、兼容性

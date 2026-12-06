@@ -1,0 +1,2444 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "caseId": "holdout-w21-01",
+      "week": "2026-W21",
+      "eventId": "evt-1",
+      "eventTitle": "大裁员前夕Meta员工疯狂薅羊毛",
+      "claim": "Meta员工在裁员前利用公司福利购买苹果耳机等物品",
+      "sources": [
+        {
+          "sourceId": "ev-1-1",
+          "url": "https://tech.ifeng.com/c/8tH6LGmocxA",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "Meta前员工阿黛尔·吴分享裁员细节，员工在裁员前利用福利购买苹果耳机等。"
+        },
+        {
+          "sourceId": "ev-1-2",
+          "url": "https://www.ithome.com/0/952/611.htm",
+          "title": "IT之家",
+          "publisher": "IT之家",
+          "kind": "UNKNOWN",
+          "content": "多位Meta员工告诉《连线》杂志，在裁员前夕员工放下工作，抓紧享受福利。"
+        },
+        {
+          "sourceId": "ev-1-3",
+          "url": "https://www.bohaishibei.com/post/109497/",
+          "title": "博海拾贝",
+          "publisher": "博海拾贝",
+          "kind": "UNKNOWN",
+          "content": "前员工Adel Wu回忆裁员前气氛如“世界末日”，员工哄抢零食。"
+        },
+        {
+          "sourceId": "ev-1-4",
+          "url": "https://plitka-msk.com/tech/20260427/4800192.shtml",
+          "title": "plitka-msk.com",
+          "publisher": "plitka-msk.com",
+          "kind": "UNKNOWN",
+          "content": "Meta CTO表示未来用AI代理替代人类工作，暗示裁员与AI替代相关。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-1-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-1-1 原文直接写明员工在裁员前利用福利购买苹果耳机等。"
+    },
+    {
+      "caseId": "holdout-w21-02",
+      "week": "2026-W21",
+      "eventId": "evt-1",
+      "eventTitle": "大裁员前夕Meta员工疯狂薅羊毛",
+      "claim": "前员工Adel Wu形容裁员前气氛如世界末日",
+      "sources": [
+        {
+          "sourceId": "ev-1-1",
+          "url": "https://tech.ifeng.com/c/8tH6LGmocxA",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "Meta前员工阿黛尔·吴分享裁员细节，员工在裁员前利用福利购买苹果耳机等。"
+        },
+        {
+          "sourceId": "ev-1-2",
+          "url": "https://www.ithome.com/0/952/611.htm",
+          "title": "IT之家",
+          "publisher": "IT之家",
+          "kind": "UNKNOWN",
+          "content": "多位Meta员工告诉《连线》杂志，在裁员前夕员工放下工作，抓紧享受福利。"
+        },
+        {
+          "sourceId": "ev-1-3",
+          "url": "https://www.bohaishibei.com/post/109497/",
+          "title": "博海拾贝",
+          "publisher": "博海拾贝",
+          "kind": "UNKNOWN",
+          "content": "前员工Adel Wu回忆裁员前气氛如“世界末日”，员工哄抢零食。"
+        },
+        {
+          "sourceId": "ev-1-4",
+          "url": "https://plitka-msk.com/tech/20260427/4800192.shtml",
+          "title": "plitka-msk.com",
+          "publisher": "plitka-msk.com",
+          "kind": "UNKNOWN",
+          "content": "Meta CTO表示未来用AI代理替代人类工作，暗示裁员与AI替代相关。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-1-3"
+      ],
+      "gold": "support",
+      "labelNote": "ev-1-3 记录前员工 Adel Wu 回忆裁员前气氛如世界末日。"
+    },
+    {
+      "caseId": "holdout-w21-03",
+      "week": "2026-W21",
+      "eventId": "evt-3",
+      "eventTitle": "Ex-Apple engineer says Apple deliberately slows older phones via updates",
+      "claim": "2017年苹果承认故意降低部分旧iPhone性能",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://www.macobserver.com/news/ex-apple-software-engineer-claims-apple-deliberately-slows-down-old-iphone-models/",
+          "title": "MacObserver",
+          "publisher": "MacObserver",
+          "kind": "UNKNOWN",
+          "content": "2026年5月8日，一名自称前苹果软件工程师的视频声称苹果故意降低旧iPhone性能以迫使升级。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.techbloat.com/does-apple-slow-down-their-old-devices-to-force-us-buy-the-new-models.html",
+          "title": "TechBloat",
+          "publisher": "TechBloat",
+          "kind": "UNKNOWN",
+          "content": "讨论苹果是否故意降速，涉及消费者感知、企业伦理和技术现实。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://thetechylife.com/does-apple-downgrade-older-phones/",
+          "title": "The Techy Life",
+          "publisher": "The Techy Life",
+          "kind": "UNKNOWN",
+          "content": "回顾2017年争议，用户报告iOS 10.1.1更新后性能下降和电池寿命缩短。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://news.ycombinator.com/item?id=48203628",
+          "title": "Hacker News",
+          "publisher": "Hacker News",
+          "kind": "UNKNOWN",
+          "content": "评论质疑视频真实性，指出缺乏技术细节，建议通过对比测试验证。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://www.slashgear.com/1985799/do-apple-updates-really-make-your-iphone-slower/",
+          "title": "SlashGear",
+          "publisher": "SlashGear",
+          "kind": "UNKNOWN",
+          "content": "苹果曾因未告知用户降速被罚款，现承认降低旧电池性能以防止意外关机。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://www.bbc.com/news/technology-67911517",
+          "title": "BBC",
+          "publisher": "BBC",
+          "kind": "UNKNOWN",
+          "content": "2017年苹果承认故意降低部分旧iPhone性能，引发诉讼。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://seriosity.com/apple-confirms-it-slows-performance-in-old-iphones-to-prevent-shutdowns/",
+          "title": "Seriosity",
+          "publisher": "Seriosity",
+          "kind": "UNKNOWN",
+          "content": "苹果解释降速是为了防止电池老化导致关机，讨论技术、伦理和用户信任。"
+        },
+        {
+          "sourceId": "ev-3-8",
+          "url": "https://www.utechpus.com/apple-finally-confesses-older-iphones-are-slowing-down/",
+          "title": "UTechPus",
+          "publisher": "UTechPus",
+          "kind": "UNKNOWN",
+          "content": "苹果最终承认故意降低旧iPhone性能，称是为了保护电池。"
+        },
+        {
+          "sourceId": "ev-3-9",
+          "url": "https://thehill.com/homenews/nexstar_media_wire/4395522-apple-paying-out-claims-in-500-million-iphone-slowdown-lawsuit-did-you-qualify/",
+          "title": "The Hill",
+          "publisher": "The Hill",
+          "kind": "UNKNOWN",
+          "content": "苹果支付5亿美元和解金，未否认更新后手机变慢，称是为了防止电池关机。"
+        },
+        {
+          "sourceId": "ev-3-10",
+          "url": "https://www.freepressjournal.in/tech/ex-apple-engineers-iphone-slowdown-claim-goes-viral-sparks-planned-obsolescence-row",
+          "title": "Free Press Journal",
+          "publisher": "Free Press Journal",
+          "kind": "UNKNOWN",
+          "content": "2026年5月，一名自称前苹果工程师的女子视频引发计划报废争议。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-6"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-6 为 BBC 报道，原文与断言一致。"
+    },
+    {
+      "caseId": "holdout-w21-04",
+      "week": "2026-W21",
+      "eventId": "evt-3",
+      "eventTitle": "Ex-Apple engineer says Apple deliberately slows older phones via updates",
+      "claim": "苹果支付5亿美元和解金",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://www.macobserver.com/news/ex-apple-software-engineer-claims-apple-deliberately-slows-down-old-iphone-models/",
+          "title": "MacObserver",
+          "publisher": "MacObserver",
+          "kind": "UNKNOWN",
+          "content": "2026年5月8日，一名自称前苹果软件工程师的视频声称苹果故意降低旧iPhone性能以迫使升级。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.techbloat.com/does-apple-slow-down-their-old-devices-to-force-us-buy-the-new-models.html",
+          "title": "TechBloat",
+          "publisher": "TechBloat",
+          "kind": "UNKNOWN",
+          "content": "讨论苹果是否故意降速，涉及消费者感知、企业伦理和技术现实。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://thetechylife.com/does-apple-downgrade-older-phones/",
+          "title": "The Techy Life",
+          "publisher": "The Techy Life",
+          "kind": "UNKNOWN",
+          "content": "回顾2017年争议，用户报告iOS 10.1.1更新后性能下降和电池寿命缩短。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://news.ycombinator.com/item?id=48203628",
+          "title": "Hacker News",
+          "publisher": "Hacker News",
+          "kind": "UNKNOWN",
+          "content": "评论质疑视频真实性，指出缺乏技术细节，建议通过对比测试验证。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://www.slashgear.com/1985799/do-apple-updates-really-make-your-iphone-slower/",
+          "title": "SlashGear",
+          "publisher": "SlashGear",
+          "kind": "UNKNOWN",
+          "content": "苹果曾因未告知用户降速被罚款，现承认降低旧电池性能以防止意外关机。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://www.bbc.com/news/technology-67911517",
+          "title": "BBC",
+          "publisher": "BBC",
+          "kind": "UNKNOWN",
+          "content": "2017年苹果承认故意降低部分旧iPhone性能，引发诉讼。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://seriosity.com/apple-confirms-it-slows-performance-in-old-iphones-to-prevent-shutdowns/",
+          "title": "Seriosity",
+          "publisher": "Seriosity",
+          "kind": "UNKNOWN",
+          "content": "苹果解释降速是为了防止电池老化导致关机，讨论技术、伦理和用户信任。"
+        },
+        {
+          "sourceId": "ev-3-8",
+          "url": "https://www.utechpus.com/apple-finally-confesses-older-iphones-are-slowing-down/",
+          "title": "UTechPus",
+          "publisher": "UTechPus",
+          "kind": "UNKNOWN",
+          "content": "苹果最终承认故意降低旧iPhone性能，称是为了保护电池。"
+        },
+        {
+          "sourceId": "ev-3-9",
+          "url": "https://thehill.com/homenews/nexstar_media_wire/4395522-apple-paying-out-claims-in-500-million-iphone-slowdown-lawsuit-did-you-qualify/",
+          "title": "The Hill",
+          "publisher": "The Hill",
+          "kind": "UNKNOWN",
+          "content": "苹果支付5亿美元和解金，未否认更新后手机变慢，称是为了防止电池关机。"
+        },
+        {
+          "sourceId": "ev-3-10",
+          "url": "https://www.freepressjournal.in/tech/ex-apple-engineers-iphone-slowdown-claim-goes-viral-sparks-planned-obsolescence-row",
+          "title": "Free Press Journal",
+          "publisher": "Free Press Journal",
+          "kind": "UNKNOWN",
+          "content": "2026年5月，一名自称前苹果工程师的女子视频引发计划报废争议。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-9"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-9 原文写明苹果支付 5 亿美元和解金。"
+    },
+    {
+      "caseId": "holdout-w21-05",
+      "week": "2026-W21",
+      "eventId": "evt-3",
+      "eventTitle": "Ex-Apple engineer says Apple deliberately slows older phones via updates",
+      "claim": "视频提供了具体技术细节",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://www.macobserver.com/news/ex-apple-software-engineer-claims-apple-deliberately-slows-down-old-iphone-models/",
+          "title": "MacObserver",
+          "publisher": "MacObserver",
+          "kind": "UNKNOWN",
+          "content": "2026年5月8日，一名自称前苹果软件工程师的视频声称苹果故意降低旧iPhone性能以迫使升级。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.techbloat.com/does-apple-slow-down-their-old-devices-to-force-us-buy-the-new-models.html",
+          "title": "TechBloat",
+          "publisher": "TechBloat",
+          "kind": "UNKNOWN",
+          "content": "讨论苹果是否故意降速，涉及消费者感知、企业伦理和技术现实。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://thetechylife.com/does-apple-downgrade-older-phones/",
+          "title": "The Techy Life",
+          "publisher": "The Techy Life",
+          "kind": "UNKNOWN",
+          "content": "回顾2017年争议，用户报告iOS 10.1.1更新后性能下降和电池寿命缩短。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://news.ycombinator.com/item?id=48203628",
+          "title": "Hacker News",
+          "publisher": "Hacker News",
+          "kind": "UNKNOWN",
+          "content": "评论质疑视频真实性，指出缺乏技术细节，建议通过对比测试验证。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://www.slashgear.com/1985799/do-apple-updates-really-make-your-iphone-slower/",
+          "title": "SlashGear",
+          "publisher": "SlashGear",
+          "kind": "UNKNOWN",
+          "content": "苹果曾因未告知用户降速被罚款，现承认降低旧电池性能以防止意外关机。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://www.bbc.com/news/technology-67911517",
+          "title": "BBC",
+          "publisher": "BBC",
+          "kind": "UNKNOWN",
+          "content": "2017年苹果承认故意降低部分旧iPhone性能，引发诉讼。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://seriosity.com/apple-confirms-it-slows-performance-in-old-iphones-to-prevent-shutdowns/",
+          "title": "Seriosity",
+          "publisher": "Seriosity",
+          "kind": "UNKNOWN",
+          "content": "苹果解释降速是为了防止电池老化导致关机，讨论技术、伦理和用户信任。"
+        },
+        {
+          "sourceId": "ev-3-8",
+          "url": "https://www.utechpus.com/apple-finally-confesses-older-iphones-are-slowing-down/",
+          "title": "UTechPus",
+          "publisher": "UTechPus",
+          "kind": "UNKNOWN",
+          "content": "苹果最终承认故意降低旧iPhone性能，称是为了保护电池。"
+        },
+        {
+          "sourceId": "ev-3-9",
+          "url": "https://thehill.com/homenews/nexstar_media_wire/4395522-apple-paying-out-claims-in-500-million-iphone-slowdown-lawsuit-did-you-qualify/",
+          "title": "The Hill",
+          "publisher": "The Hill",
+          "kind": "UNKNOWN",
+          "content": "苹果支付5亿美元和解金，未否认更新后手机变慢，称是为了防止电池关机。"
+        },
+        {
+          "sourceId": "ev-3-10",
+          "url": "https://www.freepressjournal.in/tech/ex-apple-engineers-iphone-slowdown-claim-goes-viral-sparks-planned-obsolescence-row",
+          "title": "Free Press Journal",
+          "publisher": "Free Press Journal",
+          "kind": "UNKNOWN",
+          "content": "2026年5月，一名自称前苹果工程师的女子视频引发计划报废争议。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-4"
+      ],
+      "gold": "refute",
+      "labelNote": "ev-3-4 是 Hacker News 评论，原文说视频缺乏技术细节，与断言相反。"
+    },
+    {
+      "caseId": "holdout-w21-06",
+      "week": "2026-W21",
+      "eventId": "evt-4",
+      "eventTitle": "India's hottest district shuts at 10 am as mercury breaches 48 C mark",
+      "claim": "班达气温达到48.2°C，市场上午10点关闭",
+      "sources": [
+        {
+          "sourceId": "ev-4-1",
+          "url": "https://www.hindustantimes.com/india-news/indias-hottest-district-banda-shuts-at-10-am-as-mercury-breaches-48-degrees-celsius-mark-101779240653594.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "班达气温48.2°C，市场上午10点关闭。"
+        },
+        {
+          "sourceId": "ev-4-2",
+          "url": "https://www.hindustantimes.com/cities/others/shutdown-by-10am-farming-under-led-lights-how-india-s-hottest-district-banda-copes-101779219969727.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "珠宝商Lakhan Gupta调整工作时间，早上6点离家，9点前完成工作，10点前关闭店铺。"
+        },
+        {
+          "sourceId": "ev-4-3",
+          "url": "https://www.newsbytesapp.com/news/india/banda-records-482c-indias-highest-this-year-as-markets-empty/tldr",
+          "title": "NewsBytes",
+          "publisher": "NewsBytes",
+          "kind": "UNKNOWN",
+          "content": "班达气温48.2°C，市场上午10点前关闭。"
+        },
+        {
+          "sourceId": "ev-4-4",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/seasons-hottest-day-yet-as-mercury-crosses-44c-in-parts-of-delhi/articleshow/131183500.cms",
+          "title": "Times of India",
+          "publisher": "Times of India",
+          "kind": "UNKNOWN",
+          "content": "德里气温43.4°C，部分地区超44°C，发布黄色预警。"
+        },
+        {
+          "sourceId": "ev-4-5",
+          "url": "https://zeenews.india.com/india/delhi-heatwave-alert-mercury-nears-45-c-imd-issues-orange-alert-check-what-to-avoid-in-hot-weather-3049024.html",
+          "title": "Zee News",
+          "publisher": "Zee News",
+          "kind": "UNKNOWN",
+          "content": "德里气温接近45°C，部分地区超46°C，发布橙色预警。"
+        },
+        {
+          "sourceId": "ev-4-6",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/up-sizzles-banda-hits-48-2-india-s-hottest-city-for-third-day-101779208676939.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "班达连续三天成为全国最热城市，气温48.2°C。"
+        },
+        {
+          "sourceId": "ev-4-7",
+          "url": "https://zeenews.india.com/india/delhi-ncr-seasons-hottest-day-temperature-crosses-45-degrees-imd-heatwave-alert-3048921.html",
+          "title": "Zee News",
+          "publisher": "Zee News",
+          "kind": "UNKNOWN",
+          "content": "德里气温超45°C，Ridge站达46.5°C。"
+        },
+        {
+          "sourceId": "ev-4-8",
+          "url": "https://www.newsx.com/india/indias-hottest-cities-today-19-may-2026-delhi-nagpur-akola-vidarbha-reel-under-45c48c-extreme-heatwave-alert-221925/",
+          "title": "NewsX",
+          "publisher": "NewsX",
+          "kind": "UNKNOWN",
+          "content": "印度多个城市气温超45°C，班达48°C。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-4-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-4-1 原文写明班达 48.2°C、市场上午 10 点关闭。"
+    },
+    {
+      "caseId": "holdout-w21-07",
+      "week": "2026-W21",
+      "eventId": "evt-4",
+      "eventTitle": "India's hottest district shuts at 10 am as mercury breaches 48 C mark",
+      "claim": "德里气温达到48.2°C",
+      "sources": [
+        {
+          "sourceId": "ev-4-1",
+          "url": "https://www.hindustantimes.com/india-news/indias-hottest-district-banda-shuts-at-10-am-as-mercury-breaches-48-degrees-celsius-mark-101779240653594.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "班达气温48.2°C，市场上午10点关闭。"
+        },
+        {
+          "sourceId": "ev-4-2",
+          "url": "https://www.hindustantimes.com/cities/others/shutdown-by-10am-farming-under-led-lights-how-india-s-hottest-district-banda-copes-101779219969727.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "珠宝商Lakhan Gupta调整工作时间，早上6点离家，9点前完成工作，10点前关闭店铺。"
+        },
+        {
+          "sourceId": "ev-4-3",
+          "url": "https://www.newsbytesapp.com/news/india/banda-records-482c-indias-highest-this-year-as-markets-empty/tldr",
+          "title": "NewsBytes",
+          "publisher": "NewsBytes",
+          "kind": "UNKNOWN",
+          "content": "班达气温48.2°C，市场上午10点前关闭。"
+        },
+        {
+          "sourceId": "ev-4-4",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/seasons-hottest-day-yet-as-mercury-crosses-44c-in-parts-of-delhi/articleshow/131183500.cms",
+          "title": "Times of India",
+          "publisher": "Times of India",
+          "kind": "UNKNOWN",
+          "content": "德里气温43.4°C，部分地区超44°C，发布黄色预警。"
+        },
+        {
+          "sourceId": "ev-4-5",
+          "url": "https://zeenews.india.com/india/delhi-heatwave-alert-mercury-nears-45-c-imd-issues-orange-alert-check-what-to-avoid-in-hot-weather-3049024.html",
+          "title": "Zee News",
+          "publisher": "Zee News",
+          "kind": "UNKNOWN",
+          "content": "德里气温接近45°C，部分地区超46°C，发布橙色预警。"
+        },
+        {
+          "sourceId": "ev-4-6",
+          "url": "https://www.hindustantimes.com/cities/lucknow-news/up-sizzles-banda-hits-48-2-india-s-hottest-city-for-third-day-101779208676939.html",
+          "title": "Hindustan Times",
+          "publisher": "Hindustan Times",
+          "kind": "UNKNOWN",
+          "content": "班达连续三天成为全国最热城市，气温48.2°C。"
+        },
+        {
+          "sourceId": "ev-4-7",
+          "url": "https://zeenews.india.com/india/delhi-ncr-seasons-hottest-day-temperature-crosses-45-degrees-imd-heatwave-alert-3048921.html",
+          "title": "Zee News",
+          "publisher": "Zee News",
+          "kind": "UNKNOWN",
+          "content": "德里气温超45°C，Ridge站达46.5°C。"
+        },
+        {
+          "sourceId": "ev-4-8",
+          "url": "https://www.newsx.com/india/indias-hottest-cities-today-19-may-2026-delhi-nagpur-akola-vidarbha-reel-under-45c48c-extreme-heatwave-alert-221925/",
+          "title": "NewsX",
+          "publisher": "NewsX",
+          "kind": "UNKNOWN",
+          "content": "印度多个城市气温超45°C，班达48°C。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-4-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "48.2°C 属于班达，ev-4-1 未提德里；德里温度在 ev-4-4/ev-4-5 中另有数值。"
+    },
+    {
+      "caseId": "holdout-w21-08",
+      "week": "2026-W21",
+      "eventId": "evt-7",
+      "eventTitle": "GitHub is investigating unauthorized access to their internal repositories",
+      "claim": "GitHub确认恶意VS Code扩展暴露了内部代码库",
+      "sources": [
+        {
+          "sourceId": "ev-7-1",
+          "url": "https://piunikaweb.com/2026/05/20/github-internal-repository-breach-investigation/",
+          "title": "PiunikaWeb",
+          "publisher": "PiunikaWeb",
+          "kind": "UNKNOWN",
+          "content": "GitHub confirms malicious VS Code extension exposed internal code repositories. GitHub is actively investigating a security incident involving unauthorized access to its internal code repositories."
+        },
+        {
+          "sourceId": "ev-7-2",
+          "url": "https://thehackernews.com/2026/05/github-investigating-teampcp-claimed.html?m=1",
+          "title": "The Hacker News",
+          "publisher": "The Hacker News",
+          "kind": "UNKNOWN",
+          "content": "GitHub is investigating unauthorized access to internal repositories after TeamPCP listed alleged source code and internal organizations for sale."
+        },
+        {
+          "sourceId": "ev-7-3",
+          "url": "https://www.bleepingcomputer.com/news/security/github-investigates-internal-repositories-breach-claimed-by-teampcp/",
+          "title": "BleepingComputer",
+          "publisher": "BleepingComputer",
+          "kind": "UNKNOWN",
+          "content": "GitHub is investigating a breach of its internal repositories after the TeamPCP hacker group claimed to have accessed approximately 4,000 repositories containing private code."
+        }
+      ],
+      "citedSourceIds": [
+        "ev-7-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-7-1 原文写明 GitHub 确认恶意 VS Code 扩展暴露内部代码仓库。"
+    },
+    {
+      "caseId": "holdout-w21-09",
+      "week": "2026-W21",
+      "eventId": "evt-7",
+      "eventTitle": "GitHub is investigating unauthorized access to their internal repositories",
+      "claim": "TeamPCP声称访问了约4000个内部仓库",
+      "sources": [
+        {
+          "sourceId": "ev-7-1",
+          "url": "https://piunikaweb.com/2026/05/20/github-internal-repository-breach-investigation/",
+          "title": "PiunikaWeb",
+          "publisher": "PiunikaWeb",
+          "kind": "UNKNOWN",
+          "content": "GitHub confirms malicious VS Code extension exposed internal code repositories. GitHub is actively investigating a security incident involving unauthorized access to its internal code repositories."
+        },
+        {
+          "sourceId": "ev-7-2",
+          "url": "https://thehackernews.com/2026/05/github-investigating-teampcp-claimed.html?m=1",
+          "title": "The Hacker News",
+          "publisher": "The Hacker News",
+          "kind": "UNKNOWN",
+          "content": "GitHub is investigating unauthorized access to internal repositories after TeamPCP listed alleged source code and internal organizations for sale."
+        },
+        {
+          "sourceId": "ev-7-3",
+          "url": "https://www.bleepingcomputer.com/news/security/github-investigates-internal-repositories-breach-claimed-by-teampcp/",
+          "title": "BleepingComputer",
+          "publisher": "BleepingComputer",
+          "kind": "UNKNOWN",
+          "content": "GitHub is investigating a breach of its internal repositories after the TeamPCP hacker group claimed to have accessed approximately 4,000 repositories containing private code."
+        }
+      ],
+      "citedSourceIds": [
+        "ev-7-3"
+      ],
+      "gold": "support",
+      "labelNote": "ev-7-3 原文写明 TeamPCP 声称访问约 4000 个内部仓库。"
+    },
+    {
+      "caseId": "holdout-w22-10",
+      "week": "2026-W22",
+      "eventId": "evt-1",
+      "eventTitle": "山西煤矿爆炸瞬间监控曝光",
+      "claim": "2026年5月22日留神峪煤矿发生瓦斯爆炸，造成82人死亡",
+      "sources": [
+        {
+          "sourceId": "ev-1-1",
+          "url": "https://zh.wikipedia.org/wiki/2026年山西留神峪煤矿爆炸事故",
+          "title": "维基百科",
+          "publisher": "维基百科",
+          "kind": "UNKNOWN",
+          "content": "2026年5月22日19时29分，山西通洲集团留神峪煤矿发生瓦斯爆炸，当班247人。21时43分接报一氧化碳超限警报。23日3时33分157人升井，4死，90人被困。6时通报201人升井，8死，38人搜救。"
+        },
+        {
+          "sourceId": "ev-1-2",
+          "url": "https://news.china.com/socialgd/10000169/20260525/49512247.html",
+          "title": "中华网",
+          "publisher": "中华网",
+          "kind": "UNKNOWN",
+          "content": "新闻发布会通报：82人死亡，2人失联，128人受伤。"
+        },
+        {
+          "sourceId": "ev-1-3",
+          "url": "https://news.china.com/socialgd/10000169/20260525/49512364_all.html",
+          "title": "中华网",
+          "publisher": "中华网",
+          "kind": "UNKNOWN",
+          "content": "5月22日19时29分爆炸，救援755人，企业实际控制人及负责人被控制。"
+        },
+        {
+          "sourceId": "ev-1-4",
+          "url": "https://www.163.com/dy/article/KTP5KPO7055040N3.html",
+          "title": "网易订阅",
+          "publisher": "网易订阅",
+          "kind": "UNKNOWN",
+          "content": "井下存在图纸上没有标注的隐藏巷道，监控画面定格在事故发生时。"
+        },
+        {
+          "sourceId": "ev-1-5",
+          "url": "https://www.bbc.com/zhongwen/articles/c332jgrkypeo/simp",
+          "title": "BBC News 中文",
+          "publisher": "BBC News 中文",
+          "kind": "UNKNOWN",
+          "content": "82人死亡，2人失联，128人受伤，为2009年以来最严重矿难。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-1-1",
+        "ev-1-2"
+      ],
+      "gold": "support",
+      "labelNote": "ev-1-1 给出时间与事故，ev-1-2 给出 82 人死亡；两条来源合并支持。"
+    },
+    {
+      "caseId": "holdout-w22-11",
+      "week": "2026-W22",
+      "eventId": "evt-1",
+      "eventTitle": "山西煤矿爆炸瞬间监控曝光",
+      "claim": "事故企业实际控制人及负责人被控制",
+      "sources": [
+        {
+          "sourceId": "ev-1-1",
+          "url": "https://zh.wikipedia.org/wiki/2026年山西留神峪煤矿爆炸事故",
+          "title": "维基百科",
+          "publisher": "维基百科",
+          "kind": "UNKNOWN",
+          "content": "2026年5月22日19时29分，山西通洲集团留神峪煤矿发生瓦斯爆炸，当班247人。21时43分接报一氧化碳超限警报。23日3时33分157人升井，4死，90人被困。6时通报201人升井，8死，38人搜救。"
+        },
+        {
+          "sourceId": "ev-1-2",
+          "url": "https://news.china.com/socialgd/10000169/20260525/49512247.html",
+          "title": "中华网",
+          "publisher": "中华网",
+          "kind": "UNKNOWN",
+          "content": "新闻发布会通报：82人死亡，2人失联，128人受伤。"
+        },
+        {
+          "sourceId": "ev-1-3",
+          "url": "https://news.china.com/socialgd/10000169/20260525/49512364_all.html",
+          "title": "中华网",
+          "publisher": "中华网",
+          "kind": "UNKNOWN",
+          "content": "5月22日19时29分爆炸，救援755人，企业实际控制人及负责人被控制。"
+        },
+        {
+          "sourceId": "ev-1-4",
+          "url": "https://www.163.com/dy/article/KTP5KPO7055040N3.html",
+          "title": "网易订阅",
+          "publisher": "网易订阅",
+          "kind": "UNKNOWN",
+          "content": "井下存在图纸上没有标注的隐藏巷道，监控画面定格在事故发生时。"
+        },
+        {
+          "sourceId": "ev-1-5",
+          "url": "https://www.bbc.com/zhongwen/articles/c332jgrkypeo/simp",
+          "title": "BBC News 中文",
+          "publisher": "BBC News 中文",
+          "kind": "UNKNOWN",
+          "content": "82人死亡，2人失联，128人受伤，为2009年以来最严重矿难。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-1-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "该事实在 ev-1-3，ev-1-1 只写救援与伤亡进展，未写控制责任人。"
+    },
+    {
+      "caseId": "holdout-w22-12",
+      "week": "2026-W22",
+      "eventId": "evt-2",
+      "eventTitle": "留神峪煤矿办公区摆着数十本安全规章",
+      "claim": "煤矿负责人承认图纸造假是为了多出煤",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://wap.eastmoney.com/a/202605243747405825.html",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "山西通洲集团留神峪煤业有限公司被列为B类煤矿。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://www.bbc.com/zhongwen/articles/c332jgrkypeo/simp",
+          "title": "BBC News 中文",
+          "publisher": "BBC News 中文",
+          "kind": "UNKNOWN",
+          "content": "瓦斯爆炸导致82人死亡、2人失联、128人受伤。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://cn.nytimes.com/china/20260525/xi-coal-mine-explosion-rescue/",
+          "title": "纽约时报中文网",
+          "publisher": "纽约时报中文网",
+          "kind": "UNKNOWN",
+          "content": "该矿2024年被列入灾害严重煤矿名单；市长称涉事企业有重大违法行为。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://www.news.cn/politics/20260523/cdde63c552fc4638b90f609df15aabbe/c.html",
+          "title": "新华网",
+          "publisher": "新华网",
+          "kind": "UNKNOWN",
+          "content": "留神峪煤矿瓦斯爆炸事故仍有9名被困人员。"
+        },
+        {
+          "sourceId": "ev-2-5",
+          "url": "https://m.jiemian.com/article/14475007.html",
+          "title": "界面新闻",
+          "publisher": "界面新闻",
+          "kind": "UNKNOWN",
+          "content": "工人反映弟弟被收走定位卡；煤矿负责人承认图纸造假是为了多出煤。"
+        },
+        {
+          "sourceId": "ev-2-6",
+          "url": "https://www.21jingji.com/article/20260523/herald/676028928e5e9e358b73579153f32bdb.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "国务院事故调查组将较真碰硬开展事故调查。"
+        },
+        {
+          "sourceId": "ev-2-7",
+          "url": "https://item.btime.com/f2eqrnk60at9ctr154cuth6rhgh",
+          "title": "北京时间",
+          "publisher": "北京时间",
+          "kind": "UNKNOWN",
+          "content": "5月24日救援重点是对井下反复搜救。"
+        },
+        {
+          "sourceId": "ev-2-8",
+          "url": "https://t.me/linux_do_channel/393144",
+          "title": "Telegram",
+          "publisher": "Telegram",
+          "kind": "UNKNOWN",
+          "content": "死亡人数增至90人；企业实际控制人、负责人已被控制。"
+        },
+        {
+          "sourceId": "ev-2-9",
+          "url": "https://news.ifeng.com/c/8tMrV6YYcD2",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "留神峪煤矿实际控制人是著名煤老板、亿万富豪。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-5"
+      ],
+      "gold": "support",
+      "labelNote": "ev-2-5 原文写明负责人承认图纸造假是为了多出煤。"
+    },
+    {
+      "caseId": "holdout-w22-13",
+      "week": "2026-W22",
+      "eventId": "evt-2",
+      "eventTitle": "留神峪煤矿办公区摆着数十本安全规章",
+      "claim": "留神峪煤矿办公区摆放数十本安全规章",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://wap.eastmoney.com/a/202605243747405825.html",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "山西通洲集团留神峪煤业有限公司被列为B类煤矿。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://www.bbc.com/zhongwen/articles/c332jgrkypeo/simp",
+          "title": "BBC News 中文",
+          "publisher": "BBC News 中文",
+          "kind": "UNKNOWN",
+          "content": "瓦斯爆炸导致82人死亡、2人失联、128人受伤。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://cn.nytimes.com/china/20260525/xi-coal-mine-explosion-rescue/",
+          "title": "纽约时报中文网",
+          "publisher": "纽约时报中文网",
+          "kind": "UNKNOWN",
+          "content": "该矿2024年被列入灾害严重煤矿名单；市长称涉事企业有重大违法行为。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://www.news.cn/politics/20260523/cdde63c552fc4638b90f609df15aabbe/c.html",
+          "title": "新华网",
+          "publisher": "新华网",
+          "kind": "UNKNOWN",
+          "content": "留神峪煤矿瓦斯爆炸事故仍有9名被困人员。"
+        },
+        {
+          "sourceId": "ev-2-5",
+          "url": "https://m.jiemian.com/article/14475007.html",
+          "title": "界面新闻",
+          "publisher": "界面新闻",
+          "kind": "UNKNOWN",
+          "content": "工人反映弟弟被收走定位卡；煤矿负责人承认图纸造假是为了多出煤。"
+        },
+        {
+          "sourceId": "ev-2-6",
+          "url": "https://www.21jingji.com/article/20260523/herald/676028928e5e9e358b73579153f32bdb.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "国务院事故调查组将较真碰硬开展事故调查。"
+        },
+        {
+          "sourceId": "ev-2-7",
+          "url": "https://item.btime.com/f2eqrnk60at9ctr154cuth6rhgh",
+          "title": "北京时间",
+          "publisher": "北京时间",
+          "kind": "UNKNOWN",
+          "content": "5月24日救援重点是对井下反复搜救。"
+        },
+        {
+          "sourceId": "ev-2-8",
+          "url": "https://t.me/linux_do_channel/393144",
+          "title": "Telegram",
+          "publisher": "Telegram",
+          "kind": "UNKNOWN",
+          "content": "死亡人数增至90人；企业实际控制人、负责人已被控制。"
+        },
+        {
+          "sourceId": "ev-2-9",
+          "url": "https://news.ifeng.com/c/8tMrV6YYcD2",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "留神峪煤矿实际控制人是著名煤老板、亿万富豪。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-2-1 只写该矿被列为 B 类煤矿，未涉及办公区安全规章。"
+    },
+    {
+      "caseId": "holdout-w22-14",
+      "week": "2026-W22",
+      "eventId": "evt-3",
+      "eventTitle": "王健林又背上超30亿债务",
+      "claim": "王健林因担保背上超30亿元债务",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://k.sina.com.cn/article_1651428902_m626ece2603301fyf6.html",
+          "title": "新浪网",
+          "publisher": "新浪网",
+          "kind": "UNKNOWN",
+          "content": "王健林因两年前担保背上超30亿元债务，名下贷款公司股权遭法院变卖。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.tuoluo.cn/article/detail-10128941.html",
+          "title": "陀螺科技",
+          "publisher": "陀螺科技",
+          "kind": "UNKNOWN",
+          "content": "王健林等签订补充协议，将38.39亿元债务分八期支付，第三期已于2024年6月30日前支付。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://www.21jingji.com/article/20260522/herald/0f9c3cc0677032d32b3de551cb7f4930.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "永辉超市仲裁案进入强制执行，王健林等需支付38.6亿元，包括律师费、保全费等。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://finance.eastmoney.com/a/202605213745433988.html",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "涉案金额逾36.39亿元，王健林等提供担保，约定2024年9月30日付款3亿元。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-1 原文写明王健林因两年前担保背上超 30 亿元债务。"
+    },
+    {
+      "caseId": "holdout-w22-15",
+      "week": "2026-W22",
+      "eventId": "evt-3",
+      "eventTitle": "王健林又背上超30亿债务",
+      "claim": "王健林已全额偿还38.6亿元",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://k.sina.com.cn/article_1651428902_m626ece2603301fyf6.html",
+          "title": "新浪网",
+          "publisher": "新浪网",
+          "kind": "UNKNOWN",
+          "content": "王健林因两年前担保背上超30亿元债务，名下贷款公司股权遭法院变卖。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.tuoluo.cn/article/detail-10128941.html",
+          "title": "陀螺科技",
+          "publisher": "陀螺科技",
+          "kind": "UNKNOWN",
+          "content": "王健林等签订补充协议，将38.39亿元债务分八期支付，第三期已于2024年6月30日前支付。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://www.21jingji.com/article/20260522/herald/0f9c3cc0677032d32b3de551cb7f4930.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "永辉超市仲裁案进入强制执行，王健林等需支付38.6亿元，包括律师费、保全费等。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://finance.eastmoney.com/a/202605213745433988.html",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "涉案金额逾36.39亿元，王健林等提供担保，约定2024年9月30日付款3亿元。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-3"
+      ],
+      "gold": "refute",
+      "labelNote": "ev-3-3 写的是需支付 38.6 亿元且进入强制执行，不是已全额偿还。"
+    },
+    {
+      "caseId": "holdout-w22-16",
+      "week": "2026-W22",
+      "eventId": "evt-5",
+      "eventTitle": "985博士被间谍策反偷拍航天机密",
+      "claim": "985博士偷拍涉密资料，获利59万余元，被判15年",
+      "sources": [
+        {
+          "sourceId": "ev-5-1",
+          "url": "https://m.youtube.com/watch?v=jyYF_VRkZ8U",
+          "title": "YouTube",
+          "publisher": "YouTube",
+          "kind": "UNKNOWN",
+          "content": "985博士航天工程师偷拍军事机密，获利59万，被判15年。"
+        },
+        {
+          "sourceId": "ev-5-2",
+          "url": "https://www.sohu.com/a/993222618_121629689",
+          "title": "搜狐",
+          "publisher": "搜狐",
+          "kind": "UNKNOWN",
+          "content": "间谍案再破获，央媒曝光细节，航天骨干被策反。"
+        },
+        {
+          "sourceId": "ev-5-3",
+          "url": "https://news.qq.com/rain/a/20250904A027NT00",
+          "title": "腾讯新闻",
+          "publisher": "腾讯新闻",
+          "kind": "UNKNOWN",
+          "content": "专家赵某某出国被策反，出卖航天情报，收取数十万元，被判7年。"
+        },
+        {
+          "sourceId": "ev-5-4",
+          "url": "https://www.163.com/dy/article/KN1F9UCR0556AKU6.html",
+          "title": "网易订阅",
+          "publisher": "网易订阅",
+          "kind": "UNKNOWN",
+          "content": "航天骨干被策反，泄露核心机密10年。"
+        },
+        {
+          "sourceId": "ev-5-5",
+          "url": "https://www.toutiao.com/w/1830528116883588/",
+          "title": "今日头条",
+          "publisher": "今日头条",
+          "kind": "UNKNOWN",
+          "content": "军工研究院高材生留学期间被策反，偷配领导钥匙窃密。"
+        },
+        {
+          "sourceId": "ev-5-6",
+          "url": "https://baike.baidu.com/item/赵学军/62890726",
+          "title": "百度百科",
+          "publisher": "百度百科",
+          "kind": "UNKNOWN",
+          "content": "赵学军，航天专家，被策反出卖情报。"
+        },
+        {
+          "sourceId": "ev-5-7",
+          "url": "https://finance.sina.com.cn/wm/2026-05-25/doc-inhzafpt5238578.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "985博士偷拍涉密资料，获利59万余元，被判15年。"
+        },
+        {
+          "sourceId": "ev-5-8",
+          "url": "https://www.guancha.cn/politics/2026_05_25_818256.shtml",
+          "title": "观察者网",
+          "publisher": "观察者网",
+          "kind": "UNKNOWN",
+          "content": "985博士沦为间谍，偷拍涉密资料获利近60万，被判15年。"
+        },
+        {
+          "sourceId": "ev-5-9",
+          "url": "https://news.cctv.com/2026/05/25/ARTIqhZh7vRqz0G0LCXxjfQK260525.shtml",
+          "title": "央视新闻",
+          "publisher": "央视新闻",
+          "kind": "UNKNOWN",
+          "content": "朱某2006-2018年攻读博士并工作，被间谍策反，偷拍涉密资料，被判15年。"
+        },
+        {
+          "sourceId": "ev-5-10",
+          "url": "https://security.cuc.edu.cn/2025/0512/c2246a255485/page.htm",
+          "title": "中国传媒大学安全网",
+          "publisher": "中国传媒大学安全网",
+          "kind": "UNKNOWN",
+          "content": "近期间谍案盘点，包括卫某等案例。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-5-7"
+      ],
+      "gold": "support",
+      "labelNote": "ev-5-7 原文写明 985 博士偷拍涉密资料、获利 59 万余元、被判 15 年。"
+    },
+    {
+      "caseId": "holdout-w22-17",
+      "week": "2026-W22",
+      "eventId": "evt-6",
+      "eventTitle": "长三角外贸交出亮眼成绩单",
+      "claim": "2026年一季度长三角进出口4.49万亿元，占全国37.9%",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.cctv.com/2025/07/04/ARTIflZgdghrAEJNd7DLg3lU250704.shtml",
+          "title": "央视网",
+          "publisher": "央视网",
+          "kind": "UNKNOWN",
+          "content": "长三角外贸规模累计突破100万亿元，新三样出口崛起。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "http://theory.people.com.cn/n1/2025/0704/c40531-40514557.html",
+          "title": "人民网",
+          "publisher": "人民网",
+          "kind": "UNKNOWN",
+          "content": "光明论坛文章讨论长三角外贸成绩。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://yangtze.silkroadinfo.org.cn/2025/0227/c4191a4314385/page.htm",
+          "title": "长江经济网",
+          "publisher": "长江经济网",
+          "kind": "UNKNOWN",
+          "content": "2024年长三角进出口16.01万亿元，同比增长5.6%，占全国36.5%。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://www.yicai.com/news/102775647.html",
+          "title": "第一财经",
+          "publisher": "第一财经",
+          "kind": "UNKNOWN",
+          "content": "前7月长三角进出口9.59万亿元，同比增长5.4%，占全国37.3%。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33017891",
+          "title": "澎湃新闻",
+          "publisher": "澎湃新闻",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度长三角出口占全国41.1%，比重提升。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33019209",
+          "title": "澎湃新闻",
+          "publisher": "澎湃新闻",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度长三角进出口4.49万亿元，同比增长15.8%，占全国37.9%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.jfdaily.com/wx/detail.do?id=839278",
+          "title": "解放日报",
+          "publisher": "解放日报",
+          "kind": "UNKNOWN",
+          "content": "RCEP生效三周年，区域经济高质量发展。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://m.gmw.cn/2026-05/10/content_1304451262.htm",
+          "title": "光明网",
+          "publisher": "光明网",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度扬州港风电设备出口增长36%，大宗商品进口增加。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.gmw.cn/2026-04/21/content_1304426651.htm",
+          "title": "光明网",
+          "publisher": "光明网",
+          "kind": "UNKNOWN",
+          "content": "苏州、金华等城市外贸增速超20%。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "https://jingji.cctv.com/2025/10/25/ARTIrZEkSZL7rmCuu9DY1uiE251025.shtml",
+          "title": "央视网",
+          "publisher": "央视网",
+          "kind": "UNKNOWN",
+          "content": "前三季度长三角进出口12.62万亿元，同比增长6.6%，占全国37.6%。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-6"
+      ],
+      "gold": "support",
+      "labelNote": "ev-6-6 原文给出一季度 4.49 万亿元、占全国 37.9%。"
+    },
+    {
+      "caseId": "holdout-w22-18",
+      "week": "2026-W22",
+      "eventId": "evt-6",
+      "eventTitle": "长三角外贸交出亮眼成绩单",
+      "claim": "2024年长三角进出口16.01万亿元",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.cctv.com/2025/07/04/ARTIflZgdghrAEJNd7DLg3lU250704.shtml",
+          "title": "央视网",
+          "publisher": "央视网",
+          "kind": "UNKNOWN",
+          "content": "长三角外贸规模累计突破100万亿元，新三样出口崛起。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "http://theory.people.com.cn/n1/2025/0704/c40531-40514557.html",
+          "title": "人民网",
+          "publisher": "人民网",
+          "kind": "UNKNOWN",
+          "content": "光明论坛文章讨论长三角外贸成绩。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://yangtze.silkroadinfo.org.cn/2025/0227/c4191a4314385/page.htm",
+          "title": "长江经济网",
+          "publisher": "长江经济网",
+          "kind": "UNKNOWN",
+          "content": "2024年长三角进出口16.01万亿元，同比增长5.6%，占全国36.5%。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://www.yicai.com/news/102775647.html",
+          "title": "第一财经",
+          "publisher": "第一财经",
+          "kind": "UNKNOWN",
+          "content": "前7月长三角进出口9.59万亿元，同比增长5.4%，占全国37.3%。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33017891",
+          "title": "澎湃新闻",
+          "publisher": "澎湃新闻",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度长三角出口占全国41.1%，比重提升。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33019209",
+          "title": "澎湃新闻",
+          "publisher": "澎湃新闻",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度长三角进出口4.49万亿元，同比增长15.8%，占全国37.9%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.jfdaily.com/wx/detail.do?id=839278",
+          "title": "解放日报",
+          "publisher": "解放日报",
+          "kind": "UNKNOWN",
+          "content": "RCEP生效三周年，区域经济高质量发展。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://m.gmw.cn/2026-05/10/content_1304451262.htm",
+          "title": "光明网",
+          "publisher": "光明网",
+          "kind": "UNKNOWN",
+          "content": "2026年一季度扬州港风电设备出口增长36%，大宗商品进口增加。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.gmw.cn/2026-04/21/content_1304426651.htm",
+          "title": "光明网",
+          "publisher": "光明网",
+          "kind": "UNKNOWN",
+          "content": "苏州、金华等城市外贸增速超20%。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "https://jingji.cctv.com/2025/10/25/ARTIrZEkSZL7rmCuu9DY1uiE251025.shtml",
+          "title": "央视网",
+          "publisher": "央视网",
+          "kind": "UNKNOWN",
+          "content": "前三季度长三角进出口12.62万亿元，同比增长6.6%，占全国37.6%。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-6"
+      ],
+      "gold": "insufficient",
+      "labelNote": "16.01 万亿元、2024 年在 ev-6-3；ev-6-6 是一季度 4.49 万亿元。"
+    },
+    {
+      "caseId": "holdout-w24-22",
+      "week": "2026-W24",
+      "eventId": "evt-3",
+      "eventTitle": "广西兴安爆炸致7死17伤",
+      "claim": "广西兴安爆炸致7死17伤",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://www.gx.news.cn/20260611/253772d54952447cbe4fd18d4bc791e6/c.html",
+          "title": "新华网",
+          "publisher": "新华网",
+          "kind": "UNKNOWN",
+          "content": "广西兴安县公安局通报，爆炸致7死17伤，救援进行中。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://gx.cnr.cn/cnrgx/gxrd/20260611/t20260611_527656349.shtml",
+          "title": "央广网",
+          "publisher": "央广网",
+          "kind": "UNKNOWN",
+          "content": "爆炸造成7死17伤，伤者包括儿童，有重伤需转院。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://www.163.com/news/article/KV4NPS9A0001899O.html",
+          "title": "网易新闻（转载警方通报）",
+          "publisher": "网易新闻（转载警方通报）",
+          "kind": "UNKNOWN",
+          "content": "警方排除管道燃气等因素，原因待查。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-1 新华网通报爆炸致 7 死 17 伤。"
+    },
+    {
+      "caseId": "holdout-w24-23",
+      "week": "2026-W24",
+      "eventId": "evt-6",
+      "eventTitle": "黄金进入4年以来首个熊市",
+      "claim": "本轮黄金熊市和流动性无关",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.qq.com/rain/a/20260609A02TS900",
+          "title": "腾讯新闻",
+          "publisher": "腾讯新闻",
+          "kind": "UNKNOWN",
+          "content": "美国就业太强→降息预期没了→利率上去→黄金的持有成本太贵→资金走人。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://zhuanlan.zhihu.com/p/2003113117731821557",
+          "title": "知乎",
+          "publisher": "知乎",
+          "kind": "UNKNOWN",
+          "content": "本轮黄金熊市和流动性无关，和美国经济发展、美元强劲、美元信用强有关。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://udn.com/news/story/6811/9397578",
+          "title": "聯合新聞網",
+          "publisher": "聯合新聞網",
+          "kind": "UNKNOWN",
+          "content": "金价重挫8.75%至4099.17美元，较历史高点回档24%，进入熊市。原因：中东战争推升通胀，市场预期升息。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://finance.sina.com.cn/money/fund/jjgsgd/2026-05-28/doc-inhznrai7966934.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "金价加速下跌，有效跌破200日均线，为牛市以来首次。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://www.chnfund.com/article/AR397c72a5-e4cc-0ba6-6c69-3a21b8c97aa4",
+          "title": "中国基金报",
+          "publisher": "中国基金报",
+          "kind": "UNKNOWN",
+          "content": "6月8日现货黄金跌破4300美元，COMEX黄金期货较年内高点跌超18%。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://caifuhao.eastmoney.com/news/20260609144222553466690",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "美国5月非农新增17.2万人（预期8.5万），失业率4.3%，6月不降息概率97.1%，12月加息概率升至70%-76%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.21jingji.com/article/20260606/herald/89cdee99a94f393cf333155f9bb4f8c8.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "金价重挫3.25%报4328.92美元，较年内高点5598.75美元下跌22.5%，进入技术性熊市。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://zh.tradingeconomics.com/commodity/gold",
+          "title": "Trading Economics",
+          "publisher": "Trading Economics",
+          "kind": "UNKNOWN",
+          "content": "金价跌至4300美元，5月通胀预期升至4.2%，12月加息概率约70%。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3450950QCKDERIBPZZFA",
+          "title": "大众新闻",
+          "publisher": "大众新闻",
+          "kind": "UNKNOWN",
+          "content": "金饰克价较年内高点下跌约25%（周生生跌431元至1277元等）。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "http://www.jjckb.cn/opinion/2013-04/19/content_440460.htm",
+          "title": "经济参考网",
+          "publisher": "经济参考网",
+          "kind": "UNKNOWN",
+          "content": "黄金进入熊市是全球经济福音（2013年旧文，不相关）。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-2"
+      ],
+      "gold": "support",
+      "labelNote": "ev-6-2 原文写明本轮黄金熊市和流动性无关。"
+    },
+    {
+      "caseId": "holdout-w24-24",
+      "week": "2026-W24",
+      "eventId": "evt-6",
+      "eventTitle": "黄金进入4年以来首个熊市",
+      "claim": "金价较历史高点回档24%，进入熊市",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.qq.com/rain/a/20260609A02TS900",
+          "title": "腾讯新闻",
+          "publisher": "腾讯新闻",
+          "kind": "UNKNOWN",
+          "content": "美国就业太强→降息预期没了→利率上去→黄金的持有成本太贵→资金走人。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://zhuanlan.zhihu.com/p/2003113117731821557",
+          "title": "知乎",
+          "publisher": "知乎",
+          "kind": "UNKNOWN",
+          "content": "本轮黄金熊市和流动性无关，和美国经济发展、美元强劲、美元信用强有关。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://udn.com/news/story/6811/9397578",
+          "title": "聯合新聞網",
+          "publisher": "聯合新聞網",
+          "kind": "UNKNOWN",
+          "content": "金价重挫8.75%至4099.17美元，较历史高点回档24%，进入熊市。原因：中东战争推升通胀，市场预期升息。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://finance.sina.com.cn/money/fund/jjgsgd/2026-05-28/doc-inhznrai7966934.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "金价加速下跌，有效跌破200日均线，为牛市以来首次。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://www.chnfund.com/article/AR397c72a5-e4cc-0ba6-6c69-3a21b8c97aa4",
+          "title": "中国基金报",
+          "publisher": "中国基金报",
+          "kind": "UNKNOWN",
+          "content": "6月8日现货黄金跌破4300美元，COMEX黄金期货较年内高点跌超18%。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://caifuhao.eastmoney.com/news/20260609144222553466690",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "美国5月非农新增17.2万人（预期8.5万），失业率4.3%，6月不降息概率97.1%，12月加息概率升至70%-76%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.21jingji.com/article/20260606/herald/89cdee99a94f393cf333155f9bb4f8c8.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "金价重挫3.25%报4328.92美元，较年内高点5598.75美元下跌22.5%，进入技术性熊市。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://zh.tradingeconomics.com/commodity/gold",
+          "title": "Trading Economics",
+          "publisher": "Trading Economics",
+          "kind": "UNKNOWN",
+          "content": "金价跌至4300美元，5月通胀预期升至4.2%，12月加息概率约70%。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3450950QCKDERIBPZZFA",
+          "title": "大众新闻",
+          "publisher": "大众新闻",
+          "kind": "UNKNOWN",
+          "content": "金饰克价较年内高点下跌约25%（周生生跌431元至1277元等）。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "http://www.jjckb.cn/opinion/2013-04/19/content_440460.htm",
+          "title": "经济参考网",
+          "publisher": "经济参考网",
+          "kind": "UNKNOWN",
+          "content": "黄金进入熊市是全球经济福音（2013年旧文，不相关）。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-3"
+      ],
+      "gold": "support",
+      "labelNote": "ev-6-3 原文写明较历史高点回档 24%、进入熊市。"
+    },
+    {
+      "caseId": "holdout-w24-25",
+      "week": "2026-W24",
+      "eventId": "evt-6",
+      "eventTitle": "黄金进入4年以来首个熊市",
+      "claim": "黄金跌幅超22%的直接原因是中东战争",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.qq.com/rain/a/20260609A02TS900",
+          "title": "腾讯新闻",
+          "publisher": "腾讯新闻",
+          "kind": "UNKNOWN",
+          "content": "美国就业太强→降息预期没了→利率上去→黄金的持有成本太贵→资金走人。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://zhuanlan.zhihu.com/p/2003113117731821557",
+          "title": "知乎",
+          "publisher": "知乎",
+          "kind": "UNKNOWN",
+          "content": "本轮黄金熊市和流动性无关，和美国经济发展、美元强劲、美元信用强有关。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://udn.com/news/story/6811/9397578",
+          "title": "聯合新聞網",
+          "publisher": "聯合新聞網",
+          "kind": "UNKNOWN",
+          "content": "金价重挫8.75%至4099.17美元，较历史高点回档24%，进入熊市。原因：中东战争推升通胀，市场预期升息。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://finance.sina.com.cn/money/fund/jjgsgd/2026-05-28/doc-inhznrai7966934.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "金价加速下跌，有效跌破200日均线，为牛市以来首次。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://www.chnfund.com/article/AR397c72a5-e4cc-0ba6-6c69-3a21b8c97aa4",
+          "title": "中国基金报",
+          "publisher": "中国基金报",
+          "kind": "UNKNOWN",
+          "content": "6月8日现货黄金跌破4300美元，COMEX黄金期货较年内高点跌超18%。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://caifuhao.eastmoney.com/news/20260609144222553466690",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "美国5月非农新增17.2万人（预期8.5万），失业率4.3%，6月不降息概率97.1%，12月加息概率升至70%-76%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.21jingji.com/article/20260606/herald/89cdee99a94f393cf333155f9bb4f8c8.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "金价重挫3.25%报4328.92美元，较年内高点5598.75美元下跌22.5%，进入技术性熊市。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://zh.tradingeconomics.com/commodity/gold",
+          "title": "Trading Economics",
+          "publisher": "Trading Economics",
+          "kind": "UNKNOWN",
+          "content": "金价跌至4300美元，5月通胀预期升至4.2%，12月加息概率约70%。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3450950QCKDERIBPZZFA",
+          "title": "大众新闻",
+          "publisher": "大众新闻",
+          "kind": "UNKNOWN",
+          "content": "金饰克价较年内高点下跌约25%（周生生跌431元至1277元等）。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "http://www.jjckb.cn/opinion/2013-04/19/content_440460.htm",
+          "title": "经济参考网",
+          "publisher": "经济参考网",
+          "kind": "UNKNOWN",
+          "content": "黄金进入熊市是全球经济福音（2013年旧文，不相关）。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-6"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-6-6 只写非农、失业率与利率预期，未提中东战争；战争解释在 ev-6-3。"
+    },
+    {
+      "caseId": "holdout-w24-26",
+      "week": "2026-W24",
+      "eventId": "evt-6",
+      "eventTitle": "黄金进入4年以来首个熊市",
+      "claim": "美国通胀数据低于预期导致降息提前",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://news.qq.com/rain/a/20260609A02TS900",
+          "title": "腾讯新闻",
+          "publisher": "腾讯新闻",
+          "kind": "UNKNOWN",
+          "content": "美国就业太强→降息预期没了→利率上去→黄金的持有成本太贵→资金走人。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://zhuanlan.zhihu.com/p/2003113117731821557",
+          "title": "知乎",
+          "publisher": "知乎",
+          "kind": "UNKNOWN",
+          "content": "本轮黄金熊市和流动性无关，和美国经济发展、美元强劲、美元信用强有关。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://udn.com/news/story/6811/9397578",
+          "title": "聯合新聞網",
+          "publisher": "聯合新聞網",
+          "kind": "UNKNOWN",
+          "content": "金价重挫8.75%至4099.17美元，较历史高点回档24%，进入熊市。原因：中东战争推升通胀，市场预期升息。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://finance.sina.com.cn/money/fund/jjgsgd/2026-05-28/doc-inhznrai7966934.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "金价加速下跌，有效跌破200日均线，为牛市以来首次。"
+        },
+        {
+          "sourceId": "ev-6-5",
+          "url": "https://www.chnfund.com/article/AR397c72a5-e4cc-0ba6-6c69-3a21b8c97aa4",
+          "title": "中国基金报",
+          "publisher": "中国基金报",
+          "kind": "UNKNOWN",
+          "content": "6月8日现货黄金跌破4300美元，COMEX黄金期货较年内高点跌超18%。"
+        },
+        {
+          "sourceId": "ev-6-6",
+          "url": "https://caifuhao.eastmoney.com/news/20260609144222553466690",
+          "title": "东方财富网",
+          "publisher": "东方财富网",
+          "kind": "UNKNOWN",
+          "content": "美国5月非农新增17.2万人（预期8.5万），失业率4.3%，6月不降息概率97.1%，12月加息概率升至70%-76%。"
+        },
+        {
+          "sourceId": "ev-6-7",
+          "url": "https://www.21jingji.com/article/20260606/herald/89cdee99a94f393cf333155f9bb4f8c8.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "金价重挫3.25%报4328.92美元，较年内高点5598.75美元下跌22.5%，进入技术性熊市。"
+        },
+        {
+          "sourceId": "ev-6-8",
+          "url": "https://zh.tradingeconomics.com/commodity/gold",
+          "title": "Trading Economics",
+          "publisher": "Trading Economics",
+          "kind": "UNKNOWN",
+          "content": "金价跌至4300美元，5月通胀预期升至4.2%，12月加息概率约70%。"
+        },
+        {
+          "sourceId": "ev-6-9",
+          "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3450950QCKDERIBPZZFA",
+          "title": "大众新闻",
+          "publisher": "大众新闻",
+          "kind": "UNKNOWN",
+          "content": "金饰克价较年内高点下跌约25%（周生生跌431元至1277元等）。"
+        },
+        {
+          "sourceId": "ev-6-10",
+          "url": "http://www.jjckb.cn/opinion/2013-04/19/content_440460.htm",
+          "title": "经济参考网",
+          "publisher": "经济参考网",
+          "kind": "UNKNOWN",
+          "content": "黄金进入熊市是全球经济福音（2013年旧文，不相关）。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-6"
+      ],
+      "gold": "refute",
+      "labelNote": "ev-6-6 写的是非农超预期、6 月不降息概率 97.1%、12 月加息概率上升，方向相反。"
+    },
+    {
+      "caseId": "holdout-w24-27",
+      "week": "2026-W24",
+      "eventId": "evt-7",
+      "eventTitle": "起底羞羞色漫背后关联公司",
+      "claim": "警方打掉6款淫秽漫画APP，查冻涉案资金5100余万元",
+      "sources": [
+        {
+          "sourceId": "ev-7-1",
+          "url": "https://www.163.com/dy/article/KV4FJS07051494GR.html",
+          "title": "网易订阅（转载央视）",
+          "publisher": "网易订阅（转载央视）",
+          "kind": "UNKNOWN",
+          "content": "央视曝光：境外团伙搭色情网站围猎中国青少年，网站浏览量超1亿次，资金流水高达1200万元，境内人员用虚拟货币洗钱转移赃款，30多人被抓。"
+        },
+        {
+          "sourceId": "ev-7-2",
+          "url": "https://www.thepaper.cn/newsDetail_forward_19592402",
+          "title": "澎湃新闻",
+          "publisher": "澎湃新闻",
+          "kind": "UNKNOWN",
+          "content": "警方打掉一个搭建运营淫秽色情漫画APP牟利的犯罪团伙，抓获64名骨干成员，摧毁6款淫秽漫画APP，查冻涉案资金5100余万元。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-7-2"
+      ],
+      "gold": "support",
+      "labelNote": "ev-7-2 原文写明摧毁 6 款 APP、查冻 5100 余万元。"
+    },
+    {
+      "caseId": "holdout-w26-28",
+      "week": "2026-W26",
+      "eventId": "evt-4",
+      "eventTitle": "DeepSeek为何大规模招人",
+      "claim": "DeepSeek超过ChatGPT成为美国苹果应用商店下载量最大的免费应用",
+      "sources": [
+        {
+          "sourceId": "ev-4-1",
+          "url": "https://www.weforum.org/stories/authors/charlotte-edmond/",
+          "title": "世界经济论坛（WEF）",
+          "publisher": "世界经济论坛（WEF）",
+          "kind": "UNKNOWN",
+          "content": "开源AI意味着什么，DeepSeek为何与众不同？DeepSeek已经撼动了人工智能行业，超过ChatGPT成为美国苹果应用商店下载量最大的免费应用。"
+        },
+        {
+          "sourceId": "ev-4-2",
+          "url": "https://normaluhr.github.io/2025/01/20/deepseek-r1/",
+          "title": "Normaluhr博客",
+          "publisher": "Normaluhr博客",
+          "kind": "UNKNOWN",
+          "content": "DeepSeek-R1为大模型推理领域带来新挑战，其核心假设简约，不依赖于大规模精细标注数据。"
+        },
+        {
+          "sourceId": "ev-4-3",
+          "url": "https://www.moomoo.com/news/post/49046087/deepseek-is-stirring-up-a-huge-wave-of-ai-investment",
+          "title": "Moomoo投资平台",
+          "publisher": "Moomoo投资平台",
+          "kind": "UNKNOWN",
+          "content": "以DeepSeek为代表的突破型AI技术发展，以及经济模式变化，将对中国市场的投资回报前景带来更大规模影响。"
+        },
+        {
+          "sourceId": "ev-4-4",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+          "title": "Hugging Face",
+          "publisher": "Hugging Face",
+          "kind": "UNKNOWN",
+          "content": "DeepSeek-R1性能媲美OpenAI-o1，蒸馏模型可用于多种任务。"
+        },
+        {
+          "sourceId": "ev-4-5",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1203",
+          "title": "GitHub DeepSeek-V3 Issue",
+          "publisher": "GitHub DeepSeek-V3 Issue",
+          "kind": "UNKNOWN",
+          "content": "讨论DeepSeek-V3.2增强路线图，涉及计算瓶颈、参数规模等，暗示持续研发投入。"
+        },
+        {
+          "sourceId": "ev-4-6",
+          "url": "https://x.com/kyleichan/status/2050744644372148291",
+          "title": "X（原Twitter）",
+          "publisher": "X（原Twitter）",
+          "kind": "UNKNOWN",
+          "content": "讨论为何DeepSeek-V4开发耗时长久，提及多项系统级创新并行。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-4-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-4-1 原文与断言一致。"
+    },
+    {
+      "caseId": "holdout-w26-29",
+      "week": "2026-W26",
+      "eventId": "evt-4",
+      "eventTitle": "DeepSeek为何大规模招人",
+      "claim": "DeepSeek正在大规模招聘数千人",
+      "sources": [
+        {
+          "sourceId": "ev-4-1",
+          "url": "https://www.weforum.org/stories/authors/charlotte-edmond/",
+          "title": "世界经济论坛（WEF）",
+          "publisher": "世界经济论坛（WEF）",
+          "kind": "UNKNOWN",
+          "content": "开源AI意味着什么，DeepSeek为何与众不同？DeepSeek已经撼动了人工智能行业，超过ChatGPT成为美国苹果应用商店下载量最大的免费应用。"
+        },
+        {
+          "sourceId": "ev-4-2",
+          "url": "https://normaluhr.github.io/2025/01/20/deepseek-r1/",
+          "title": "Normaluhr博客",
+          "publisher": "Normaluhr博客",
+          "kind": "UNKNOWN",
+          "content": "DeepSeek-R1为大模型推理领域带来新挑战，其核心假设简约，不依赖于大规模精细标注数据。"
+        },
+        {
+          "sourceId": "ev-4-3",
+          "url": "https://www.moomoo.com/news/post/49046087/deepseek-is-stirring-up-a-huge-wave-of-ai-investment",
+          "title": "Moomoo投资平台",
+          "publisher": "Moomoo投资平台",
+          "kind": "UNKNOWN",
+          "content": "以DeepSeek为代表的突破型AI技术发展，以及经济模式变化，将对中国市场的投资回报前景带来更大规模影响。"
+        },
+        {
+          "sourceId": "ev-4-4",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+          "title": "Hugging Face",
+          "publisher": "Hugging Face",
+          "kind": "UNKNOWN",
+          "content": "DeepSeek-R1性能媲美OpenAI-o1，蒸馏模型可用于多种任务。"
+        },
+        {
+          "sourceId": "ev-4-5",
+          "url": "https://github.com/deepseek-ai/DeepSeek-V3/issues/1203",
+          "title": "GitHub DeepSeek-V3 Issue",
+          "publisher": "GitHub DeepSeek-V3 Issue",
+          "kind": "UNKNOWN",
+          "content": "讨论DeepSeek-V3.2增强路线图，涉及计算瓶颈、参数规模等，暗示持续研发投入。"
+        },
+        {
+          "sourceId": "ev-4-6",
+          "url": "https://x.com/kyleichan/status/2050744644372148291",
+          "title": "X（原Twitter）",
+          "publisher": "X（原Twitter）",
+          "kind": "UNKNOWN",
+          "content": "讨论为何DeepSeek-V4开发耗时长久，提及多项系统级创新并行。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-4-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-4-1 只写下载量排名，没有招聘人数。"
+    },
+    {
+      "caseId": "holdout-w26-30",
+      "week": "2026-W26",
+      "eventId": "evt-5",
+      "eventTitle": "苹果产品全球涨价",
+      "claim": "苹果对Mac、iPad等硬件产品全球提价，涨幅最高达300美元",
+      "sources": [
+        {
+          "sourceId": "ev-5-1",
+          "url": "https://wallstreetcn.com/articles/3775556",
+          "title": "华尔街见闻",
+          "publisher": "华尔街见闻",
+          "kind": "UNKNOWN",
+          "content": "苹果公司周四宣布对Mac、iPad及多款硬件产品实施全球提价，涨幅最高达300美元，为近年最大规模调价。"
+        },
+        {
+          "sourceId": "ev-5-2",
+          "url": "https://t.me/solidot/30145",
+          "title": "Solidot",
+          "publisher": "Solidot",
+          "kind": "UNKNOWN",
+          "content": "库克在涨价前数天透露，公司一直在抵抗涨价但已到临界点，不得不提高iPad和Mac价格。"
+        },
+        {
+          "sourceId": "ev-5-3",
+          "url": "https://m.ithome.com/html/966709.htm",
+          "title": "IT之家",
+          "publisher": "IT之家",
+          "kind": "UNKNOWN",
+          "content": "彭博社记者马克·古尔曼在X平台表示，苹果产品涨价很快就落地，不会拖到秋季。"
+        },
+        {
+          "sourceId": "ev-5-4",
+          "url": "https://linux.do/t/topic/2478691",
+          "title": "LINUX DO论坛",
+          "publisher": "LINUX DO论坛",
+          "kind": "UNKNOWN",
+          "content": "用户发帖调侃Apple TV涨价后成为“理财产品”，黄牛囤货现象引发讨论。"
+        },
+        {
+          "sourceId": "ev-5-5",
+          "url": "https://www.zhiguf.com/focusnews_detail/2299046",
+          "title": "指股网",
+          "publisher": "指股网",
+          "kind": "UNKNOWN",
+          "content": "苹果Mac Mini起售价大涨200美元，256GB款取消，512GB成为新起点，AI需求与供应链紧张被指为主因。"
+        },
+        {
+          "sourceId": "ev-5-6",
+          "url": "https://www.tmtpost.com/video/7524353.html",
+          "title": "钛媒体",
+          "publisher": "钛媒体",
+          "kind": "UNKNOWN",
+          "content": "分析认为iPhone在中国市场根本不会涨价，因中国供应链和市场竞争特殊。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-5-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-5-1 原文写明全球提价、涨幅最高 300 美元。"
+    },
+    {
+      "caseId": "holdout-w26-31",
+      "week": "2026-W26",
+      "eventId": "evt-5",
+      "eventTitle": "苹果产品全球涨价",
+      "claim": "苹果Mac Mini起售价上涨200美元",
+      "sources": [
+        {
+          "sourceId": "ev-5-1",
+          "url": "https://wallstreetcn.com/articles/3775556",
+          "title": "华尔街见闻",
+          "publisher": "华尔街见闻",
+          "kind": "UNKNOWN",
+          "content": "苹果公司周四宣布对Mac、iPad及多款硬件产品实施全球提价，涨幅最高达300美元，为近年最大规模调价。"
+        },
+        {
+          "sourceId": "ev-5-2",
+          "url": "https://t.me/solidot/30145",
+          "title": "Solidot",
+          "publisher": "Solidot",
+          "kind": "UNKNOWN",
+          "content": "库克在涨价前数天透露，公司一直在抵抗涨价但已到临界点，不得不提高iPad和Mac价格。"
+        },
+        {
+          "sourceId": "ev-5-3",
+          "url": "https://m.ithome.com/html/966709.htm",
+          "title": "IT之家",
+          "publisher": "IT之家",
+          "kind": "UNKNOWN",
+          "content": "彭博社记者马克·古尔曼在X平台表示，苹果产品涨价很快就落地，不会拖到秋季。"
+        },
+        {
+          "sourceId": "ev-5-4",
+          "url": "https://linux.do/t/topic/2478691",
+          "title": "LINUX DO论坛",
+          "publisher": "LINUX DO论坛",
+          "kind": "UNKNOWN",
+          "content": "用户发帖调侃Apple TV涨价后成为“理财产品”，黄牛囤货现象引发讨论。"
+        },
+        {
+          "sourceId": "ev-5-5",
+          "url": "https://www.zhiguf.com/focusnews_detail/2299046",
+          "title": "指股网",
+          "publisher": "指股网",
+          "kind": "UNKNOWN",
+          "content": "苹果Mac Mini起售价大涨200美元，256GB款取消，512GB成为新起点，AI需求与供应链紧张被指为主因。"
+        },
+        {
+          "sourceId": "ev-5-6",
+          "url": "https://www.tmtpost.com/video/7524353.html",
+          "title": "钛媒体",
+          "publisher": "钛媒体",
+          "kind": "UNKNOWN",
+          "content": "分析认为iPhone在中国市场根本不会涨价，因中国供应链和市场竞争特殊。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-5-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "Mac Mini 涨价 200 美元在 ev-5-5；ev-5-1 只给最高涨幅。"
+    },
+    {
+      "caseId": "holdout-w26-32",
+      "week": "2026-W26",
+      "eventId": "evt-6",
+      "eventTitle": "亚洲市场暴跌及A股调整",
+      "claim": "美国通胀就业数据超预期，降息预期延后",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://stcn.com/topic/detail/356.html",
+          "title": "证券时报",
+          "publisher": "证券时报",
+          "kind": "UNKNOWN",
+          "content": "8月5日，亚太及欧美主要股市大幅下跌，日经225指数创1987年以来最大单日跌幅，全球股市剧烈震荡。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://stcn.com/article/detail/3506459.html",
+          "title": "证券时报",
+          "publisher": "证券时报",
+          "kind": "UNKNOWN",
+          "content": "11月21日，A股市场出现显著调整，主要受到外部市场波动的负面冲击，受美股跳水情绪传导，亚太市场普遍承压。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://www.21jingji.com/article/20260607/herald/a525b9631473ab0fe85e148b625e41fe.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "刚过去交易周（6月1日至5日），A股先涨后跌，科技股抱团出现松动，博通股价暴跌拖累全球半导体股票，美日韩股市大跌。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://www.sina.cn/news/detail/5313100506992937.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "全球资产全线下跌，美股纳指暴跌超4%，韩国KOSPI暴跌9.99%触发熔断，A股创业板跌超4%，大宗商品、加密货币崩跌，比特币腰斩，40万人爆仓。核心诱因是美国通胀就业数据超预期，降息预期延后，美债收益率走高，美元虹吸全球资金。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-4"
+      ],
+      "gold": "support",
+      "labelNote": "ev-6-4 原文写明数据超预期、降息预期延后。"
+    },
+    {
+      "caseId": "holdout-w26-33",
+      "week": "2026-W26",
+      "eventId": "evt-6",
+      "eventTitle": "亚洲市场暴跌及A股调整",
+      "claim": "核心诱因是通胀数据低于预期、降息提前",
+      "sources": [
+        {
+          "sourceId": "ev-6-1",
+          "url": "https://stcn.com/topic/detail/356.html",
+          "title": "证券时报",
+          "publisher": "证券时报",
+          "kind": "UNKNOWN",
+          "content": "8月5日，亚太及欧美主要股市大幅下跌，日经225指数创1987年以来最大单日跌幅，全球股市剧烈震荡。"
+        },
+        {
+          "sourceId": "ev-6-2",
+          "url": "https://stcn.com/article/detail/3506459.html",
+          "title": "证券时报",
+          "publisher": "证券时报",
+          "kind": "UNKNOWN",
+          "content": "11月21日，A股市场出现显著调整，主要受到外部市场波动的负面冲击，受美股跳水情绪传导，亚太市场普遍承压。"
+        },
+        {
+          "sourceId": "ev-6-3",
+          "url": "https://www.21jingji.com/article/20260607/herald/a525b9631473ab0fe85e148b625e41fe.html",
+          "title": "21经济网",
+          "publisher": "21经济网",
+          "kind": "UNKNOWN",
+          "content": "刚过去交易周（6月1日至5日），A股先涨后跌，科技股抱团出现松动，博通股价暴跌拖累全球半导体股票，美日韩股市大跌。"
+        },
+        {
+          "sourceId": "ev-6-4",
+          "url": "https://www.sina.cn/news/detail/5313100506992937.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "全球资产全线下跌，美股纳指暴跌超4%，韩国KOSPI暴跌9.99%触发熔断，A股创业板跌超4%，大宗商品、加密货币崩跌，比特币腰斩，40万人爆仓。核心诱因是美国通胀就业数据超预期，降息预期延后，美债收益率走高，美元虹吸全球资金。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-6-4"
+      ],
+      "gold": "refute",
+      "labelNote": "ev-6-4 写的是超预期、降息延后，与断言方向相反。"
+    },
+    {
+      "caseId": "holdout-w27-34",
+      "week": "2026-W27",
+      "eventId": "evt-2",
+      "eventTitle": "美国近12万名科技员工被解雇",
+      "claim": "2026年至今全球科技行业累计裁员超过12万人，涉及202家公司",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://finance.sina.com.cn/wm/2026-06-29/doc-iniezsvh7133765.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "美国科技公司Meta于5月裁员10%，大约8000人，旨在精简业务并计划今年在AI基础设施上投入最高1350亿美元。学者建议缩短周工时保就业。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://news.sina.cn/gj/2026-06-29/detail-inieznpa5587929.d.html?vt=4",
+          "title": "手机新浪网",
+          "publisher": "手机新浪网",
+          "kind": "UNKNOWN",
+          "content": "被裁员工迈克表示，人工智能正在毁掉软件工程学科和它创造的岗位，自己早已预感到失业是迟早的事。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://finance.creaders.net/2026/06/26/3019186.html",
+          "title": "万维读者网",
+          "publisher": "万维读者网",
+          "kind": "UNKNOWN",
+          "content": "根据Layoffs.fyi数据库，2026年至今全球科技行业累计裁员超过12万人，涉及202家公司。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://www.sohu.com/a/804822648_121124544",
+          "title": "搜狐",
+          "publisher": "搜狐",
+          "kind": "UNKNOWN",
+          "content": "科技公司招聘人员坦言对被解雇者的偏见比想象中更普遍，甚至将这些员工喻为餐桌剩菜。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-3"
+      ],
+      "gold": "support",
+      "labelNote": "ev-2-3 引用 Layoffs.fyi 数据，原文与断言一致。"
+    },
+    {
+      "caseId": "holdout-w27-35",
+      "week": "2026-W27",
+      "eventId": "evt-2",
+      "eventTitle": "美国近12万名科技员工被解雇",
+      "claim": "Meta于5月裁员约8000人",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://finance.sina.com.cn/wm/2026-06-29/doc-iniezsvh7133765.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "美国科技公司Meta于5月裁员10%，大约8000人，旨在精简业务并计划今年在AI基础设施上投入最高1350亿美元。学者建议缩短周工时保就业。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://news.sina.cn/gj/2026-06-29/detail-inieznpa5587929.d.html?vt=4",
+          "title": "手机新浪网",
+          "publisher": "手机新浪网",
+          "kind": "UNKNOWN",
+          "content": "被裁员工迈克表示，人工智能正在毁掉软件工程学科和它创造的岗位，自己早已预感到失业是迟早的事。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://finance.creaders.net/2026/06/26/3019186.html",
+          "title": "万维读者网",
+          "publisher": "万维读者网",
+          "kind": "UNKNOWN",
+          "content": "根据Layoffs.fyi数据库，2026年至今全球科技行业累计裁员超过12万人，涉及202家公司。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://www.sohu.com/a/804822648_121124544",
+          "title": "搜狐",
+          "publisher": "搜狐",
+          "kind": "UNKNOWN",
+          "content": "科技公司招聘人员坦言对被解雇者的偏见比想象中更普遍，甚至将这些员工喻为餐桌剩菜。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-1"
+      ],
+      "gold": "support",
+      "labelNote": "ev-2-1 原文写明 Meta 5 月裁员 10%、约 8000 人。"
+    },
+    {
+      "caseId": "holdout-w27-36",
+      "week": "2026-W27",
+      "eventId": "evt-2",
+      "eventTitle": "美国近12万名科技员工被解雇",
+      "claim": "美国科技行业裁员全部由人工智能导致",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://finance.sina.com.cn/wm/2026-06-29/doc-iniezsvh7133765.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "美国科技公司Meta于5月裁员10%，大约8000人，旨在精简业务并计划今年在AI基础设施上投入最高1350亿美元。学者建议缩短周工时保就业。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://news.sina.cn/gj/2026-06-29/detail-inieznpa5587929.d.html?vt=4",
+          "title": "手机新浪网",
+          "publisher": "手机新浪网",
+          "kind": "UNKNOWN",
+          "content": "被裁员工迈克表示，人工智能正在毁掉软件工程学科和它创造的岗位，自己早已预感到失业是迟早的事。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://finance.creaders.net/2026/06/26/3019186.html",
+          "title": "万维读者网",
+          "publisher": "万维读者网",
+          "kind": "UNKNOWN",
+          "content": "根据Layoffs.fyi数据库，2026年至今全球科技行业累计裁员超过12万人，涉及202家公司。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://www.sohu.com/a/804822648_121124544",
+          "title": "搜狐",
+          "publisher": "搜狐",
+          "kind": "UNKNOWN",
+          "content": "科技公司招聘人员坦言对被解雇者的偏见比想象中更普遍，甚至将这些员工喻为餐桌剩菜。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-2"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-2-2 只有一名被裁员工的个人判断，不能支持“全部由 AI 导致”。"
+    },
+    {
+      "caseId": "holdout-w29-37",
+      "week": "2026-W29",
+      "eventId": "evt-2",
+      "eventTitle": "Modernizing Property Tax Assessments in Allegheny County",
+      "claim": "阿拉格尼县房产税评估改革已获县议会通过",
+      "sources": [
+        {
+          "sourceId": "ev-2-1",
+          "url": "https://www.publicsource.org/allegheny-county-property-tax-assessments-unbalanced-history-chris-briem/",
+          "title": "PublicSource",
+          "publisher": "PublicSource",
+          "kind": "UNKNOWN",
+          "content": "深度报道揭示阿拉格尼县冻结评估十年，造成纳税人间赢家与输家，评估公平性在法庭受到挑战。"
+        },
+        {
+          "sourceId": "ev-2-2",
+          "url": "https://www.prohousingpgh.org/blog/new-report-modernizing-pr...",
+          "title": "Pro-Housing Pittsburgh",
+          "publisher": "Pro-Housing Pittsburgh",
+          "kind": "UNKNOWN",
+          "content": "政策报告提议用开源工具现代化房产税评估，解决长期存在的评估过时问题。"
+        },
+        {
+          "sourceId": "ev-2-3",
+          "url": "https://www.pghfirm.com/blog/secrets-to-winning-your-allegheny-county-tax-appeal",
+          "title": "Pittsburgh Law Firm",
+          "publisher": "Pittsburgh Law Firm",
+          "kind": "UNKNOWN",
+          "content": "律师事务所宣传上诉技巧，指出COVID-19影响评估流程，强调业主需了解两阶段上诉程序。"
+        },
+        {
+          "sourceId": "ev-2-4",
+          "url": "https://triblive.com/news/partner-news/fighting-unfair-property-tax-assessments-in-allegheny-county/",
+          "title": "TribLive (Partner News)",
+          "publisher": "TribLive (Partner News)",
+          "kind": "UNKNOWN",
+          "content": "律师团队宣传可帮助业主对抗不公评估，指出大量房产被过度评估。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-2-2"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-2-2 是一份政策报告的建议，未写县议会通过。"
+    },
+    {
+      "caseId": "holdout-w29-38",
+      "week": "2026-W29",
+      "eventId": "evt-3",
+      "eventTitle": "长鑫科技超6000员工获股份",
+      "claim": "朱一明承诺自持7.68亿股用于员工激励",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://finance.sina.com.cn/wm/2026-05-27/doc-inhzkfvh0592049.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技市值有望冲击2万亿，超6000人次员工获授股份，不少人或成千万富翁。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.sina.cn/news/detail/5319972311279528.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "离开长鑫的年轻人称“年薪30万，月加班80小时”，未听说股权激励；公司IPO在即，6000员工获股份，千万富翁或批量诞生。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://m.sohu.com/a/1049368704_100126234?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "搜狐网",
+          "publisher": "搜狐网",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技7月16日新股申购，募资295亿元，成为科创板第二大、今年最大IPO；公司在校招中异常火爆。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://finance.sina.com.cn/jjxw/2026-07-12/doc-inihpiqa2765206.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "招股书显示两期员工持股计划，第一期授予价1.05元覆盖3596人次，第二期授予价0.108元覆盖3164人次。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://finance.sina.com.cn/jjxw/2026-05-23/doc-inhywcxs5506136.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "朱一明承诺自持7.68亿股用于员工激励，上市36个月后10年内分配，激励股份市值或超百亿。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://finance.ifeng.com/c/8tY7D6N3UGJ",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "长鑫存储重磅上市，近两万员工集体躺赢，数千核心骨干有望实现财富自由。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://www.sina.cn/news/detail/5320106772270415.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "有员工因工作强度离开长鑫，月加班80小时，未听说股权激励；公司IPO或批量诞生千万富翁。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-5"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-5 原文写明朱一明承诺自持 7.68 亿股用于员工激励。"
+    },
+    {
+      "caseId": "holdout-w29-39",
+      "week": "2026-W29",
+      "eventId": "evt-3",
+      "eventTitle": "长鑫科技超6000员工获股份",
+      "claim": "两期员工持股计划覆盖3596人次和3164人次",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://finance.sina.com.cn/wm/2026-05-27/doc-inhzkfvh0592049.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技市值有望冲击2万亿，超6000人次员工获授股份，不少人或成千万富翁。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.sina.cn/news/detail/5319972311279528.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "离开长鑫的年轻人称“年薪30万，月加班80小时”，未听说股权激励；公司IPO在即，6000员工获股份，千万富翁或批量诞生。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://m.sohu.com/a/1049368704_100126234?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "搜狐网",
+          "publisher": "搜狐网",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技7月16日新股申购，募资295亿元，成为科创板第二大、今年最大IPO；公司在校招中异常火爆。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://finance.sina.com.cn/jjxw/2026-07-12/doc-inihpiqa2765206.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "招股书显示两期员工持股计划，第一期授予价1.05元覆盖3596人次，第二期授予价0.108元覆盖3164人次。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://finance.sina.com.cn/jjxw/2026-05-23/doc-inhywcxs5506136.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "朱一明承诺自持7.68亿股用于员工激励，上市36个月后10年内分配，激励股份市值或超百亿。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://finance.ifeng.com/c/8tY7D6N3UGJ",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "长鑫存储重磅上市，近两万员工集体躺赢，数千核心骨干有望实现财富自由。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://www.sina.cn/news/detail/5320106772270415.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "有员工因工作强度离开长鑫，月加班80小时，未听说股权激励；公司IPO或批量诞生千万富翁。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-4"
+      ],
+      "gold": "support",
+      "labelNote": "ev-3-4 原文写明第一期覆盖 3596 人次、第二期 3164 人次。"
+    },
+    {
+      "caseId": "holdout-w29-40",
+      "week": "2026-W29",
+      "eventId": "evt-3",
+      "eventTitle": "长鑫科技超6000员工获股份",
+      "claim": "长鑫科技市值已突破2万亿元",
+      "sources": [
+        {
+          "sourceId": "ev-3-1",
+          "url": "https://finance.sina.com.cn/wm/2026-05-27/doc-inhzkfvh0592049.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技市值有望冲击2万亿，超6000人次员工获授股份，不少人或成千万富翁。"
+        },
+        {
+          "sourceId": "ev-3-2",
+          "url": "https://www.sina.cn/news/detail/5319972311279528.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "离开长鑫的年轻人称“年薪30万，月加班80小时”，未听说股权激励；公司IPO在即，6000员工获股份，千万富翁或批量诞生。"
+        },
+        {
+          "sourceId": "ev-3-3",
+          "url": "https://m.sohu.com/a/1049368704_100126234?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "搜狐网",
+          "publisher": "搜狐网",
+          "kind": "UNKNOWN",
+          "content": "长鑫科技7月16日新股申购，募资295亿元，成为科创板第二大、今年最大IPO；公司在校招中异常火爆。"
+        },
+        {
+          "sourceId": "ev-3-4",
+          "url": "https://finance.sina.com.cn/jjxw/2026-07-12/doc-inihpiqa2765206.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "招股书显示两期员工持股计划，第一期授予价1.05元覆盖3596人次，第二期授予价0.108元覆盖3164人次。"
+        },
+        {
+          "sourceId": "ev-3-5",
+          "url": "https://finance.sina.com.cn/jjxw/2026-05-23/doc-inhywcxs5506136.shtml",
+          "title": "新浪财经",
+          "publisher": "新浪财经",
+          "kind": "UNKNOWN",
+          "content": "朱一明承诺自持7.68亿股用于员工激励，上市36个月后10年内分配，激励股份市值或超百亿。"
+        },
+        {
+          "sourceId": "ev-3-6",
+          "url": "https://finance.ifeng.com/c/8tY7D6N3UGJ",
+          "title": "凤凰网",
+          "publisher": "凤凰网",
+          "kind": "UNKNOWN",
+          "content": "长鑫存储重磅上市，近两万员工集体躺赢，数千核心骨干有望实现财富自由。"
+        },
+        {
+          "sourceId": "ev-3-7",
+          "url": "https://www.sina.cn/news/detail/5320106772270415.html",
+          "title": "新浪新闻",
+          "publisher": "新浪新闻",
+          "kind": "UNKNOWN",
+          "content": "有员工因工作强度离开长鑫，月加班80小时，未听说股权激励；公司IPO或批量诞生千万富翁。"
+        }
+      ],
+      "citedSourceIds": [
+        "ev-3-1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "ev-3-1 写的是市值有望冲击 2 万亿，不是已突破。"
+    }
+  ]
+}

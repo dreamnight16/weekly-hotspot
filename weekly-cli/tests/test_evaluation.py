@@ -55,8 +55,15 @@ class TestUnfoundedAttributionRate:
 
 
 class TestEvidenceCoverage:
-    def test_no_high_risk_claims_is_full_coverage(self):
-        assert evidence_coverage([]) == 1.0
+    def test_no_high_risk_claims_is_not_applicable(self):
+        """An empty risk set is not evidence of coverage.
+
+        This is the regression for the old behaviour, which returned 1.0 and
+        let a case that produced no claims score as fully covered.
+        """
+        result = evidence_coverage([])
+        assert result is None
+        assert result != 1.0
 
     def test_partial(self):
         claims = [
@@ -99,6 +106,20 @@ class TestSummarize:
         assert out["cases"] == 2
         assert out["unsupported_fact_rate"] == 0.5
 
+    def test_skips_unavailable_coverage(self):
+        results = [
+            {"caseId": "a", "evidence_coverage": 1.0},
+            {"caseId": "b", "evidence_coverage": None},
+        ]
+        out = summarize(results)
+        assert out["evidence_coverage"] == 1.0
+        assert out["evidence_coverage_na"] == 1
+
+    def test_coverage_all_unavailable(self):
+        out = summarize([{"caseId": "a", "evidence_coverage": None}])
+        assert out["evidence_coverage"] is None
+        assert out["evidence_coverage_na"] == 1
+
 
 class TestRunCase:
     def _case(self, **kwargs):
@@ -128,6 +149,11 @@ class TestRunCase:
         case = self._case()
         result = run_case(case)
         assert not any("确定语气" in v for v in result["violations"])
+
+    def test_empty_analysis_reports_coverage_as_na(self):
+        result = run_case({"caseId": "empty", "analysis": {}, "sources": []})
+        assert result["evidence_coverage"] is None
+        assert result["violations"] == []
 
 
 class TestLoadCases:
@@ -170,3 +196,15 @@ class TestFormatReport:
         text = format_report(run_all())
         assert "错误动机归因率" in text
         assert "有效分析保留率" in text
+
+    def test_renders_unavailable_coverage_as_na(self):
+        text = format_report(
+            {
+                "cases": 1,
+                "evidence_coverage": None,
+                "evidence_coverage_na": 1,
+                "failed_cases": [],
+            }
+        )
+        assert "关键断言证据覆盖率 n/a" in text
+        assert "1 个案例无高风险断言" in text
