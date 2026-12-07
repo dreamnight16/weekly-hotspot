@@ -781,9 +781,11 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 
   .phase-body {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2rem;
     padding: clamp(1.75rem, 4vw, 2.75rem) var(--site-gutter);
   }
+  .phase-body > * { min-width: 0; }
 
   .ledger {
     display: grid;
@@ -894,8 +896,10 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 
   .sub-section {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
   }
+  .sub-section > * { min-width: 0; }
   .sub-title {
     font-size: 1.375rem;
     padding-bottom: 0.5rem;
@@ -1194,6 +1198,7 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
     flex-wrap: wrap;
     gap: 0.35rem;
   }
+  .score-facts .chip { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
   .score-body {
     display: grid;
     gap: 1rem;

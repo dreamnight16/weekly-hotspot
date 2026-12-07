@@ -11,6 +11,12 @@ Collects weekly hotspot material, builds an evidence dossier **before** analysis
 
 *Data flow as implemented. Counts and scores come from the committed fixtures; this is a technical chart, not a product screenshot.*
 
+![Dianalyze web home at 1440×900 (desktop)](web/public/images/home-1440.png)
+
+![Dianalyze web home at 390×844 (mobile)](web/public/images/home-390.png)
+
+*Dianalyze web build, 2026-W41: desktop 1440×900 and mobile 390×844. Captured from the local Astro build of this commit. The mobile image is a real 390 px viewport, not a scaled desktop screenshot.*
+
 ## Architecture
 
 ```

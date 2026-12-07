@@ -1,3 +1,6 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 *.py text eol=lf
+
+# Vendored DNDL files are checked against upstream by SHA-256.
+web/public/vendor/dndl/** -text

@@ -12,8 +12,11 @@ const blocks = summaryBlocks(week);
 
 <section class="section summary" id="summary" aria-labelledby="summary-title">
   <div class="section-head">
-    <p class="kicker">SYNTHESIS</p>
-    <h2 id="summary-title">本期综合</h2>
+    <div>
+      <p class="d-kicker">SYNTHESIS</p>
+      <h2 id="summary-title">本期综合</h2>
+    </div>
+    <p class="count">{blocks.length} 段</p>
   </div>
 
   {blocks.length > 0 ? (
@@ -50,53 +53,3 @@ const blocks = summaryBlocks(week);
     </p>
   )}
 </section>
-
-<style>
-  .summary-note {
-    padding: 0.9rem 0;
-    font-size: 0.875rem;
-    color: var(--dn-text-secondary);
-    max-width: 76ch;
-  }
-  .summary-empty {
-    margin-top: 1.25rem;
-    font-size: 0.9375rem;
-    line-height: 1.8;
-    color: var(--dn-text-secondary);
-    max-width: 76ch;
-  }
-  .summary-blocks {
-    display: grid;
-    gap: 0;
-    border-top: 1px solid var(--dn-divider);
-  }
-  .summary-block {
-    display: grid;
-    gap: 0.5rem;
-    padding: 1.5rem 0;
-    border-bottom: 1px solid var(--dn-divider);
-  }
-  @media (min-width: 860px) {
-    .summary-block {
-      grid-template-columns: 12rem minmax(0, 1fr);
-      gap: 2rem;
-    }
-  }
-  .summary-rail h3 {
-    font-size: 1.25rem;
-  }
-  .summary-source {
-    margin-top: 0.25rem;
-    font-size: 0.75rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--dn-text-secondary);
-  }
-  .summary-text {
-    font-family: var(--dn-font-display);
-    font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
-    font-weight: var(--dn-weight-body);
-    line-height: 1.85;
-    max-width: 72ch;
-  }
-</style>

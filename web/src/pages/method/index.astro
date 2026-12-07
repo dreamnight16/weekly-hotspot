@@ -79,27 +79,25 @@ const generations = [
   title="方法论与证据层 — 格物 Dianalyze"
   description="格物（Dianalyze）的五阶段分析方法、证据层规则与两代数据结构说明。"
 >
-  <section class="hero field field-amber" aria-labelledby="method-title">
-    <div class="shell hero-grid">
-      <div>
-        <p class="hero-back"><a href="/">← 期次索引</a></p>
-        <p class="kicker">METHOD · EVIDENCE LAYER</p>
-        <h1 class="display" id="method-title">先建证据，<br />再作判断</h1>
-      </div>
-      <p class="hero-note">
-        本站只呈现流水线真实写出的字段：判断、依据、分歧与未解决的问题同时保留。
-        没有数据的部分显示为「未记录」，不用推测填充。
-      </p>
+  <section class="method-hero" aria-labelledby="method-title">
+    <div>
+      <a class="back-link" href="/">← 期次档案</a>
+      <p class="d-kicker">METHOD · EVIDENCE LAYER</p>
+      <h1 id="method-title">先建证据，<br />再作判断</h1>
     </div>
+    <p class="hero-note">
+      本站只呈现流水线真实写出的字段：判断、依据、分歧与未解决的问题同时保留。
+      没有数据的部分显示为「未记录」，不用推测填充。
+    </p>
   </section>
 
   <section class="section" aria-labelledby="loop-title">
     <div class="shell">
       <div class="section-head">
-        <p class="kicker">CLOSED LOOP</p>
+        <p class="d-kicker">CLOSED LOOP</p>
         <h2 id="loop-title">证据链闭环</h2>
       </div>
-      <p class="lede loop-note">
+      <p class="lede">
         格物不是一次性生成，而是一个闭环：检索先于分析，关键断言带类型与核验状态，
         关于动机的推断只能以假设形式出现。
       </p>
@@ -117,7 +115,7 @@ const generations = [
   <section class="section" aria-labelledby="stages-title">
     <div class="shell">
       <div class="section-head">
-        <p class="kicker">FIVE STAGES</p>
+        <p class="d-kicker">FIVE STAGES</p>
         <h2 id="stages-title">五个阶段</h2>
       </div>
       <ol class="stages">
@@ -138,7 +136,7 @@ const generations = [
   <section class="section" aria-labelledby="verify-title">
     <div class="shell">
       <div class="section-head">
-        <p class="kicker">VERIFICATION</p>
+        <p class="d-kicker">VERIFICATION</p>
         <h2 id="verify-title">核验、评级与审查</h2>
       </div>
       <div class="blocks">
@@ -207,7 +205,7 @@ const generations = [
   <section class="section" aria-labelledby="data-title">
     <div class="shell">
       <div class="section-head">
-        <p class="kicker">DATA</p>
+        <p class="d-kicker">DATA</p>
         <h2 id="data-title">两代数据结构</h2>
       </div>
       <p class="lede loop-note">
@@ -237,7 +235,7 @@ const generations = [
   <section class="section" aria-labelledby="site-title">
     <div class="shell">
       <div class="section-head">
-        <p class="kicker">THIS SITE</p>
+        <p class="d-kicker">THIS SITE</p>
         <h2 id="site-title">本站的取舍</h2>
       </div>
       <ul class="notes">
@@ -250,219 +248,3 @@ const generations = [
     </div>
   </section>
 </BaseLayout>
-
-<style>
-  .hero {
-    padding: clamp(1.5rem, 4vw, 2.5rem) 0 clamp(2rem, 5vw, 3.5rem);
-  }
-  .hero-grid {
-    display: grid;
-    gap: clamp(1.25rem, 4vw, 3rem);
-    grid-template-columns: minmax(0, 1fr);
-  }
-  @media (min-width: 900px) {
-    .hero-grid {
-      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-      align-items: end;
-    }
-  }
-  .hero-back a {
-    font-size: 0.9rem;
-  }
-  .hero h1 {
-    margin-top: 0.5rem;
-  }
-  .hero-note {
-    font-size: 1rem;
-    line-height: 1.8;
-    max-width: 46ch;
-    padding-top: 1rem;
-    border-top: 4px solid var(--dn-text-on-color);
-  }
-
-  .loop-note {
-    padding: 0.9rem 0 1.5rem;
-  }
-  .chain {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 0.75rem;
-    align-items: center;
-  }
-  .chain li {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
-  .chain-step {
-    display: inline-block;
-    padding: 0.5rem 0.9rem;
-    background: var(--dn-canvas);
-    border: 1px solid var(--dn-control-border);
-    font-weight: 600;
-    font-size: 0.9375rem;
-  }
-  .chain-arrow {
-    color: var(--dn-text-secondary);
-  }
-
-  .stages {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: grid;
-    gap: 0;
-    border-top: 1px solid var(--dn-divider);
-  }
-  .stage {
-    display: grid;
-    gap: 0.4rem;
-    padding: 1.25rem 0 1.25rem 1.25rem;
-    border-bottom: 1px solid var(--dn-divider);
-    border-left: 6px solid var(--dn-steel);
-  }
-  .stage-cyan { border-left-color: var(--dn-cyan); }
-  .stage-violet { border-left-color: var(--dn-violet); }
-  .stage-teal { border-left-color: var(--dn-teal); }
-  .stage-amber { border-left-color: var(--dn-amber); }
-  .stage-emerald { border-left-color: var(--dn-emerald); }
-  .stage-order {
-    font-size: 0.6875rem;
-    font-weight: var(--dn-weight-kicker);
-    letter-spacing: var(--dn-tracking-kicker);
-    color: var(--dn-text-secondary);
-  }
-  .stage h3 {
-    font-family: var(--dn-font-display);
-    font-size: 1.375rem;
-    font-weight: var(--dn-weight-display);
-  }
-  .stage p {
-    font-size: 0.9375rem;
-    line-height: 1.8;
-    color: var(--dn-text-secondary);
-    max-width: 76ch;
-  }
-
-  .blocks {
-    display: grid;
-    gap: 2rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-  @media (min-width: 900px) {
-    .blocks {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 2rem 3rem;
-    }
-  }
-  .block {
-    display: grid;
-    gap: 0.75rem;
-    align-content: start;
-  }
-  .block h3 {
-    font-family: var(--dn-font-display);
-    font-size: 1.25rem;
-    font-weight: var(--dn-weight-display);
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid var(--dn-text-primary);
-  }
-  .block-note {
-    font-size: 0.9375rem;
-    line-height: 1.8;
-    color: var(--dn-text-secondary);
-    max-width: 60ch;
-  }
-  .defs {
-    margin: 0;
-    display: grid;
-    gap: 0.75rem;
-  }
-  .defs > div {
-    display: grid;
-    gap: 0.2rem;
-    padding-left: 0.9rem;
-    border-left: 3px solid var(--dn-divider);
-  }
-  .defs dt {
-    font-weight: 600;
-    font-size: 0.9375rem;
-  }
-  .defs dd {
-    margin: 0;
-    font-size: 0.9rem;
-    line-height: 1.7;
-    color: var(--dn-text-secondary);
-  }
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-  }
-
-  .gens {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-  @media (min-width: 860px) {
-    .gens {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-  .gen {
-    display: grid;
-    gap: 0.6rem;
-    align-content: start;
-    padding: 1.25rem;
-    background: var(--dn-surface);
-    border-top: 4px solid var(--dn-steel);
-  }
-  .gen-teal { border-top-color: var(--dn-teal); }
-  .gen-violet { border-top-color: var(--dn-violet); }
-  .gen h3 {
-    font-family: var(--dn-font-display);
-    font-size: 1.375rem;
-    font-weight: var(--dn-weight-display);
-  }
-  .gen-weeks {
-    font-size: 0.8125rem;
-    font-weight: var(--dn-weight-kicker);
-    letter-spacing: 0.04em;
-    color: var(--dn-text-secondary);
-  }
-  .gen ul {
-    margin: 0;
-    padding-left: 1.1rem;
-    display: grid;
-    gap: 0.35rem;
-    font-size: 0.9375rem;
-    line-height: 1.7;
-  }
-
-  .notes {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 0.75rem;
-  }
-  .notes li {
-    padding-left: 1rem;
-    border-left: 3px solid var(--dn-teal);
-    font-size: 0.9375rem;
-    line-height: 1.75;
-    max-width: 78ch;
-  }
-
-  .table-note {
-    margin-top: 1.25rem;
-    font-size: 0.875rem;
-    line-height: 1.7;
-    color: var(--dn-text-secondary);
-    max-width: 78ch;
-  }
-</style>
