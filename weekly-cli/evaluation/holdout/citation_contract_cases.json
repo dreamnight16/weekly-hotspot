@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "provenance": "Constructed in this repository on 2026-12-07 for checker contract tests. The source texts are written for this fixture, not copied from news. Labels follow the same gold rules as docs/evaluation-protocol.md. This is not a real-world benchmark and its scores must not be reported as such.",
+  "labeling": "Each claim was written together with the source text that either supports it, lacks the required fact, or contradicts it. Labels were assigned from those explicit texts, not from checker output.",
+  "cases": [
+    {
+      "caseId": "contract-support-direct",
+      "claim": "甲公司2025年营收120亿元",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "甲公司2025年营收120亿元，同比增长10%。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "support",
+      "labelNote": "来源正文直接给出公司、年份、指标和数字。"
+    },
+    {
+      "caseId": "contract-support-multi",
+      "claim": "辛公司2025年营收80亿元，净利润12亿元",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "辛公司2025年营收80亿元。"
+        },
+        {
+          "sourceId": "s2",
+          "url": "https://fixture.invalid/s2",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "辛公司2025年净利润12亿元。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1",
+        "s2"
+      ],
+      "gold": "support",
+      "labelNote": "两个被引来源分别覆盖营收和净利润，合起来支持断言。"
+    },
+    {
+      "caseId": "contract-support-negation",
+      "claim": "丁项目未获得批准",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "丁项目尚未获得批准。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "support",
+      "labelNote": "来源与断言都是否定表达，极性一致。"
+    },
+    {
+      "caseId": "contract-insufficient-number",
+      "claim": "丙公司2025年净利润50亿元",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "丙公司发布2025年经营简报，未披露净利润。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "来源提到公司和年份，但明确未披露净利润，也没有50亿元。"
+    },
+    {
+      "caseId": "contract-insufficient-nocitation",
+      "claim": "己公司正在招聘1000人",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "己公司发布办公地址变更公告。"
+        }
+      ],
+      "citedSourceIds": [],
+      "gold": "insufficient",
+      "labelNote": "没有引用任何来源，不能算支持。"
+    },
+    {
+      "caseId": "contract-insufficient-missing-source",
+      "claim": "庚公司获批发行债券",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "庚公司发布年度招聘计划。"
+        }
+      ],
+      "citedSourceIds": [
+        "missing"
+      ],
+      "gold": "insufficient",
+      "labelNote": "引用的来源 id 不存在，无法核验。"
+    },
+    {
+      "caseId": "contract-refute-polarity",
+      "claim": "丁项目已经获得批准",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "丁项目尚未获得批准。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "refute",
+      "labelNote": "来源说尚未批准，断言说已经批准，方向相反。"
+    },
+    {
+      "caseId": "contract-refute-number",
+      "claim": "戊公司裁员300人",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "戊公司裁员500人。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "refute",
+      "labelNote": "来源数字是500，断言写300，数字不符。"
+    },
+    {
+      "caseId": "contract-insufficient-short",
+      "claim": "壬公司",
+      "sources": [
+        {
+          "sourceId": "s1",
+          "url": "https://fixture.invalid/s1",
+          "title": "fixture",
+          "publisher": "fixture",
+          "kind": "UNKNOWN",
+          "content": "壬公司发布公告。"
+        }
+      ],
+      "citedSourceIds": [
+        "s1"
+      ],
+      "gold": "insufficient",
+      "labelNote": "断言过短，没有可核验的事实主张。"
+    }
+  ]
+}

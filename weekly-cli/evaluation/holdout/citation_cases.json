@@ -1298,7 +1298,8 @@
         "ev-3-1"
       ],
       "gold": "support",
-      "labelNote": "ev-3-1 新华网通报爆炸致 7 死 17 伤。"
+      "labelNote": "ev-3-1 新华网通报爆炸致 7 死 17 伤。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w24-23",
@@ -1392,7 +1393,8 @@
         "ev-6-2"
       ],
       "gold": "support",
-      "labelNote": "ev-6-2 原文写明本轮黄金熊市和流动性无关。"
+      "labelNote": "ev-6-2 原文写明本轮黄金熊市和流动性无关。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w24-24",
@@ -1486,7 +1488,8 @@
         "ev-6-3"
       ],
       "gold": "support",
-      "labelNote": "ev-6-3 原文写明较历史高点回档 24%、进入熊市。"
+      "labelNote": "ev-6-3 原文写明较历史高点回档 24%、进入熊市。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w24-25",
@@ -1580,7 +1583,8 @@
         "ev-6-6"
       ],
       "gold": "insufficient",
-      "labelNote": "ev-6-6 只写非农、失业率与利率预期，未提中东战争；战争解释在 ev-6-3。"
+      "labelNote": "ev-6-6 只写非农、失业率与利率预期，未提中东战争；战争解释在 ev-6-3。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w24-26",
@@ -1674,7 +1678,8 @@
         "ev-6-6"
       ],
       "gold": "refute",
-      "labelNote": "ev-6-6 写的是非农超预期、6 月不降息概率 97.1%、12 月加息概率上升，方向相反。"
+      "labelNote": "ev-6-6 写的是非农超预期、6 月不降息概率 97.1%、12 月加息概率上升，方向相反。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w24-27",
@@ -1704,7 +1709,8 @@
         "ev-7-2"
       ],
       "gold": "support",
-      "labelNote": "ev-7-2 原文写明摧毁 6 款 APP、查冻 5100 余万元。"
+      "labelNote": "ev-7-2 原文写明摧毁 6 款 APP、查冻 5100 余万元。",
+      "split": "calibration"
     },
     {
       "caseId": "holdout-w26-28",

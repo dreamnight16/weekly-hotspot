@@ -117,10 +117,11 @@ Phase 6    发布门禁（ALLOW / DEGRADE / BLOCK）+ 由已验证断言驱动�
 覆盖率没有高风险断言时返回 `None` 并在报告中记 `n/a`。此前的 1.000 来自空集合
 兜底，是空洞值，不能当作证据充分的证明。
 
-引用留出集 37 例来自 W21-W29，用于估计"引用来源是否支持断言"：精确率 0.808、
-召回率 0.913、F1 0.857、准确率 0.811，反驳识别 1/4。样本为单人标注，词法检查器
-仍会把"未否认"和"4,000"这类写法判错。切分、标签规则、泄漏检查与错误清单见
-[evaluation-protocol.md](evaluation-protocol.md)。
+引用测试切分 31 例来自 W21/W22/W26/W27/W29，用于估计"引用来源是否支持断言"：精确率
+0.773、召回率 0.895、F1 0.829、准确率 0.774，反驳识别 1/3。W24 的 6 例是阈值校准
+样本，保留在 fixture 中但不计分。早期把 W24 计入的 37 例指标（P=0.808、R=0.913）已
+作废。样本为单人标注，词法检查器仍会把"未否认"和"4,000"这类写法判错。切分、标签
+规则、泄漏检查与错误清单见 [evaluation-protocol.md](evaluation-protocol.md)。
 
 评测在 CI 中执行且不需要 API key：检索不参与评测，否则比较提示词版本时
 测到的会是搜索引擎的差异。
@@ -143,7 +144,7 @@ uv run python weekly-cli/main.py                    # 完整流水线
 uv run python weekly-cli/main.py --dry-run          # 不写文件，只报告费用与判定
 uv run python weekly-cli/main.py --max-page-fetches 0   # 只用检索摘要，不抓正文
 uv run python weekly-cli/evaluation/runner.py       # 回放集（CI 门禁）
-uv run python weekly-cli/evaluation/holdout.py      # 引用留出评测 + 泄漏检查
+uv run python weekly-cli/evaluation/holdout.py      # 引用测试切分 + 泄漏检查
 uv run python weekly-cli/evaluation/seed_cases.py   # 从历史周报补充回放案例
 ```
 

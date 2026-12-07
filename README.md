@@ -7,6 +7,10 @@
 
 Collects weekly hotspot material, builds an evidence dossier **before** analysis, and can optionally run a five-phase dialectical/empirical pipeline. The evidence-only path produces JSON and Markdown from fetched or cached sources without a model provider. When analysis is enabled, claims are typed and risk-scored, reviewer decisions are applied to the text, and a deterministic publication gate decides whether the result may be published.
 
+![Evidence pipeline and evaluation splits](docs/evaluation-flow.svg)
+
+*Data flow as implemented. Counts and scores come from the committed fixtures; this is a technical chart, not a product screenshot.*
+
 ## Architecture
 
 ```
@@ -64,10 +68,11 @@ Retrieval happens before analysis, and every key assertion carries a type, a ver
 
 ## Evaluation
 
-Two sets are kept separate. Neither is a real-world benchmark:
+Three splits are kept separate. None is a real-world benchmark:
 
 - **Replay set:** 66 fixed cases mined from historical weekly output (62 seeded, 4 constructed). It guards against rule regressions and is not used to estimate accuracy on new topics.
-- **Citation holdout set:** 37 cases from W21-W29 that were not used to tune the replay rules. One annotator labeled each case as `support`, `insufficient`, or `refute` against the cited sources.
+- **Citation test split:** 31 cases from W21/W22/W26/W27/W29. One annotator labeled each case as `support`, `insufficient`, or `refute` against the cited sources. It is scored and was not used to choose the citation threshold.
+- **Citation calibration split:** 6 cases from W24. The citation-overlap threshold was checked on that event, so these cases stay in the fixture but are excluded from scoring. They are not evidence of generalization.
 
 Current results:
 
@@ -78,12 +83,12 @@ Current results:
 | Replay: high-risk evidence coverage | n/a (all 66 cases have no high-risk claim after revision) |
 | Replay: severe-error interception rate | 0.727 |
 | Replay: analysis retention | 0.979 |
-| Holdout citation precision | 0.808 (21 / 26 predicted supported) |
-| Holdout citation recall | 0.913 (21 / 23 gold support) |
-| Holdout F1 / accuracy | 0.857 / 0.811 |
-| Holdout refutation detection | 1 / 4 |
+| Test-split citation precision | 0.773 (17 / 22 predicted supported) |
+| Test-split citation recall | 0.895 (17 / 19 gold support) |
+| Test-split F1 / accuracy | 0.829 / 0.774 (24 / 31) |
+| Test-split refutation detection | 1 / 3 |
 
-Coverage returning `n/a` instead of 1.0 is deliberate: an empty high-risk set is not evidence that the analysis is grounded. The holdout is small and singly annotated; the checker is lexical (character-bigram overlap plus numeric and negation checks), so it misses paraphrase and can be fooled by reporting verbs. Seven holdout errors are listed in [docs/evaluation-protocol.md](docs/evaluation-protocol.md).
+Coverage returning `n/a` instead of 1.0 is deliberate: an empty high-risk set is not evidence that the analysis is grounded. Earlier 37-case holdout numbers included W24, the week used to check the threshold; they are withdrawn. The scored test split is 31 cases from five weeks, singly annotated. The checker is lexical (character-bigram overlap plus numeric and negation checks), so it misses paraphrase and can be fooled by reporting verbs. Seven errors and the 6-case calibration split are listed in [docs/evaluation-protocol.md](docs/evaluation-protocol.md).
 
 ## Usage
 
@@ -137,7 +142,7 @@ python weekly-cli/evaluation/holdout.py
 - The citation checker is deterministic and lexical. It does not prove semantic entailment and should not be read as a fact-checking system.
 - The holdout covers citation support only. Retrieval coverage, claim extraction completeness, and generated prose quality are not measured.
 - The 66-case replay set is tuned material. Its metrics describe rule behavior on known output, not performance on unseen topics.
-- The holdout has 37 cases and a single annotator. Precision and recall have wide uncertainty; refutation detection is weak.
+- The scored citation test split has 31 cases and a single annotator; the 6 W24 calibration cases are not scored. Precision and recall have wide uncertainty, and refutation detection is weak.
 - Model analysis requires an API key. Tests do not call a live model or a paid API.
 
 ## Related

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
+<title id="title">weekly-hotspot evidence pipeline and evaluation splits</title>
+<desc id="desc">Top: scrape and cache, evidence dossier, claim typing, revision, publication gate, output. Bottom: 66-case replay set, 31-case citation test split, 6-case W24 calibration split, and the deterministic citation checker with precision 0.773 and recall 0.895.</desc>
+<style>
+  .bg { fill: #ffffff; }
+  .title { font: 600 24px "Segoe UI", Arial, sans-serif; fill: #17191c; }
+  .subtitle { font: 13px "Segoe UI", Arial, sans-serif; fill: #5b6168; }
+  .section { font: 600 11px "Segoe UI", Arial, sans-serif; fill: #5b6168; letter-spacing: 1.4px; }
+  .box { fill: #f6f7f8; stroke: #c7ccd2; stroke-width: 1; }
+  .box-strong { fill: #eef1f4; stroke: #9aa3ad; stroke-width: 1.2; }
+  .box-muted { fill: #fbfbfc; stroke: #d8dde2; stroke-width: 1; stroke-dasharray: 5 4; }
+  .label { font: 600 15px "Segoe UI", Arial, sans-serif; fill: #1d2024; }
+  .small { font: 12px "Segoe UI", Arial, sans-serif; fill: #4d545b; }
+  .tiny { font: 11px "Segoe UI", Arial, sans-serif; fill: #5b6168; }
+  .metric { font: 600 13px "Segoe UI", Arial, sans-serif; fill: #1d2024; }
+  .caution { font: 12px "Segoe UI", Arial, sans-serif; fill: #7a3e12; }
+  .arrow { stroke: #8d969f; stroke-width: 1.4; fill: none; }
+</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L8,4 L0,8 z" fill="#8d969f"/>
+  </marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1000" height="470"/>
+<text class="title" x="32" y="40">Evidence pipeline and evaluation splits</text>
+<text class="subtitle" x="32" y="64">Numbers come from the committed fixtures. The citation score is a lexical check, not a real-world benchmark.</text>
+<text class="section" x="30" y="96">WEEKLY PIPELINE</text>
+<rect class="box" x="30" y="108" width="140" height="66" rx="3"/>
+<text class="label" x="100" y="135" text-anchor="middle">scrape + cache</text>
+<text class="tiny" x="100" y="155" text-anchor="middle">Phase 0</text>
+<path class="arrow" d="M172 141 H188" marker-end="url(#arrow)"/>
+<rect class="box" x="192" y="108" width="140" height="66" rx="3"/>
+<text class="label" x="262" y="135" text-anchor="middle">evidence dossier</text>
+<text class="tiny" x="262" y="155" text-anchor="middle">Phase 0.5</text>
+<path class="arrow" d="M334 141 H350" marker-end="url(#arrow)"/>
+<rect class="box" x="354" y="108" width="140" height="66" rx="3"/>
+<text class="label" x="424" y="135" text-anchor="middle">claim typing</text>
+<text class="tiny" x="424" y="155" text-anchor="middle">risk + evidence IDs</text>
+<path class="arrow" d="M496 141 H512" marker-end="url(#arrow)"/>
+<rect class="box" x="516" y="108" width="140" height="66" rx="3"/>
+<text class="label" x="586" y="135" text-anchor="middle">revision</text>
+<text class="tiny" x="586" y="155" text-anchor="middle">KEEP / REMOVE</text>
+<path class="arrow" d="M658 141 H674" marker-end="url(#arrow)"/>
+<rect class="box-strong" x="678" y="108" width="140" height="66" rx="3"/>
+<text class="label" x="748" y="135" text-anchor="middle">publication gate</text>
+<text class="tiny" x="748" y="155" text-anchor="middle">ALLOW / DEGRADE / BLOCK</text>
+<path class="arrow" d="M820 141 H836" marker-end="url(#arrow)"/>
+<rect class="box" x="840" y="108" width="130" height="66" rx="3"/>
+<text class="label" x="905" y="135" text-anchor="middle">output</text>
+<text class="tiny" x="905" y="155" text-anchor="middle">JSON / MD / Astro</text>
+<text class="section" x="30" y="213">EVALUATION SPLITS</text>
+<rect class="box" x="30" y="225" width="280" height="100" rx="3"/>
+<text class="label" x="50" y="253">Replay 66</text>
+<text class="small" x="50" y="276">Historical weekly output; rule regression</text>
+<text class="small" x="50" y="296">Not used to estimate new-topic accuracy</text>
+<rect class="box-strong" x="330" y="225" width="330" height="100" rx="3"/>
+<text class="label" x="350" y="253">Citation test 31</text>
+<text class="small" x="350" y="276">W21 / W22 / W26 / W27 / W29</text>
+<text class="metric" x="350" y="300">P 0.773 · R 0.895 · acc 0.774</text>
+<rect class="box-muted" x="680" y="225" width="290" height="100" rx="3"/>
+<text class="label" x="700" y="253">Citation calibration 6</text>
+<text class="small" x="700" y="276">W24; threshold was checked on this week</text>
+<text class="caution" x="700" y="296">Kept in the fixture, excluded from score</text>
+<rect class="box" x="30" y="345" width="940" height="58" rx="3"/>
+<text class="label" x="48" y="369">Deterministic citation checker</text>
+<text class="small" x="48" y="389">Character-bigram overlap ≥ 0.30 · numeric tokens must appear · negation polarity must match</text>
+<text class="small" x="30" y="432">Leakage checks: case id, week, normalized source URL, claim text overlap, and source-body overlap against the replay set.</text>
+<text class="caution" x="30" y="452">Not measured: retrieval recall, claim-extraction completeness, generated prose quality.</text>
+</svg>
