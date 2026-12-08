@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- DNDL vendor 升级到 2.0.1（`e5327c9`）：焦点环改用 `--sys-focus-ring`，
+  设计系统字号底线提高到 10/11px。删除 1.x 的 `materials.css` / `motion.css` /
+  `tokens.css`，`site.css` 不再重复覆盖组件焦点环。
+
 ## [0.5.0] - 2026-12-07
 
 ### Added — 采用 DreamNight Design Language (DNDL v1.0)

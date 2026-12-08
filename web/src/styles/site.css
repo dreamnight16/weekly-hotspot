@@ -79,14 +79,6 @@ code {
 ::selection { background: var(--sys-primary); color: var(--sys-on-primary); }
 :focus-visible { outline: 3px solid var(--sys-primary); outline-offset: 3px; }
 
-/* 上游 sakura 焦点环按 ink 底调校，在纸面上仅 1.34:1；同特异性覆盖为 sys-primary。 */
-.d-btn:focus-visible,
-.d-mini:focus-visible,
-.d-chip:focus-visible,
-.d-seg button:focus-visible,
-.d-input:focus-visible,
-.d-select:focus-visible { outline: 3px solid var(--sys-primary); outline-offset: 3px; }
-
 .skip {
   position: absolute;
   left: 10px;
