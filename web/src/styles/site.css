@@ -6,23 +6,12 @@
   --site-gap: clamp(24px, 4vw, 56px);
   --site-rule: 1.5px;
 
-  /* 两代周报组件仍引用 1.x 变量名；这里只做角色映射，不复制 token 数值。 */
-  --dn-surface: var(--sys-surface);
-  --dn-divider: var(--sys-line);
-  --dn-text-primary: var(--sys-ink);
-  --dn-text-secondary: var(--sys-muted);
+  /* 两代周报组件仍引用 1.x 变量名；颜色别名必须落在 body。 */
   --dn-font-display: var(--type-jp);
   --dn-weight-display: 900;
   --dn-weight-kicker: 700;
   --dn-tracking-kicker: 0.12em;
   --dn-target-min: 44px;
-  --dn-teal: var(--sys-primary);
-  --dn-cyan: var(--sys-primary);
-  --dn-violet: var(--sys-primary);
-  --dn-amber: var(--sys-secondary);
-  --dn-emerald: var(--sys-primary);
-  --dn-steel: var(--sys-muted);
-  --dn-crimson: var(--sys-secondary);
 }
 
 * { box-sizing: border-box; }
@@ -42,6 +31,19 @@ body {
   font-size: var(--text-body);
   line-height: 1.75;
   overflow-wrap: anywhere;
+
+  /* data-product="lab" 在 body 上；颜色别名在此解析，避免在 html 上冻结为默认深色。 */
+  --dn-surface: var(--sys-surface);
+  --dn-divider: var(--sys-line);
+  --dn-text-primary: var(--sys-ink);
+  --dn-text-secondary: var(--sys-muted);
+  --dn-teal: var(--sys-primary);
+  --dn-cyan: var(--sys-primary);
+  --dn-violet: var(--sys-primary);
+  --dn-amber: var(--sys-secondary);
+  --dn-emerald: var(--sys-primary);
+  --dn-steel: var(--sys-muted);
+  --dn-crimson: var(--sys-secondary);
 }
 
 p { margin: 0; }
@@ -136,6 +138,11 @@ code {
   font-family: var(--type-mono);
   font-size: 10px;
   letter-spacing: 0.06em;
+}
+.foot-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 .foot-meta {
   max-width: var(--site-max);
@@ -440,7 +447,7 @@ code {
 .timeline li::before { content: ""; position: absolute; left: -23px; top: 8px; width: 8px; height: 8px; border: 1.5px solid var(--sys-ink); border-radius: 50%; background: var(--sys-surface); }
 .tl-time { font-family: var(--type-mono); font-size: var(--text-label); letter-spacing: 0.06em; color: var(--sys-muted); }
 .tl-title { font-family: var(--type-ui); font-size: 15px; font-weight: 800; }
-.tl-body p { font-size: 13.5px; line-height: 1.8; }
+.tl-body p { max-width: 78ch; font-size: 13.5px; line-height: 1.8; }
 .tl-refs { margin-top: 5px; display: flex; flex-wrap: wrap; gap: 5px; font-size: 11px; color: var(--sys-muted); }
 .tl-ref-missing { color: var(--sys-muted); }
 
@@ -660,7 +667,10 @@ code {
 /* ---------- 通用补丁 ---------- */
 .shell { max-width: none; margin: 0; padding: 0; }
 .back-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 11px 0;
   margin-bottom: 14px;
   font-family: var(--type-mono);
   font-size: 10px;
@@ -669,6 +679,7 @@ code {
 }
 .count { font-family: var(--type-mono); font-size: 10px; letter-spacing: 0.08em; color: var(--sys-muted); }
 .refs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
+.rows p.refs { max-width: 78ch; }
 .refs .chip { height: auto; min-height: 24px; padding: 4px 9px; white-space: normal; }
 .refs-label { font-family: var(--type-mono); font-size: var(--text-label); letter-spacing: 0.08em; color: var(--sys-muted); }
 .period-empty { align-self: center; font-family: var(--type-mono); font-size: 10px; color: var(--sys-muted); }
