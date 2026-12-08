@@ -11,27 +11,17 @@ const { event, week, index } = Astro.props;
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
-const confLabel: Record<string, { text: string; tone: string }> = {
-  HIGH: { text: '判断置信度 高', tone: 'chip-emerald' },
-  MEDIUM: { text: '判断置信度 中', tone: 'chip-amber' },
-  LOW: { text: '判断置信度 低', tone: 'chip-crimson' },
+const confLabel: Record<string, string> = {
+  HIGH: '判断置信度 高',
+  MEDIUM: '判断置信度 中',
+  LOW: '判断置信度 低',
 };
 const confidence = event.dialecticalConfidence
-  ? confLabel[event.dialecticalConfidence.toUpperCase()] ?? {
-      text: `判断置信度 ${event.dialecticalConfidence}`,
-      tone: 'chip-steel',
-    }
+  ? confLabel[event.dialecticalConfidence.toUpperCase()] ?? '判断置信度 ' + event.dialecticalConfidence
   : undefined;
 
 const timelineTitles = new Map((event.timeline ?? []).map((t) => [t.id, t.title]));
 const evidenceById = new Map((event.evidence ?? []).map((e) => [e.id, e]));
-
-const authenticityTone: Record<string, string> = {
-  真实: 'chip-emerald',
-  存疑: 'chip-amber',
-  待验证: 'chip-steel',
-  不实: 'chip-crimson',
-};
 
 const lawLabel = (value: unknown) => (typeof value === 'string' && value.trim() ? value : null);
 const hasLaws = Boolean(
@@ -42,124 +32,113 @@ const hasLaws = Boolean(
 );
 ---
 
-<details
-  class="ev"
-  id={`evt-${event.id}`}
->
-  <summary class="ev-row">
-    <span class="ev-no" aria-hidden="true">{pad(index + 1)}</span>
-    <span class="ev-headline">
-      <span class="ev-title">{event.title}</span>
-      <span class="ev-meta">
+<details class="hs-ev" id={'evt-' + event.id}>
+  <summary class="hs-ev__row">
+    <span class="hs-ev__no" aria-hidden="true">{pad(index + 1)}</span>
+    <span class="hs-ev__headline">
+      <span class="hs-ev__title">{event.title}</span>
+      <span class="hs-ev__meta">
         {event.impactScore !== undefined && (
-          <span class="chip chip-violet">影响 {event.impactScore}</span>
+          <span class="d3-chip d3-chip--sm">影响 {event.impactScore}</span>
         )}
         {event.infoGainScore !== undefined && (
-          <span class="chip chip-cyan">信息增量 {event.infoGainScore}</span>
+          <span class="d3-chip d3-chip--sm">信息增量 {event.infoGainScore}</span>
         )}
         {event.isDirectExpression !== undefined && (
-          <span class="chip chip-steel">
+          <span class="d3-chip d3-chip--sm">
             {event.isDirectExpression ? '当事方直接表述' : '第三方转述'}
           </span>
         )}
         {event.sourceGrade?.reliability && (
-          <span class="chip chip-ghost">
+          <span class="d3-chip d3-chip--sm">
             来源等级 {event.sourceGrade.reliability}/{event.sourceGrade.credibility}
           </span>
         )}
         {(event.evidence?.length ?? 0) > 0 && (
-          <span class="chip chip-ghost">证据 {event.evidence!.length} 条</span>
+          <span class="d3-chip d3-chip--sm">证据 {event.evidence!.length} 条</span>
         )}
         {(event.timeline?.length ?? 0) > 0 && (
-          <span class="chip chip-ghost">时间线 {event.timeline!.length} 段</span>
+          <span class="d3-chip d3-chip--sm">时间线 {event.timeline!.length} 段</span>
         )}
-        {confidence && <span class={`chip ${confidence.tone}`}>{confidence.text}</span>}
+        {confidence && <span class="d3-chip d3-chip--sm">{confidence}</span>}
       </span>
     </span>
-    <span class="ev-toggle" aria-hidden="true">
+    <span class="hs-ev__toggle" aria-hidden="true">
       <span class="when-closed">展开分析</span>
       <span class="when-open">收起</span>
     </span>
   </summary>
 
-  <div class="ev-panel" data-dn-panel>
-    <div class="panel-bar">
-      <button type="button" class="zoom" data-dn-zoom>专注阅读 ⤢</button>
+  <div class="hs-ev__panel" data-dn-panel>
+    <div class="hs-panelbar">
+      <button type="button" class="d3-btn d3-btn--sm" data-hs-zoom>专注阅读 ⤢</button>
       {event.sourceUrl && (
-        <a class="panel-source" href={event.sourceUrl} target="_blank" rel="noopener">
+        <a class="hs-panelbar__src" href={event.sourceUrl} target="_blank" rel="noopener">
           原始素材 ↗
         </a>
       )}
-      <span class="panel-id">EVENT {event.id}</span>
+      <span class="hs-panelbar__id">EVENT {event.id}</span>
     </div>
 
-    <p class="ev-summary">{event.summary}</p>
+    <p class="hs-ev__summary">{event.summary}</p>
 
     {event.materialContent && (
-      <div class="ledger">
-        <div class="ledger-rail rail-teal">
-          <p class="rail-label">物质内容</p>
-        </div>
-        <div class="ledger-body">
-          <p>{event.materialContent}</p>
-        </div>
+      <div class="hs-ledger hs-ledger--signal">
+        <div class="hs-ledger__rail"><p class="hs-ledger__label">物质内容</p></div>
+        <div class="hs-ledger__body"><p>{event.materialContent}</p></div>
       </div>
     )}
 
     {event.sourceGrade?.rationale && (
-      <div class="ledger">
-        <div class="ledger-rail rail-steel">
-          <p class="rail-label">来源评级理由</p>
-        </div>
-        <div class="ledger-body">
-          <p>{event.sourceGrade.rationale}</p>
-        </div>
+      <div class="hs-ledger">
+        <div class="hs-ledger__rail"><p class="hs-ledger__label">来源评级理由</p></div>
+        <div class="hs-ledger__body"><p>{event.sourceGrade.rationale}</p></div>
       </div>
     )}
 
     {event.classAnalysis && (
-      <section class="law-group" aria-labelledby={`law-class-${event.id}`}>
-        <h3 class="group-title" id={`law-class-${event.id}`}>阶级分析</h3>
+      <section class="hs-law-group" aria-labelledby={'law-class-' + event.id}>
+        <h3 id={'law-class-' + event.id}>阶级分析</h3>
         {lawLabel(event.classAnalysis.classNature) && (
-          <div class="ledger">
-            <div class="ledger-rail rail-violet"><p class="rail-label">阶级本质</p></div>
-            <div class="ledger-body"><p>{event.classAnalysis.classNature}</p></div>
+          <div class="hs-ledger hs-ledger--violet">
+            <div class="hs-ledger__rail"><p class="hs-ledger__label">阶级本质</p></div>
+            <div class="hs-ledger__body"><p>{event.classAnalysis.classNature}</p></div>
           </div>
         )}
         {lawLabel(event.classAnalysis.contradiction) && (
-          <div class="ledger">
-            <div class="ledger-rail rail-violet"><p class="rail-label">主要矛盾</p></div>
-            <div class="ledger-body"><p>{event.classAnalysis.contradiction}</p></div>
+          <div class="hs-ledger hs-ledger--violet">
+            <div class="hs-ledger__rail"><p class="hs-ledger__label">主要矛盾</p></div>
+            <div class="hs-ledger__body"><p>{event.classAnalysis.contradiction}</p></div>
           </div>
         )}
         {lawLabel(event.classAnalysis.historicalContext) && (
-          <div class="ledger">
-            <div class="ledger-rail rail-amber"><p class="rail-label">历史脉络</p></div>
-            <div class="ledger-body"><p>{event.classAnalysis.historicalContext}</p></div>
+          <div class="hs-ledger hs-ledger--amber">
+            <div class="hs-ledger__rail"><p class="hs-ledger__label">历史脉络</p></div>
+            <div class="hs-ledger__body"><p>{event.classAnalysis.historicalContext}</p></div>
           </div>
         )}
       </section>
     )}
 
     {event.dialecticalSummary && (
-      <div class="ledger">
-        <div class="ledger-rail rail-teal"><p class="rail-label">辩证总结</p></div>
-        <div class="ledger-body"><p class="emphasis">{event.dialecticalSummary}</p></div>
+      <div class="hs-ledger hs-ledger--signal">
+        <div class="hs-ledger__rail"><p class="hs-ledger__label">辩证总结</p></div>
+        <div class="hs-ledger__body"><p class="hs-emphasis">{event.dialecticalSummary}</p></div>
       </div>
     )}
 
     {hasLaws && (
-      <section class="law-group" aria-labelledby={`law-3-${event.id}`}>
-        <h3 class="group-title" id={`law-3-${event.id}`}>辩证展开 · 三大规律</h3>
+      <section class="hs-law-group" aria-labelledby={'law-3-' + event.id}>
+        <h3 id={'law-3-' + event.id}>辩证展开 · 三大规律</h3>
 
         {event.unityOfOpposites &&
           (lawLabel(event.unityOfOpposites.identity) ||
             lawLabel(event.unityOfOpposites.struggle) ||
             lawLabel(event.unityOfOpposites.particularity) ||
             lawLabel(event.unityOfOpposites.universality)) && (
-            <div class="law">
-              <p class="law-name">对立统一</p>
-              <div class="law-body">
+            <div class="hs-law">
+              <p class="hs-law__name">对立统一</p>
+              <div class="hs-law__body">
                 {lawLabel(event.unityOfOpposites.identity) && (
                   <p><strong>同一性　</strong>{event.unityOfOpposites.identity}</p>
                 )}
@@ -177,12 +156,12 @@ const hasLaws = Boolean(
           )}
 
         {event.quantityQuality && (
-          <div class="law">
-            <p class="law-name">质量互变</p>
-            <div class="law-body">
+          <div class="hs-law">
+            <p class="hs-law__name">质量互变</p>
+            <div class="hs-law__body">
               <p>
                 <strong>当前阶段　</strong>
-                <span class="chip chip-violet">{event.quantityQuality.currentPhase ?? '未标注'}</span>
+                <span class="d3-chip d3-chip--sm">{event.quantityQuality.currentPhase ?? '未标注'}</span>
               </p>
               {lawLabel(event.quantityQuality.oldQualityNegated) && (
                 <p><strong>被否定的旧质　</strong>{event.quantityQuality.oldQualityNegated}</p>
@@ -201,12 +180,12 @@ const hasLaws = Boolean(
         )}
 
         {event.negationOfNegation && (
-          <div class="law">
-            <p class="law-name">否定之否定</p>
-            <div class="law-body">
+          <div class="hs-law">
+            <p class="hs-law__name">否定之否定</p>
+            <div class="hs-law__body">
               <p>
                 <strong>运动方向　</strong>
-                <span class="chip chip-amber">{event.negationOfNegation.direction ?? '未标注'}</span>
+                <span class="d3-chip d3-chip--sm">{event.negationOfNegation.direction ?? '未标注'}</span>
               </p>
               {lawLabel(event.negationOfNegation.oldThing) && (
                 <p><strong>旧事物　</strong>{event.negationOfNegation.oldThing}</p>
@@ -227,32 +206,32 @@ const hasLaws = Boolean(
     )}
 
     {event.phaseSummary && (
-      <div class="ledger">
-        <div class="ledger-rail rail-teal"><p class="rail-label">本事件阶段小结</p></div>
-        <div class="ledger-body"><p>{event.phaseSummary}</p></div>
+      <div class="hs-ledger hs-ledger--signal">
+        <div class="hs-ledger__rail"><p class="hs-ledger__label">本事件阶段小结</p></div>
+        <div class="hs-ledger__body"><p>{event.phaseSummary}</p></div>
       </div>
     )}
 
     {event.timeline && event.timeline.length > 0 && (
-      <section class="law-group" aria-labelledby={`tl-${event.id}`}>
-        <h3 class="group-title" id={`tl-${event.id}`}>时间线</h3>
-        <ol class="timeline">
+      <section class="hs-law-group" aria-labelledby={'tl-' + event.id}>
+        <h3 id={'tl-' + event.id}>时间线</h3>
+        <ol class="hs-timeline">
           {event.timeline.map((item) => (
             <li>
-              <p class="tl-time">{item.time}</p>
-              <div class="tl-body">
-                <p class="tl-title">{item.title}</p>
+              <p class="hs-timeline__time">{item.time}</p>
+              <div class="hs-timeline__body">
+                <p class="hs-timeline__title">{item.title}</p>
                 <p>{item.description}</p>
                 {item.evidenceRefs && item.evidenceRefs.length > 0 && (
-                  <p class="tl-refs">
+                  <p class="hs-refs">
                     依据：
                     {item.evidenceRefs.map((ref) =>
                       evidenceById.has(ref) ? (
-                        <a href={`#evid-${event.id}-${ref}`}>
+                        <a href={'#evid-' + event.id + '-' + ref}>
                           {evidenceById.get(ref)!.sourceName}
                         </a>
                       ) : (
-                        <span class="tl-ref-missing">{ref}（本期证据链中无此条目）</span>
+                        <span class="hs-refs__missing">{ref}（本期证据链中无此条目）</span>
                       ),
                     )}
                   </p>
@@ -265,16 +244,16 @@ const hasLaws = Boolean(
     )}
 
     {event.edges && event.edges.length > 0 && (
-      <section class="law-group" aria-labelledby={`edges-${event.id}`}>
-        <h3 class="group-title" id={`edges-${event.id}`}>事件内部的因果与矛盾关系</h3>
-        <ul class="edges">
+      <section class="hs-law-group" aria-labelledby={'edges-' + event.id}>
+        <h3 id={'edges-' + event.id}>事件内部的因果与矛盾关系</h3>
+        <ul class="hs-edges">
           {event.edges.map((edge) => (
             <li>
-              <p class="edge-route">
+              <p class="hs-edge__route">
                 <span>{timelineTitles.get(edge.from) ?? edge.from}</span>
-                <span class="edge-arrow" aria-hidden="true">→</span>
+                <span class="hs-edge__arrow" aria-hidden="true">→</span>
                 <span>{timelineTitles.get(edge.to) ?? edge.to}</span>
-                <span class="chip chip-amber">{edge.type}</span>
+                <span class="d3-chip d3-chip--sm">{edge.type}</span>
               </p>
               <p>{edge.description}</p>
             </li>
@@ -284,19 +263,17 @@ const hasLaws = Boolean(
     )}
 
     {event.evidence && event.evidence.length > 0 && (
-      <section class="law-group" aria-labelledby={`evid-${event.id}`}>
-        <h3 class="group-title" id={`evid-${event.id}`}>证据链</h3>
-        <ul class="evidence">
+      <section class="hs-law-group" aria-labelledby={'evid-' + event.id}>
+        <h3 id={'evid-' + event.id}>证据链</h3>
+        <ul class="hs-evidence">
           {event.evidence.map((item) => (
-            <li id={`evid-${event.id}-${item.id}`}>
-              <div class="evidence-head">
-                <span class="chip chip-cyan">{item.sourceType}</span>
-                <span class="chip chip-ghost">{item.classBias ?? '立场未标注'}</span>
-                <span class={`chip ${authenticityTone[item.authenticity] ?? 'chip-steel'}`}>
-                  核实结论 {item.authenticity}
-                </span>
+            <li id={'evid-' + event.id + '-' + item.id}>
+              <div class="hs-evidence__head">
+                <span class="d3-chip d3-chip--sm">{item.sourceType}</span>
+                <span class="d3-chip d3-chip--sm">{item.classBias ?? '立场未标注'}</span>
+                <span class="d3-chip d3-chip--sm">核实结论 {item.authenticity}</span>
               </div>
-              <p class="evidence-source">
+              <p class="hs-evidence__source">
                 {item.sourceUrl ? (
                   <a href={item.sourceUrl} target="_blank" rel="noopener">{item.sourceName} ↗</a>
                 ) : (
@@ -304,7 +281,7 @@ const hasLaws = Boolean(
                 )}
               </p>
               <p>{item.content}</p>
-              {item.aiReason && <p class="evidence-note">评级理由：{item.aiReason}</p>}
+              {item.aiReason && <p class="hs-evidence__note">评级理由：{item.aiReason}</p>}
             </li>
           ))}
         </ul>
@@ -315,79 +292,87 @@ const hasLaws = Boolean(
       ((event.adversarialReview.challenges?.length ?? 0) > 0 ||
         event.adversarialReview.noWeakClaimsFound ||
         event.adversarialReview.adversarySummary) && (
-        <section class="review" aria-labelledby={`adv-${event.id}`}>
-          <div class="review-rail">
-            <h3 class="group-title" id={`adv-${event.id}`}>对抗审查</h3>
+        <section class="hs-review" aria-labelledby={'adv-' + event.id}>
+          <div class="hs-review__head">
+            <h3 id={'adv-' + event.id}>对抗审查</h3>
             {event.adversarialReview.noWeakClaimsFound ? (
-              <p class="chip chip-emerald">本轮未发现薄弱断言</p>
+              <span class="d3-chip d3-chip--sm">本轮未发现薄弱断言</span>
             ) : (
-              <p class="chip chip-orange">发现 {(event.adversarialReview.challenges ?? []).length} 处薄弱断言</p>
+              <span class="d3-chip d3-chip--sm">
+                发现 {(event.adversarialReview.challenges ?? []).length} 处薄弱断言
+              </span>
             )}
           </div>
-          <div class="review-body">
-            {event.adversarialReview.adversarySummary && <p>{event.adversarialReview.adversarySummary}</p>}
-            {(event.adversarialReview.challenges ?? []).map((challenge) => (
-              <article class="challenge">
-                <p class="challenge-label">被挑战的断言</p>
-                <p class="challenge-claim">{challenge.targetClaim}</p>
-                <p class="challenge-meta">
-                  {challenge.weaknessType && <span class="chip chip-orange">{challenge.weaknessType}</span>}
-                  {challenge.claimLocation && <span class="chip chip-ghost">位于 {challenge.claimLocation}</span>}
-                  {challenge.resilienceAssessment?.resilience && (
-                    <span class="chip chip-steel">韧性 {challenge.resilienceAssessment.resilience}</span>
-                  )}
+          {event.adversarialReview.adversarySummary && (
+            <p class="hs-sub__note">{event.adversarialReview.adversarySummary}</p>
+          )}
+          {(event.adversarialReview.challenges ?? []).map((challenge) => (
+            <article class="hs-challenge">
+              <p class="hs-challenge__label">被挑战的断言</p>
+              <p class="hs-challenge__claim">{challenge.targetClaim}</p>
+              <p class="hs-challenge__meta">
+                {challenge.weaknessType && (
+                  <span class="d3-chip d3-chip--sm">{challenge.weaknessType}</span>
+                )}
+                {challenge.claimLocation && (
+                  <span class="d3-chip d3-chip--sm">位于 {challenge.claimLocation}</span>
+                )}
+                {challenge.resilienceAssessment?.resilience && (
+                  <span class="d3-chip d3-chip--sm">
+                    韧性 {challenge.resilienceAssessment.resilience}
+                  </span>
+                )}
+              </p>
+              {challenge.weaknessExplanation && <p>{challenge.weaknessExplanation}</p>}
+              {challenge.resilienceAssessment?.requiredCorrection && (
+                <p class="hs-challenge__fix">
+                  <strong>要求的修正　</strong>
+                  {challenge.resilienceAssessment.requiredCorrection}
                 </p>
-                {challenge.weaknessExplanation && <p>{challenge.weaknessExplanation}</p>}
-                {challenge.resilienceAssessment?.requiredCorrection && (
-                  <p class="challenge-fix">
-                    <strong>要求的修正　</strong>
-                    {challenge.resilienceAssessment.requiredCorrection}
-                  </p>
-                )}
-                {challenge.resilienceAssessment?.conditionsForOriginalToStand && (
-                  <p class="challenge-note">
-                    原判断成立的条件：{challenge.resilienceAssessment.conditionsForOriginalToStand}
-                  </p>
-                )}
-              </article>
-            ))}
-            {event.adversarialReview.noWeakClaimsRationale && (
-              <p class="challenge-note">{event.adversarialReview.noWeakClaimsRationale}</p>
-            )}
-          </div>
+              )}
+              {challenge.resilienceAssessment?.conditionsForOriginalToStand && (
+                <p class="hs-challenge__note">
+                  原判断成立的条件：{challenge.resilienceAssessment.conditionsForOriginalToStand}
+                </p>
+              )}
+            </article>
+          ))}
+          {event.adversarialReview.noWeakClaimsRationale && (
+            <p class="hs-challenge__note">{event.adversarialReview.noWeakClaimsRationale}</p>
+          )}
         </section>
       )}
 
     {event.causalLoopDiagram && (
-      <section class="law-group" aria-labelledby={`cld-${event.id}`}>
-        <h3 class="group-title" id={`cld-${event.id}`}>因果回路</h3>
+      <section class="hs-law-group" aria-labelledby={'cld-' + event.id}>
+        <h3 id={'cld-' + event.id}>因果回路</h3>
         {event.causalLoopDiagram.description && <p>{event.causalLoopDiagram.description}</p>}
         {(event.causalLoopDiagram.nodes ?? []).length > 0 && (
-          <p class="nodes">
+          <p class="hs-nodes">
             {(event.causalLoopDiagram.nodes ?? []).map((node) => (
-              <span class="chip chip-amber">{node}</span>
+              <span class="d3-chip d3-chip--sm">{node}</span>
             ))}
           </p>
         )}
-        <div class="loops">
+        <div class="hs-loops">
           {(event.causalLoopDiagram.positiveFeedbackLoops ?? []).map((loop) => (
-            <div class="loop">
-              <p class="loop-kind"><span class="chip chip-orange">增强回路</span></p>
+            <div class="hs-loop">
+              <p class="hs-loop__kind"><span class="d3-chip d3-chip--sm">增强回路</span></p>
               <p>{loop}</p>
             </div>
           ))}
           {(event.causalLoopDiagram.negativeFeedbackLoops ?? []).map((loop) => (
-            <div class="loop">
-              <p class="loop-kind"><span class="chip chip-emerald">调节回路</span></p>
+            <div class="hs-loop">
+              <p class="hs-loop__kind"><span class="d3-chip d3-chip--sm">调节回路</span></p>
               <p>{loop}</p>
             </div>
           ))}
         </div>
         {(event.causalLoopDiagram.keyLeveragePoints ?? []).length > 0 && (
-          <div class="ledger">
-            <div class="ledger-rail rail-amber"><p class="rail-label">杠杆点</p></div>
-            <div class="ledger-body">
-              <ul class="leverage">
+          <div class="hs-ledger hs-ledger--amber">
+            <div class="hs-ledger__rail"><p class="hs-ledger__label">杠杆点</p></div>
+            <div class="hs-ledger__body">
+              <ul class="hs-leverage">
                 {(event.causalLoopDiagram.keyLeveragePoints ?? []).map((point) => (
                   <li>{point}</li>
                 ))}
@@ -399,16 +384,16 @@ const hasLaws = Boolean(
     )}
 
     {event.dataValidation && (
-      <section class="law-group" aria-labelledby={`dv-${event.id}`}>
-        <h3 class="group-title" id={`dv-${event.id}`}>数据校验</h3>
-        <div class="ledger">
-          <div class="ledger-rail rail-cyan">
-            <p class="rail-label">结论</p>
+      <section class="hs-law-group" aria-labelledby={'dv-' + event.id}>
+        <h3 id={'dv-' + event.id}>数据校验</h3>
+        <div class="hs-ledger hs-ledger--signal">
+          <div class="hs-ledger__rail">
+            <p class="hs-ledger__label">结论</p>
             {event.dataValidation.confidence && (
-              <p class="rail-chip chip chip-cyan">置信度 {event.dataValidation.confidence}</p>
+              <p class="hs-ledger__label">置信度 {event.dataValidation.confidence}</p>
             )}
           </div>
-          <div class="ledger-body">
+          <div class="hs-ledger__body">
             {event.dataValidation.validationCheck && (
               <p><strong>核验问题　</strong>{event.dataValidation.validationCheck}</p>
             )}
@@ -419,14 +404,14 @@ const hasLaws = Boolean(
               <p><strong>核验结果　</strong>{event.dataValidation.result}</p>
             )}
             {(event.dataValidation.issues ?? []).length > 0 && (
-              <div class="issues">
+              <>
                 <p><strong>未解决的问题　</strong></p>
-                <ul>
+                <ul class="hs-notes">
                   {(event.dataValidation.issues ?? []).map((issue) => (
                     <li>{issue}</li>
                   ))}
                 </ul>
-              </div>
+              </>
             )}
           </div>
         </div>

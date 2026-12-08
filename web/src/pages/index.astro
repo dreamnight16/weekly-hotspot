@@ -17,7 +17,7 @@ const candidateCount = weeks.reduce((n, w) => n + w.excluded.length, 0);
 const v3Count = weeks.filter((w) => w.generation === 'v3').length;
 const v2Count = weeks.filter((w) => w.generation === 'v2').length;
 const issueNo = feature.label.replace(/^W/, '');
-const latestUrl = `/week/${feature.id.toLowerCase()}/`;
+const latestUrl = '/week/' + feature.id.toLowerCase() + '/';
 
 const phases = [
   { name: '现象把握', en: '01', note: '抓取、聚类、排除，留下可核验的事件。' },
@@ -34,58 +34,53 @@ const excerpt = (text: string, max = 160) => (text.length > max ? text.slice(0, 
 
 <BaseLayout
   title="格物 Dianalyze — 每周热点辩证分析"
-  description={`格物（Dianalyze）周报档案：${weekCount} 期、${eventCount} 个事件。最新一期 ${feature.id}，${feature.start} 至 ${feature.end}。`}
+  description={'格物（Dianalyze）周报档案：' + weekCount + ' 期、' + eventCount + ' 个事件。最新一期 ' + feature.id + '，' + feature.start + ' 至 ' + feature.end + '。'}
   crumb="周报档案"
 >
-  <section class="home-hero" aria-labelledby="hero-title">
+  <section class="hs-hero" aria-labelledby="hero-title">
     <div>
-      <p class="d-kicker home-kicker">DIANALYZE · 格物 · WEEKLY</p>
-      <h1 class="home-title" id="hero-title">
-        <span class="num">W{issueNo}</span>
-        <span class="cn">每周热点辩证分析</span>
-        <span class="date">{feature.start} — {feature.end} · 第 {weekCount} 期</span>
+      <p class="d3-kicker hs-hero__kicker">DIANALYZE · 格物 · WEEKLY</p>
+      <h1 class="hs-hero__title" id="hero-title">
+        W{issueNo}
+        <span class="hs-hero__cn">每周热点辩证分析</span>
+        <span class="hs-hero__date">{feature.start} — {feature.end} · 第 {weekCount} 期</span>
       </h1>
-      <p class="home-lead">
-        {feature.lead || feature.events[0]?.summary}
-      </p>
-      <div class="home-actions">
-        <a class="d-btn" href={latestUrl}>阅读本期 →</a>
-        <a class="d-btn soft" href="#archive">全部期次</a>
-        <a class="d-btn ghost" href={blogPostUrl(feature.id)} target="_blank" rel="noopener">博客文章 ↗</a>
+      <p class="hs-hero__lead">{feature.lead || feature.events[0]?.summary}</p>
+      <div class="hs-actions">
+        <a class="d3-btn d3-btn--primary" href={latestUrl}>阅读本期 →</a>
+        <a class="d3-btn d3-btn--outline" href="#archive">全部期次</a>
+        <a class="d3-btn d3-btn--ghost" href={blogPostUrl(feature.id)} target="_blank" rel="noopener">博客文章 ↗</a>
       </div>
     </div>
 
-    <aside class="home-aside" aria-label="最新一期数据">
-      <div class="latest-card">
-        <div class="latest-card-head">
-          <p class="d-kicker">本期数据</p>
-          <span>{feature.generation === 'v3' ? 'v3 证据层' : 'v2 五阶段'}</span>
-        </div>
-        <div class="latest-facts">
-          <div class="latest-fact"><b>{feature.events.length}</b><span>分析事件</span></div>
-          <div class="latest-fact"><b>{feature.excluded.length}</b><span>候选排除</span></div>
-          <div class="latest-fact"><b>{span}</b><span>已覆盖天数</span></div>
-          <div class="latest-fact"><b>{weekCount}</b><span>期次总数</span></div>
-        </div>
-        <p class="small">
-          {feature.events.slice(0, 3).map((event) => event.title).join(' · ')}
-        </p>
-        <a class="d-btn soft" href={latestUrl}>进入第 {issueNo} 期 →</a>
+    <aside class="hs-facts" aria-label="最新一期数据">
+      <div class="hs-facts__head">
+        <p class="d3-kicker">本期数据</p>
+        <span class="d3-badge">{feature.generation === 'v3' ? 'v3 证据层' : 'v2 五阶段'}</span>
+      </div>
+      <div class="hs-facts__grid">
+        <div class="hs-fact"><b>{feature.events.length}</b><span>分析事件</span></div>
+        <div class="hs-fact"><b>{feature.excluded.length}</b><span>候选排除</span></div>
+        <div class="hs-fact"><b>{span}</b><span>已覆盖天数</span></div>
+        <div class="hs-fact"><b>{weekCount}</b><span>期次总数</span></div>
+      </div>
+      <p class="hs-facts__events">
+        {feature.events.slice(0, 3).map((event) => event.title).join(' · ')}
+      </p>
+      <div class="hs-facts__action">
+        <a class="d3-btn d3-btn--outline d3-btn--block" href={latestUrl}>进入第 {issueNo} 期 →</a>
       </div>
     </aside>
   </section>
 
-  <section class="beat" aria-labelledby="beat-title">
-    <div class="beat-head">
-      <div>
-        <p class="d-kicker">PIPELINE</p>
-        <h2 id="beat-title">从候选到判断</h2>
-      </div>
-      <p class="count">{candidateCount} 条候选被排除</p>
+  <section class="hs-beat" aria-labelledby="beat-title">
+    <div class="hs-head">
+      <h2 id="beat-title"><span class="hs-head__index">PIPELINE</span>从候选到判断</h2>
+      <p class="hs-head__meta">{candidateCount} 条候选被排除</p>
     </div>
-    <div class="beat-track">
+    <div class="hs-beat__track">
       {phases.map((phase) => (
-        <article class="beat-step">
+        <article class="hs-beat__step">
           <b>{phase.en}</b>
           <h3>{phase.name}</h3>
           <p>{phase.note}</p>
@@ -94,40 +89,37 @@ const excerpt = (text: string, max = 160) => (text.length > max ? text.slice(0, 
     </div>
   </section>
 
-  <section class="archive" id="archive" aria-labelledby="archive-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">ARCHIVE</p>
-        <h2 id="archive-title">更早期次</h2>
-      </div>
-      <p class="count">{v3Count} 期 v3 / {v2Count} 期 v2 · 共 {weekCount} 期</p>
+  <section class="hs-archive" id="archive" aria-labelledby="archive-title">
+    <div class="hs-head">
+      <h2 id="archive-title"><span class="hs-head__index">ARCHIVE</span>更早期次</h2>
+      <p class="hs-head__meta">{v3Count} 期 v3 / {v2Count} 期 v2 · 共 {weekCount} 期</p>
     </div>
-    <div class="archive-list">
+    <div class="hs-archive__list">
       {rest.map((week) => {
         const first = week.events[0];
         return (
-          <a class="archive-row" href={`/week/${week.id.toLowerCase()}/`}>
-            <span class="archive-id">
+          <a class="hs-archive__row" href={'/week/' + week.id.toLowerCase() + '/'}>
+            <span class="hs-archive__no">
               {week.label}
               <small>{year(week.start)}</small>
             </span>
-            <span class="archive-body">
-              <span class="archive-meta">
-                <span class="chip">{week.generation === 'v3' ? 'v3 证据层' : 'v2 五阶段'}</span>
-                <span class="chip">{week.events.length} 个事件</span>
-                <span class="count">{day(week.start)} — {day(week.end)}</span>
+            <span class="hs-archive__body">
+              <span class="hs-archive__meta">
+                <span class="d3-chip d3-chip--sm">{week.generation === 'v3' ? 'v3 证据层' : 'v2 五阶段'}</span>
+                <span class="d3-chip d3-chip--sm">{week.events.length} 个事件</span>
+                <span>{day(week.start)} — {day(week.end)}</span>
               </span>
-              <span class="archive-title">{first?.title ?? week.id}</span>
-              <span class="archive-lead">{excerpt(week.lead || first?.summary || '')}</span>
+              <span class="hs-archive__title">{first?.title ?? week.id}</span>
+              <span class="hs-archive__lead">{excerpt(week.lead || first?.summary || '')}</span>
               {week.events.length > 1 && (
-                <span class="archive-tags">
+                <span class="hs-archive__tags">
                   {week.events.slice(1, 4).map((event) => (
-                    <span class="chip">{event.title}</span>
+                    <span class="d3-chip d3-chip--sm">{event.title}</span>
                   ))}
                 </span>
               )}
             </span>
-            <span class="archive-arrow" aria-hidden="true">→</span>
+            <span class="hs-archive__end" aria-hidden="true">→</span>
           </a>
         );
       })}

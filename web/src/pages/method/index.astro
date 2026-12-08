@@ -9,35 +9,30 @@ const stages = [
     id: 'phase1',
     order: 'PHASE 1',
     name: '现象把握',
-    tone: 'cyan',
     body: '抓取候选热点，聚类为事件，筛掉没有物质利益冲突的条目，并把入选事件送回检索。筛选结果、排除理由、信源评级与断言核验一并记录。',
   },
   {
     id: 'phase2',
     order: 'PHASE 2',
     name: '矛盾识别',
-    tone: 'violet',
     body: '把事件还原成阶级位置与物质利益：谁占有生产资料、谁承担代价、对立在何处。允许结论是「主要矛盾尚不可确认」。',
   },
   {
     id: 'phase3',
     order: 'PHASE 3',
     name: '辩证展开',
-    tone: 'teal',
     body: '对单个事件应用对立统一、质量互变、否定之否定。数据中这一阶段不单独成节，而是记录在该事件的字段里，本站在事件详情中呈现。',
   },
   {
     id: 'phase4',
     order: 'PHASE 4',
     name: '历史定位',
-    tone: 'amber',
     body: '把事件放进更长的时间尺度：时代主题、跨领域隐藏联系、历史类比与系统原型。',
   },
   {
     id: 'phase5',
     order: 'PHASE 5',
     name: '实践导向',
-    tone: 'emerald',
     body: '把判断写成可检验的形式：情景及其概率、先行信号与阈值、上周预测与实际结果的校准。',
   },
 ];
@@ -62,13 +57,13 @@ const weaknessTypes = [
 const generations = [
   {
     name: 'v3 证据层',
-    tone: 'teal',
+    tone: 'v3',
     weeks: weeks.filter((w) => w.generation === 'v3').map((w) => w.label),
     fields: ['phase1 / phase2 / phase4 / phase5', '事件级：辩证三规律、对抗审查、因果回路、数据校验', 'phase1 证据档案：断言核验、信源评级、信息缺口、ACH、交叉印证', 'phase5：情景概率、待观察信号、上周校准', '生成记录：模型版本、时长、费用、降级阶段'],
   },
   {
     name: 'v2 五阶段',
-    tone: 'violet',
+    tone: 'v2',
     weeks: weeks.filter((w) => w.generation === 'v2').map((w) => w.label),
     fields: ['events：影响分、信息增量分、阶级分析、辩证总结', '事件级：时间线、证据链、因果与矛盾关系', 'synthesis：跨事件主题、趋势、正在运动的矛盾', '总体估计与数据缺口', '无断言核验档案与生成记录'],
   },
@@ -79,172 +74,162 @@ const generations = [
   title="方法论与证据层 — 格物 Dianalyze"
   description="格物（Dianalyze）的五阶段分析方法、证据层规则与两代数据结构说明。"
 >
-  <section class="method-hero" aria-labelledby="method-title">
+  <section class="hs-method-hero" aria-labelledby="method-title">
     <div>
-      <a class="back-link" href="/">← 期次档案</a>
-      <p class="d-kicker">METHOD · EVIDENCE LAYER</p>
+      <a class="hs-back" href="/">← 期次档案</a>
+      <p class="d3-kicker">METHOD · EVIDENCE LAYER</p>
       <h1 id="method-title">先建证据，<br />再作判断</h1>
     </div>
-    <p class="hero-note">
+    <p class="hs-method-hero__note">
       本站只呈现流水线真实写出的字段：判断、依据、分歧与未解决的问题同时保留。
       没有数据的部分显示为「未记录」，不用推测填充。
     </p>
   </section>
 
-  <section class="section" aria-labelledby="loop-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="d-kicker">CLOSED LOOP</p>
-        <h2 id="loop-title">证据链闭环</h2>
-      </div>
-      <p class="lede">
-        格物不是一次性生成，而是一个闭环：检索先于分析，关键断言带类型与核验状态，
-        关于动机的推断只能以假设形式出现。
-      </p>
-      <ol class="chain">
-        {chain.map((step, i) => (
-          <li>
-            <span class="chain-step">{step}</span>
-            {i < chain.length - 1 && <span class="chain-arrow" aria-hidden="true">→</span>}
-          </li>
-        ))}
-      </ol>
+  <section class="hs-method-section" aria-labelledby="loop-title">
+    <div class="hs-head">
+      <h2 id="loop-title"><span class="hs-head__index">01</span>证据链闭环</h2>
+      <p class="hs-head__meta">CLOSED LOOP</p>
+    </div>
+    <p class="hs-method-lede">
+      格物不是一次性生成，而是一个闭环：检索先于分析，关键断言带类型与核验状态，
+      关于动机的推断只能以假设形式出现。
+    </p>
+    <ol class="hs-chain">
+      {chain.map((step, i) => (
+        <li>
+          <span class="hs-chain__step">{step}</span>
+          {i < chain.length - 1 && <span class="hs-chain__arrow" aria-hidden="true">→</span>}
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section class="hs-method-section" aria-labelledby="stages-title">
+    <div class="hs-head">
+      <h2 id="stages-title"><span class="hs-head__index">02</span>五个阶段</h2>
+      <p class="hs-head__meta">FIVE STAGES</p>
+    </div>
+    <ol class="hs-stages">
+      {stages.map((stage) => (
+        <li class="hs-stage" id={stage.id}>
+          <p class="hs-stage__order">{stage.order}</p>
+          <h3>{stage.name}</h3>
+          <p>{stage.body}</p>
+        </li>
+      ))}
+    </ol>
+    <p class="hs-note">
+      期次详情页的目录与本节阶段一一对应；数据中不存在的阶段不会被补写。
+    </p>
+  </section>
+
+  <section class="hs-method-section" aria-labelledby="verify-title">
+    <div class="hs-head">
+      <h2 id="verify-title"><span class="hs-head__index">03</span>核验、评级与审查</h2>
+      <p class="hs-head__meta">VERIFICATION</p>
+    </div>
+    <div class="hs-blocks">
+      <article class="hs-block">
+        <h3>断言核验状态</h3>
+        <p>
+          每条关键断言单独标注核验状态与置信度；只有来源文本与断言共享足够多内容时才算
+          支持，「推断没有来源」是正常结果而不是缺陷。
+        </p>
+        <dl class="hs-defs">
+          {verificationStates.map((state) => (
+            <div>
+              <dt>{state.name}</dt>
+              <dd>{state.note}</dd>
+            </div>
+          ))}
+        </dl>
+      </article>
+
+      <article class="hs-block">
+        <h3>信源评级与独立性</h3>
+        <p>
+          正文近似（字符 shingle Jaccard ≥ 0.7）的来源会被标记为转载：
+          五家媒体转发同一份通稿，只算一个证据来源。
+        </p>
+        <dl class="hs-defs">
+          <div>
+            <dt>reliability</dt>
+            <dd>本仓库数据中出现的取值为 B、C、F；未评估的来源不伪装成已评估。</dd>
+          </div>
+          <div>
+            <dt>credibility</dt>
+            <dd>本仓库数据中出现的取值为 2、3、4、6，数值越大表示可信度越低。</dd>
+          </div>
+          <div>
+            <dt>信息缺口</dt>
+            <dd>缺口按 CRITICAL / HIGH / MEDIUM 分级，并给出可补齐的来源方向。</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="hs-block">
+        <h3>对抗审查</h3>
+        <p>
+          每条入选事件的结论会被逐条挑战，挑战给出脆弱类型、要求的修正，
+          以及原判断在什么条件下仍然成立 —— 修正以加限定语为主，而不是删掉整段。
+        </p>
+        <p class="hs-chiprow">
+          {weaknessTypes.map((type) => (
+            <span class="d3-chip d3-chip--sm">{type}</span>
+          ))}
+        </p>
+      </article>
+
+      <article class="hs-block">
+        <h3>实践导向</h3>
+        <p>
+          情景分为 baseline（基准）、alternative（替代）、wildcard（黑马）三类并给出概率；
+          待观察信号带阈值与当前值；上周校准记录预测与实际结果的对照。
+        </p>
+      </article>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="stages-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="d-kicker">FIVE STAGES</p>
-        <h2 id="stages-title">五个阶段</h2>
-      </div>
-      <ol class="stages">
-        {stages.map((stage) => (
-          <li class={`stage stage-${stage.tone}`}>
-            <p class="stage-order">{stage.order}</p>
-            <h3>{stage.name}</h3>
-            <p>{stage.body}</p>
-          </li>
-        ))}
-      </ol>
-      <p class="table-note">
-        期次详情页的目录与本节阶段一一对应；数据中不存在的阶段不会被补写。
-      </p>
+  <section class="hs-method-section" aria-labelledby="data-title">
+    <div class="hs-head">
+      <h2 id="data-title"><span class="hs-head__index">04</span>两代数据结构</h2>
+      <p class="hs-head__meta">DATA</p>
     </div>
-  </section>
-
-  <section class="section" aria-labelledby="verify-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="d-kicker">VERIFICATION</p>
-        <h2 id="verify-title">核验、评级与审查</h2>
-      </div>
-      <div class="blocks">
-        <article class="block">
-          <h3>断言核验状态</h3>
-          <p class="block-note">
-            每条关键断言单独标注核验状态与置信度；只有来源文本与断言共享足够多内容时才算
-            支持，「推断没有来源」是正常结果而不是缺陷。
-          </p>
-          <dl class="defs">
-            {verificationStates.map((state) => (
-              <div>
-                <dt>{state.name}</dt>
-                <dd>{state.note}</dd>
-              </div>
+    <p class="hs-method-lede">
+      仓库中同时存在两代结构，这不是风格差异，而是流水线演进的真实结果。
+      本站按各自结构完整呈现，不把 v2 期次改写成 v3 的样子，也不为空缺字段编造内容。
+    </p>
+    <div class="hs-gens">
+      {generations.map((gen) => (
+        <article class={'hs-gen hs-gen--' + gen.tone}>
+          <h3>{gen.name}</h3>
+          <p class="hs-gen__weeks">{gen.weeks.join(' · ')}</p>
+          <ul>
+            {gen.fields.map((field) => (
+              <li>{field}</li>
             ))}
-          </dl>
+          </ul>
         </article>
-
-        <article class="block">
-          <h3>信源评级与独立性</h3>
-          <p class="block-note">
-            正文近似（字符 shingle Jaccard ≥ 0.7）的来源会被标记为转载：
-            五家媒体转发同一份通稿，只算一个证据来源。
-          </p>
-          <dl class="defs">
-            <div>
-              <dt>reliability</dt>
-              <dd>本仓库数据中出现的取值为 B、C、F；未评估的来源不伪装成已评估。</dd>
-            </div>
-            <div>
-              <dt>credibility</dt>
-              <dd>本仓库数据中出现的取值为 2、3、4、6，数值越大表示可信度越低。</dd>
-            </div>
-            <div>
-              <dt>信息缺口</dt>
-              <dd>缺口按 CRITICAL / HIGH / MEDIUM 分级，并给出可补齐的来源方向。</dd>
-            </div>
-          </dl>
-        </article>
-
-        <article class="block">
-          <h3>对抗审查</h3>
-          <p class="block-note">
-            每条入选事件的结论会被逐条挑战，挑战给出脆弱类型、要求的修正，
-            以及原判断在什么条件下仍然成立 —— 修正以加限定语为主，而不是删掉整段。
-          </p>
-          <p class="chips">
-            {weaknessTypes.map((type) => (
-              <span class="chip chip-orange">{type}</span>
-            ))}
-          </p>
-        </article>
-
-        <article class="block">
-          <h3>实践导向</h3>
-          <p class="block-note">
-            情景分为 baseline（基准）、alternative（替代）、wildcard（黑马）三类并给出概率；
-            待观察信号带阈值与当前值；上周校准记录预测与实际结果的对照。
-          </p>
-        </article>
-      </div>
+      ))}
     </div>
+    <p class="hs-data-note">
+      当前共 {weekCount} 期、{eventCount} 个分析事件。完整的字段定义见
+      <a href="https://github.com/dreamnight16/weekly-hotspot/blob/main/docs/dianalyze-v3-evidence-layer.md" target="_blank" rel="noopener">dianalyze-v3-evidence-layer.md ↗</a>。
+    </p>
   </section>
 
-  <section class="section" aria-labelledby="data-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="d-kicker">DATA</p>
-        <h2 id="data-title">两代数据结构</h2>
-      </div>
-      <p class="lede loop-note">
-        仓库中同时存在两代结构，这不是风格差异，而是流水线演进的真实结果。
-        本站按各自结构完整呈现，不把 v2 期次改写成 v3 的样子，也不为空缺字段编造内容。
-      </p>
-      <div class="gens">
-        {generations.map((gen) => (
-          <article class={`gen gen-${gen.tone}`}>
-            <h3>{gen.name}</h3>
-            <p class="gen-weeks">{gen.weeks.join(' · ')}</p>
-            <ul>
-              {gen.fields.map((field) => (
-                <li>{field}</li>
-              ))}
-            </ul>
-          </article>
-        ))}
-      </div>
-      <p class="table-note">
-        当前共 {weekCount} 期、{eventCount} 个分析事件。完整的字段定义见
-        <a href="https://github.com/dreamnight16/weekly-hotspot/blob/main/docs/dianalyze-v3-evidence-layer.md" target="_blank" rel="noopener">dianalyze-v3-evidence-layer.md ↗</a>。
-      </p>
+  <section class="hs-method-section" aria-labelledby="site-title">
+    <div class="hs-head">
+      <h2 id="site-title"><span class="hs-head__index">05</span>本站的取舍</h2>
+      <p class="hs-head__meta">THIS SITE</p>
     </div>
-  </section>
-
-  <section class="section" aria-labelledby="site-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="d-kicker">THIS SITE</p>
-        <h2 id="site-title">本站的取舍</h2>
-      </div>
-      <ul class="notes">
-        <li>静态构建：没有实时接口、轮询、轮播、跟踪脚本或第三方 CDN。</li>
-        <li>页面上出现的每一个数字、日期与状态都来自仓库中的数据文件。</li>
-        <li>数据里没有的字段（例如 v2 期次的运行记录）显示「未记录」，不补默认值。</li>
-        <li>颜色用于区分信息层次，状态同时有文字标签，不单靠颜色表达。</li>
-        <li>支持键盘操作、可见焦点、Esc 关闭展开项；开启减少动态效果时不发生位移与缩放。</li>
-      </ul>
-    </div>
+    <ul class="hs-notes">
+      <li>静态构建：没有实时接口、轮询、轮播、跟踪脚本或第三方 CDN。</li>
+      <li>页面上出现的每一个数字、日期与状态都来自仓库中的数据文件。</li>
+      <li>数据里没有的字段（例如 v2 期次的运行记录）显示「未记录」，不补默认值。</li>
+      <li>颜色用于区分信息层次，状态同时有文字标签，不单靠颜色表达。</li>
+      <li>支持键盘操作、可见焦点、Esc 关闭展开项；开启减少动态效果时不发生位移与缩放。</li>
+    </ul>
   </section>
 </BaseLayout>

@@ -7,49 +7,47 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   description="格物引用校验的回放集、引用测试切分、W24 校准切分与实测 precision/recall；同时列出错误样本和未覆盖范围。"
   crumb="评测切分"
 >
-  <section class="q-hero" aria-labelledby="quality-title">
+  <section class="hs-q-hero" aria-labelledby="quality-title">
     <div>
-      <p class="d-kicker">EVALUATION · HOLDOUT</p>
+      <p class="d3-kicker">EVALUATION · HOLDOUT</p>
       <h1 id="quality-title">评测不是自评</h1>
-      <p class="q-lead">
+      <p class="hs-q-lead">
         回放集只用于检查规则有没有退化；引用指标来自未参与阈值调整的测试切分。
         W24 的六条案例在阈值校准阶段被使用过，因此单独列为校准集，不计入分数。
       </p>
-      <div class="q-banner" aria-label="评测样本规模">
+      <div class="hs-banner" aria-label="评测样本规模">
         <div><b>66</b><span>回放案例</span></div>
         <div><b>31</b><span>引用测试</span></div>
         <div><b>6</b><span>校准（不计分）</span></div>
       </div>
     </div>
-    <p class="q-lead">
+    <p class="hs-q-lead">
       <strong>31 条测试的精确率 0.773，召回率 0.895。</strong>
       这是确定性字符词法检查在真实新闻摘要上的结果，不是人工评测，也不是生成质量评测。
       七条错误原样保留；没有为了指标去修改检查器。
     </p>
   </section>
 
-  <section class="section" aria-labelledby="splits-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">SPLITS</p>
-        <h2 id="splits-title">三套样本，各自回答不同问题</h2>
-      </div>
+  <section class="hs-q-section" aria-labelledby="splits-title">
+    <div class="hs-head">
+      <h2 id="splits-title"><span class="hs-head__index">01</span>三套样本，各自回答不同问题</h2>
+      <p class="hs-head__meta">SPLITS</p>
     </div>
-    <div class="split-grid">
-      <article class="split-card">
-        <p class="split-tag">REPLAY · 66</p>
+    <div class="hs-splits">
+      <article class="hs-split">
+        <p class="hs-split__tag">REPLAY · 66</p>
         <h3>规则回放</h3>
         <p>2026-W31 至 W41 的历史周报输出，用来确认修订与发布门禁没有退化。它来自流水线自己的历史样本，不能当作新主题泛化能力。</p>
         <p><strong>当前：</strong>无依据事实断言率 0.939、错误动机归因 0.000、关键证据覆盖率 n/a、严重错误拦截率 0.727、有效分析保留率 0.979。</p>
       </article>
-      <article class="split-card">
-        <p class="split-tag">CITATION TEST · 31</p>
+      <article class="hs-split">
+        <p class="hs-split__tag">CITATION TEST · 31</p>
         <h3>引用支持测试</h3>
         <p>2026-W21、W22、W26、W27、W29 的真实事件摘要与来源。人工标注「支持 / 证据不足 / 反驳」，只计算引用校验的预测。</p>
         <p><strong>当前：</strong>P 0.773（17/22）、R 0.895（17/19）、F1 0.829、准确率 0.774（24/31）。</p>
       </article>
-      <article class="split-card excluded">
-        <p class="split-tag">CALIBRATION · 6</p>
+      <article class="hs-split hs-split--excluded">
+        <p class="hs-split__tag">CALIBRATION · 6</p>
         <h3>W24 校准</h3>
         <p>这六条曾在 0.30 重叠阈值的边界校验中使用过。保留在 fixture 里用于回看阈值行为，但不出现在任何分数中。</p>
         <p><strong>当前：</strong>support 4 / insufficient 1 / refute 1；不计入 precision、recall 或 accuracy。</p>
@@ -57,107 +55,99 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </section>
 
-  <section class="section" aria-labelledby="metrics-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">CITATION METRICS</p>
-        <h2 id="metrics-title">引用测试的分子与分母</h2>
-      </div>
-      <p class="count">n = 31</p>
+  <section class="hs-q-section" aria-labelledby="metrics-title">
+    <div class="hs-head">
+      <h2 id="metrics-title"><span class="hs-head__index">02</span>引用测试的分子与分母</h2>
+      <p class="hs-head__meta">CITATION METRICS · n = 31</p>
     </div>
-    <table class="metric-table">
-      <thead>
-        <tr><th>指标</th><th>数值</th><th>分子 / 分母</th><th>读法</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Precision</td><td class="num">0.773</td><td>17 / 22</td><td>被判为支持的引用里，人工也判支持的比例</td></tr>
-        <tr><td>Recall</td><td class="num">0.895</td><td>17 / 19</td><td>人工判支持的案例里，被检出的比例</td></tr>
-        <tr><td>F1</td><td class="num">0.829</td><td>—</td><td>precision 与 recall 的调和平均</td></tr>
-        <tr><td>Accuracy</td><td class="num">0.774</td><td>24 / 31</td><td>三分类判断与金标一致的比例</td></tr>
-        <tr><td>反驳识别</td><td class="num">1 / 3</td><td>contradicted / refute</td><td>人工判「反驳」的案例中被判矛盾的条数</td></tr>
-      </tbody>
-    </table>
-    <p class="table-note">
+    <div class="hs-table-wrap">
+      <table class="d3-table d3-table--compact">
+        <thead>
+          <tr><th>指标</th><th>数值</th><th>分子 / 分母</th><th>读法</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Precision</td><td class="d3-td-num">0.773</td><td>17 / 22</td><td>被判为支持的引用里，人工也判支持的比例</td></tr>
+          <tr><td>Recall</td><td class="d3-td-num">0.895</td><td>17 / 19</td><td>人工判支持的案例里，被检出的比例</td></tr>
+          <tr><td>F1</td><td class="d3-td-num">0.829</td><td>—</td><td>precision 与 recall 的调和平均</td></tr>
+          <tr><td>Accuracy</td><td class="d3-td-num">0.774</td><td>24 / 31</td><td>三分类判断与金标一致的比例</td></tr>
+          <tr><td>反驳识别</td><td class="d3-td-num">1 / 3</td><td>contradicted / refute</td><td>人工判「反驳」的案例中被判矛盾的条数</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="hs-q-note">
       预测分布：supported 22、unsupported 7、contradicted 2、no_citation 0、not_applicable 0。
       金标分布：support 19、insufficient 9、refute 3。空证据集合的 precision 返回 <code>None</code>，不是 1.0。
     </p>
   </section>
 
-  <section class="section" aria-labelledby="errors-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">ERRORS</p>
-        <h2 id="errors-title">七条错误，保留不修饰</h2>
-      </div>
-      <p class="count">7 / 31</p>
+  <section class="hs-q-section" aria-labelledby="errors-title">
+    <div class="hs-head">
+      <h2 id="errors-title"><span class="hs-head__index">03</span>七条错误，保留不修饰</h2>
+      <p class="hs-head__meta">ERRORS · 7 / 31</p>
     </div>
-    <ul class="error-list">
-      <li>
-        <p class="error-head"><span class="error-id">w21-04</span><span class="chip">gold support</span><span class="chip chip-crimson">pred contradicted</span></p>
-        <p class="error-text">苹果支付 5 亿美元和解金。来源语句含「未否认」，否定极性被整句匹配误伤。</p>
+    <ul class="hs-errors">
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w21-04</span><span class="d3-chip d3-chip--sm">gold support</span><span class="d3-chip d3-chip--sm">pred contradicted</span></p>
+        <p>苹果支付 5 亿美元和解金。来源语句含「未否认」，否定极性被整句匹配误伤。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w21-07</span><span class="chip">gold insufficient</span><span class="chip chip-crimson">pred supported</span></p>
-        <p class="error-text">德里气温 48.2°C 的断言引用了班达的气温来源；字符重叠足够高，主体错配未被识别。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w21-07</span><span class="d3-chip d3-chip--sm">gold insufficient</span><span class="d3-chip d3-chip--sm">pred supported</span></p>
+        <p>德里气温 48.2°C 的断言引用了班达的气温来源；字符重叠足够高，主体错配未被识别。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w21-09</span><span class="chip">gold support</span><span class="chip chip-crimson">pred unsupported</span></p>
-        <p class="error-text">TeamPCP 约 4000 个内部仓库；来源写的是 4,000，数字 token 未归一化。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w21-09</span><span class="d3-chip d3-chip--sm">gold support</span><span class="d3-chip d3-chip--sm">pred unsupported</span></p>
+        <p>TeamPCP 约 4000 个内部仓库；来源写的是 4,000，数字 token 未归一化。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w22-15</span><span class="chip">gold refute</span><span class="chip chip-crimson">pred supported</span></p>
-        <p class="error-text">王健林已全额偿还 38.6 亿；来源说的是需支付 38.6 亿，方向相反但共享词很多。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w22-15</span><span class="d3-chip d3-chip--sm">gold refute</span><span class="d3-chip d3-chip--sm">pred supported</span></p>
+        <p>王健林已全额偿还 38.6 亿；来源说的是需支付 38.6 亿，方向相反但共享词很多。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w26-29</span><span class="chip">gold insufficient</span><span class="chip chip-crimson">pred supported</span></p>
-        <p class="error-text">DeepSeek 大规模招聘数千人；来源只是下载量数据，0.375 的重叠仍越过了 0.30 阈值。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w26-29</span><span class="d3-chip d3-chip--sm">gold insufficient</span><span class="d3-chip d3-chip--sm">pred supported</span></p>
+        <p>DeepSeek 大规模招聘数千人；来源只是下载量数据，0.375 的重叠仍越过了 0.30 阈值。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w26-33</span><span class="chip">gold refute</span><span class="chip chip-crimson">pred supported</span></p>
-        <p class="error-text">通胀低于预期导致降息提前；来源说的是超预期、降息延后，方向与否定没有被词法层捕获。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w26-33</span><span class="d3-chip d3-chip--sm">gold refute</span><span class="d3-chip d3-chip--sm">pred supported</span></p>
+        <p>通胀低于预期导致降息提前；来源说的是超预期、降息延后，方向与否定没有被词法层捕获。</p>
       </li>
-      <li>
-        <p class="error-head"><span class="error-id">w29-40</span><span class="chip">gold insufficient</span><span class="chip chip-crimson">pred supported</span></p>
-        <p class="error-text">长鑫市值已突破 2 万亿；来源是估值或目标口径，不是已实现市值。</p>
+      <li class="hs-error">
+        <p class="hs-error__head"><span class="hs-error__id">w29-40</span><span class="d3-chip d3-chip--sm">gold insufficient</span><span class="d3-chip d3-chip--sm">pred supported</span></p>
+        <p>长鑫市值已突破 2 万亿；来源是估值或目标口径，不是已实现市值。</p>
       </li>
     </ul>
   </section>
 
-  <section class="section" aria-labelledby="checks-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">LEAKAGE</p>
-        <h2 id="checks-title">泄漏检查与复现命令</h2>
-      </div>
+  <section class="hs-q-section" aria-labelledby="checks-title">
+    <div class="hs-head">
+      <h2 id="checks-title"><span class="hs-head__index">04</span>泄漏检查与复现命令</h2>
+      <p class="hs-head__meta">LEAKAGE</p>
     </div>
-    <p class="lede">
+    <p class="hs-q-lead">
       测试切分与校准切分按 caseId、周份、归一化来源 URL、断言文本重叠、来源正文重叠五项互斥；
       评测脚本同时对照 66 条回放集抽取出的 2,157 条断言。任一项泄漏，脚本以非零码退出。
     </p>
-    <code class="code-line">python weekly-cli/evaluation/holdout.py</code>
-    <code class="code-line">python weekly-cli/evaluation/runner.py</code>
-    <code class="code-line">python -m pytest -q</code>
-    <p class="table-note">
+    <code class="hs-code">python weekly-cli/evaluation/holdout.py</code>
+    <code class="hs-code">python weekly-cli/evaluation/runner.py</code>
+    <code class="hs-code">python -m pytest -q</code>
+    <p class="hs-q-note">
       运行清单写入每次输出：fixture SHA-256、测试与校准案例数、回放集案例数、Python 版本。
       当前测试切分 31 条、校准 6 条、回放 66 条；泄漏检查通过。
     </p>
   </section>
 
-  <section class="section" aria-labelledby="limits-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">LIMITS</p>
-        <h2 id="limits-title">这套评测不覆盖什么</h2>
-      </div>
+  <section class="hs-q-section" aria-labelledby="limits-title">
+    <div class="hs-head">
+      <h2 id="limits-title"><span class="hs-head__index">05</span>这套评测不覆盖什么</h2>
+      <p class="hs-head__meta">LIMITS</p>
     </div>
-    <ul class="limits">
+    <ul class="hs-limits">
       <li>金标由单人完成，没有双人盲标与一致性系数；标签本身仍可能出错。</li>
       <li>引用校验是字符 bigram、数字 token 与否定极性的确定性词法检查，不读语义。</li>
       <li>不衡量检索召回、断言抽取完整性、修订后的生成文本质量，也不衡量新主题上的真实世界准确率。</li>
       <li>三分类中的 insufficient 与 refute 共享负类统计；反驳识别只有 1/3，不能当作矛盾检测能力。</li>
       <li>回放集来自流水线自己的历史输出，不能替代独立留出样本。</li>
     </ul>
-    <p class="table-note">
+    <p class="hs-q-note">
       方法与字段说明见 <a href="/method/">方法论与证据层</a>；标注规则、切分原因与错误清单另存于仓库
       <code>docs/evaluation-protocol.md</code>。
     </p>

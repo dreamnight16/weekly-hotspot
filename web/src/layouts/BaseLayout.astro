@@ -16,116 +16,108 @@ const {
 
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/', label: '期次', icon: 'issue' },
-  { href: '/method/', label: '方法', icon: 'method' },
-  { href: '/quality/', label: '评测', icon: 'quality' },
+  { href: '/', label: '期次', en: 'ISSUES' },
+  { href: '/method/', label: '方法', en: 'METHOD' },
+  { href: '/quality/', label: '评测', en: 'QUALITY' },
 ];
 const source = 'https://github.com/dreamnight16/weekly-hotspot';
 const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const activeIndex = nav.findIndex((item) => isOn(item.href)) + 1;
 ---
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="paper">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#EFEADC" />
+    <meta name="color-scheme" content="light dark" />
     <title>{title}</title>
-    <link rel="stylesheet" href="/vendor/dndl/css/dndl.css" />
-    <script defer src="/vendor/dndl/js/dndl.js"></script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/vendor/dndl3/tokens.css" />
+    <link rel="stylesheet" href="/vendor/dndl3/dndl.css" />
   </head>
-  <body data-product="lab" data-expression="expressive">
-    <a class="skip" href="#main">跳至内容</a>
+  <body class="d3-app">
+    <a class="d3-skip-link" href="#main">跳到主内容</a>
 
-    <div class="d-shell">
-      <aside class="d-rail" aria-label="站点导航">
-        <a class="d-mark" href="/" aria-label="格物首页"><i></i></a>
-        <nav class="rail-links" aria-label="主导航">
-          {nav.map((item) => (
-            <a
-              class={`d-rbtn ${isOn(item.href) ? 'on' : ''}`}
-              href={item.href}
-              aria-current={isOn(item.href) ? 'page' : undefined}
-            >
-              {item.icon === 'issue' && (
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h12v14H4zM7 7h6M7 10h6M7 13h4" /></svg>
-              )}
-              {item.icon === 'method' && (
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h8M4 15h5M14 13l2 2 3-4" /></svg>
-              )}
-              {item.icon === 'quality' && (
-                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3l6 3v5c0 3-2.6 5.2-6 6-3.4-.8-6-3-6-6V6zM7.5 10l1.8 1.8 3.4-3.6" /></svg>
-              )}
-              <span>{item.label}</span>
+    <aside class="d3-rail" aria-label="格物站点索引">
+      <a class="d3-rail__mark" href="/" aria-label="格物首页">格</a>
+      <span class="d3-rail__label" aria-hidden="true">Dianalyze · Weekly Analysis · 3.0</span>
+      <nav class="d3-rail__index" aria-label="页面索引">
+        {nav.map((item, i) => (
+          <a href={item.href} aria-current={isOn(item.href) ? 'page' : undefined} aria-label={`${item.label} · ${item.en}`}>
+            <span class="hs-rail-num">{String(i + 1).padStart(2, '0')}</span>
+          </a>
+        ))}
+      </nav>
+      <span class="d3-rail__status" aria-hidden="true"></span>
+    </aside>
+
+    <div class="d3-frame">
+      <header class="d3-topbar">
+        <a class="d3-topbar__brand" href="/">格物 <span>DIANALYZE / {String(activeIndex || 1).padStart(2, '0')} · {crumb}</span></a>
+        <nav class="d3-topbar__nav" aria-label="主导航">
+          {nav.map((item, i) => (
+            <a class="d3-topbar__link" href={item.href} aria-current={isOn(item.href) ? 'page' : undefined}>
+              {String(i + 1).padStart(2, '0')} {item.label}
             </a>
           ))}
         </nav>
-        <div class="d-rfoot">
-          <a class="d-rbtn" href={source} target="_blank" rel="noopener" aria-label="源代码">
-            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l-4 5 4 5M13 5l4 5-4 5M11 3l-2 14" /></svg>
-            <span>SRC</span>
-          </a>
-          <span class="rail-ver">2.0</span>
+        <span class="d3-topbar__spacer"></span>
+        <span class="d3-topbar__meta">每周一更新 · 静态构建</span>
+        <button
+          class="d3-btn d3-btn--ghost d3-btn--sm d3-btn--icon"
+          type="button"
+          data-theme-toggle
+          data-theme-label="主题"
+          aria-label="切换纸面 / 终端主题"
+          data-tooltip="纸面 / 终端"
+          data-tooltip-pos="bottom"
+        >◐</button>
+      </header>
+
+      <main id="main"><div class="d3-page"><slot /></div></main>
+
+      <footer class="hs-footer">
+        <div class="hs-footer__main">
+          <div>
+            <p class="d3-kicker d3-kicker--plain">DIANALYZE · 格物</p>
+            <p class="d3-small d3-mt-2 hs-footer__note">
+              静态构建，不含实时接口、跟踪脚本或统计代码。周报由 weekly-cli 流水线生成，
+              数据提交在本仓库 web/src/data/weekly/。
+            </p>
+          </div>
+          <nav class="hs-footer__links" aria-label="页脚导航">
+            <a href="/method/">方法与证据层</a>
+            <a href="/quality/">评测切分</a>
+            <a href={source} target="_blank" rel="noopener">源码 ↗</a>
+            <a href="#main">回到顶部 ↑</a>
+          </nav>
         </div>
-      </aside>
-
-      <div class="d-stage">
-        <header class="d-top">
-          <p class="d-crumb"><b>格物</b><span>/</span>{crumb}</p>
-          <div class="d-topact">
-            <a class="d-mini" href="/method/">方法</a>
-            <a class="d-mini" href="/quality/">评测</a>
-            <a class="d-mini icon" href={source} target="_blank" rel="noopener" aria-label="GitHub 源码">
-              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5l-4 5 4 5M13 5l4 5-4 5" /></svg>
-            </a>
-          </div>
-        </header>
-
-        <main id="main" class="d-main">
-          <div class="d-page">
-            <slot />
-          </div>
-        </main>
-
-        <footer class="site-foot">
-          <div class="foot-main">
-            <div>
-              <p class="foot-mark">格物 / DIANALYZE</p>
-              <p class="foot-note">
-                静态构建，不含实时接口、跟踪脚本或统计代码。周报由 weekly-cli 流水线生成，
-                数据提交在本仓库 <code>web/src/data/weekly/</code>。
-              </p>
-            </div>
-            <div class="foot-links">
-              <a href="/method/">方法与证据层</a>
-              <a href="/quality/">评测切分</a>
-              <a href={source} target="_blank" rel="noopener">源码 ↗</a>
-              <a href="#main">回到顶部 ↑</a>
-            </div>
-          </div>
-          <p class="foot-meta">
-            每周一 00:37 UTC 运行 · 文章同步发表于博客 · DNDL 2.0
-          </p>
-        </footer>
-      </div>
+        <p class="hs-footer__meta">
+          <span>每周一 00:37 UTC 运行</span>
+          <span>文章同步发表于博客</span>
+          <span>DNDL 3.0 · Precision Paper</span>
+        </p>
+      </footer>
     </div>
 
-    <dialog id="dn-reader" class="reader">
-      <div class="reader-bar">
-        <p class="d-kicker">专注阅读</p>
-        <button type="button" class="d-btn soft reader-close" data-dn-reader-close>关闭 ✕</button>
+    <dialog id="dn-reader" class="d3-dialog d3-dialog--wide" aria-labelledby="dn-reader-title">
+      <div class="d3-dialog__head">
+        <div>
+          <p class="d3-kicker d3-dialog__eyebrow">FOCUS READER</p>
+          <h2 class="d3-dialog__title" id="dn-reader-title">专注阅读</h2>
+        </div>
+        <button class="d3-dialog__close" type="button" data-hs-reader-close aria-label="关闭专注阅读">✕</button>
       </div>
-      <div class="reader-body" data-dn-reader-body></div>
+      <div class="d3-dialog__body" data-hs-reader-body></div>
     </dialog>
 
     <script>
-      document.documentElement.dataset.dndl = 'on';
-
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 
       function panelOf(details: HTMLDetailsElement) {
-        return details.querySelector<HTMLElement>('.ev-panel');
+        return details.querySelector<HTMLElement>('.hs-ev__panel');
       }
 
       function openDetails(details: HTMLDetailsElement, animate = true) {
@@ -141,7 +133,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
         panel.style.height = '0px';
         const anim = panel.animate(
           [{ height: '0px' }, { height: `${target}px` }],
-          { duration: 500, easing: 'cubic-bezier(.2,.9,.2,1)' },
+          { duration: 280, easing: 'cubic-bezier(.2,.9,.2,1)' },
         );
         anim.onfinish = () => {
           panel.style.height = '';
@@ -160,7 +152,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
         panel.style.height = `${from}px`;
         const anim = panel.animate(
           [{ height: `${from}px` }, { height: '0px' }],
-          { duration: 350, easing: 'cubic-bezier(.4,0,.2,1)' },
+          { duration: 200, easing: 'cubic-bezier(.4,0,.2,1)' },
         );
         anim.onfinish = () => {
           details.open = false;
@@ -170,7 +162,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
       }
 
       // 事件行从点击位置展开，同一对象原路收起；脚本不可用时退回原生 details。
-      document.querySelectorAll<HTMLDetailsElement>('details.ev').forEach((details) => {
+      document.querySelectorAll<HTMLDetailsElement>('details.hs-ev').forEach((details) => {
         const summary = details.querySelector('summary');
         if (!summary) return;
         summary.addEventListener('click', (event) => {
@@ -185,7 +177,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
         const id = decodeURIComponent(location.hash.slice(1));
         if (!id) return;
         const target = document.getElementById(id);
-        if (target instanceof HTMLDetailsElement && target.classList.contains('ev')) {
+        if (target instanceof HTMLDetailsElement && target.classList.contains('hs-ev')) {
           openDetails(target, false);
         }
       }
@@ -195,7 +187,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
       document.addEventListener('keydown', (event) => {
         if (event.key !== 'Escape') return;
         if (document.querySelector('dialog[open]')) return;
-        const open = document.querySelector<HTMLDetailsElement>('details.ev[open]');
+        const open = document.querySelector<HTMLDetailsElement>('details.hs-ev[open]');
         if (!open) return;
         event.preventDefault();
         closeDetails(open);
@@ -203,7 +195,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
       });
 
       const reader = document.querySelector<HTMLDialogElement>('#dn-reader');
-      const readerBody = reader?.querySelector<HTMLElement>('[data-dn-reader-body]');
+      const readerBody = reader?.querySelector<HTMLElement>('[data-hs-reader-body]');
       let moved: { node: HTMLElement; parent: Node; next: Node | null } | null = null;
       let opener: HTMLElement | null = null;
 
@@ -220,10 +212,10 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
         const target = event.target as HTMLElement | null;
         if (!target) return;
 
-        const zoom = target.closest<HTMLElement>('[data-dn-zoom]');
+        const zoom = target.closest<HTMLElement>('[data-hs-zoom]');
         if (zoom && reader && readerBody) {
           const details = zoom.closest('details');
-          const panel = details?.querySelector<HTMLElement>('.ev-panel');
+          const panel = details?.querySelector<HTMLElement>('.hs-ev__panel');
           if (!panel || typeof reader.showModal !== 'function') return;
           opener = zoom;
           moved = { node: panel, parent: panel.parentNode as Node, next: panel.nextSibling };
@@ -232,7 +224,7 @@ const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(hr
           return;
         }
 
-        if (target.closest('[data-dn-reader-close]')) reader?.close();
+        if (target.closest('[data-hs-reader-close]')) reader?.close();
       });
 
       reader?.addEventListener('click', (event) => {

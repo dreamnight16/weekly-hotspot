@@ -40,81 +40,82 @@ const nav = [
 ---
 
 <BaseLayout
-  title={`格物 ${week.id} — 每周热点辩证分析`}
-  description={`格物 Dianalyze ${week.id}（${week.start} 至 ${week.end}）：${week.events.length} 个事件的现象把握、矛盾识别与辩证展开。`}
+  title={'格物 ' + week.id + ' — 每周热点辩证分析'}
+  description={'格物 Dianalyze ' + week.id + '（' + week.start + ' 至 ' + week.end + '）：' + week.events.length + ' 个事件的现象把握、矛盾识别与辩证展开。'}
   crumb={week.id}
 >
-  <section class="week-hero" aria-labelledby="week-title">
-    <div>
-      <a class="back-link" href="/">← 期次档案</a>
-      <p class="d-kicker">{week.year} · 第 {issueNo} 周 · {generationLabel}</p>
-      <h1 id="week-title">
-        <span class="week-label">{week.label}</span>
-        <span class="week-date">{week.start} — {week.end}</span>
-      </h1>
-      <p class="week-lead">{excerpt(week.lead || week.events[0]?.summary || '')}</p>
+  <section class="hs-week" aria-labelledby="week-title">
+    <div class="hs-week__grid">
+      <div>
+        <a class="hs-back" href="/">← 期次档案</a>
+        <p class="d3-kicker">{week.year} · 第 {issueNo} 周 · {generationLabel}</p>
+        <h1 class="hs-week__title" id="week-title">
+          <span class="hs-week__label">{week.label}</span>
+          <span class="hs-week__date">{week.start} — {week.end}</span>
+        </h1>
+        <p class="hs-week__lead">{excerpt(week.lead || week.events[0]?.summary || '')}</p>
+      </div>
+
+      <aside class="hs-week__facts" aria-label="本期数据">
+        <p class="d3-kicker">本期数据</p>
+        <dl>
+          <div><dt>分析事件</dt><dd>{week.events.length}</dd></div>
+          <div><dt>候选排除</dt><dd>{week.excluded.length}</dd></div>
+          <div><dt>数据代际</dt><dd>{generationLabel}</dd></div>
+          <div><dt>覆盖日期</dt><dd>{week.start} — {week.end}</dd></div>
+        </dl>
+        <div class="hs-facts__action">
+          <a class="d3-btn d3-btn--outline d3-btn--block" href={blogPostUrl(week.id)} target="_blank" rel="noopener">博客文章 ↗</a>
+        </div>
+        {week.generation === 'v2' && (
+          <p class="hs-week__note">本期为 v2 五阶段结构，没有断言核验档案与生成记录。</p>
+        )}
+      </aside>
     </div>
 
-    <aside class="week-facts" aria-label="本期数据">
-      <p class="d-kicker">本期数据</p>
-      <dl>
-        <div><dt>分析事件</dt><dd>{week.events.length}</dd></div>
-        <div><dt>候选排除</dt><dd>{week.excluded.length}</dd></div>
-        <div><dt>数据代际</dt><dd>{generationLabel}</dd></div>
-        <div><dt>覆盖日期</dt><dd>{week.start} — {week.end}</dd></div>
-      </dl>
-      <a class="d-btn soft" href={blogPostUrl(week.id)} target="_blank" rel="noopener">博客文章 ↗</a>
-      {week.generation === 'v2' && (
-        <p class="site-note">本期为 v2 五阶段结构，没有断言核验档案与生成记录。</p>
-      )}
-    </aside>
+    <nav class="hs-toc" aria-label="本期目录">
+      {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+    </nav>
   </section>
-
-  <nav class="issue-toc" aria-label="本期目录">
-    {nav.map((item) => <a class="toc-link" href={item.href}>{item.label}</a>)}
-  </nav>
 
   <WeekSummary week={week} />
 
-  <section class="events-section" id="events" aria-labelledby="events-title">
-    <div class="section-head">
-      <div>
-        <p class="d-kicker">EVENTS</p>
-        <h2 id="events-title">分析事件</h2>
-      </div>
-      <p class="count">{week.events.length} 个事件</p>
+  <section id="events" aria-labelledby="events-title">
+    <div class="hs-head hs-events-head">
+      <h2 id="events-title"><span class="hs-head__index">EVENTS</span>分析事件</h2>
+      <p class="hs-head__meta">{week.events.length} 个事件</p>
     </div>
-    <p class="events-intro">
+    <p class="hs-sub__note hs-events-intro">
       逐条展开可看到该事件的物质内容、辩证展开、证据与未解决的问题。
       展开不会离开本页；键盘可操作，Esc 关闭当前展开项并将焦点交回标题行。
     </p>
-    <div class="events">
+    <div class="hs-events">
       {week.events.map((event, i) => (
         <EventCard event={event} week={week} index={i} />
       ))}
     </div>
-    {week.events.length === 0 && <p class="site-note">本期无入选事件。</p>}
+    {week.events.length === 0 && <p class="hs-empty">本期无入选事件。</p>}
   </section>
 
   {week.generation === 'v3' ? <WeekV3 week={week} /> : <WeekV2 week={week} />}
 
-  <nav class="period-nav" aria-label="期次导航">
+  <nav class="hs-period" aria-label="期次导航">
     {prev ? (
-      <a href={`/week/${prev.id.toLowerCase()}/`}>
+      <a href={'/week/' + prev.id.toLowerCase() + '/'}>
         <span>← 上一期</span>
         <b>{prev.id}</b>
       </a>
     ) : (
-      <span class="period-empty">已是最早一期</span>
+      <span class="hs-empty">已是最早一期</span>
     )}
     {next ? (
-      <a class="next" href={`/week/${next.id.toLowerCase()}/`}>
+      <a class="hs-next" href={'/week/' + next.id.toLowerCase() + '/'}>
         <span>下一期 →</span>
         <b>{next.id}</b>
       </a>
     ) : (
-      <span class="period-empty">已是最新一期</span>
+      <span class="hs-empty hs-next">已是最新一期</span>
     )}
   </nav>
-  <p class="site-note"><a href="/">← 返回全部期次</a></p>
+  <p class="hs-back-link"><a href="/">← 返回全部期次</a></p>
 </BaseLayout>

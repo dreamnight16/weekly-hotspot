@@ -10,18 +10,15 @@ const { week } = Astro.props;
 const blocks = summaryBlocks(week);
 ---
 
-<section class="section summary" id="summary" aria-labelledby="summary-title">
-  <div class="section-head">
-    <div>
-      <p class="d-kicker">SYNTHESIS</p>
-      <h2 id="summary-title">本期综合</h2>
-    </div>
-    <p class="count">{blocks.length} 段</p>
+<section class="hs-summary" id="summary" aria-labelledby="summary-title">
+  <div class="hs-head">
+    <h2 id="summary-title"><span class="hs-head__index">SYNTHESIS</span>本期综合</h2>
+    <p class="hs-head__meta">{blocks.length} 段</p>
   </div>
 
   {blocks.length > 0 ? (
     <>
-      <p class="summary-note">
+      <p class="hs-summary__note">
         以下文字直接取自本周分析输出，未经二次改写；判断中的不确定之处保留在
         {week.generation === 'v3' ? (
           <>
@@ -33,20 +30,20 @@ const blocks = summaryBlocks(week);
           </>
         )}
       </p>
-      <div class="summary-blocks">
+      <div class="hs-summary__list">
         {blocks.map((block) => (
-          <article class="summary-block">
-            <div class="summary-rail">
-              <h3>{block.label}</h3>
-              <p class="summary-source">{block.source}</p>
+          <article class="hs-summary__block">
+            <div class="hs-summary__rail">
+              <h3 class="hs-summary__label">{block.label}</h3>
+              <p class="hs-summary__source">{block.source}</p>
             </div>
-            <p class="summary-text">{block.text}</p>
+            <p class="hs-summary__text">{block.text}</p>
           </article>
         ))}
       </div>
     </>
   ) : (
-    <p class="summary-empty">
+    <p class="hs-empty">
       本期数据中没有跨事件综合字段（synthesis）。这是早期数据的真实状态，
       页面不会用推测补齐；本期事件分析仍完整保留在
       <a href="#events">分析事件</a>一节。
