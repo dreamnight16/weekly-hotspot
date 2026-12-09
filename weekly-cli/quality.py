@@ -146,6 +146,46 @@ def validate_claim_references(claims: Iterable, dossiers: Iterable) -> list[str]
     return dangling
 
 
+def prune_residual_risk(
+    analysis_by_event: dict, *, round_no: int = 0, max_passes: int = 3
+) -> list:
+    """Delete high-risk sentences that survived every revision round.
+
+    The revision loop can only apply what the reviewer supplies. When it keeps
+    returning QUALIFY without a rewrite, appending another disclaimer does not
+    change the sentence's risk class and the gate would block the whole issue.
+    Deleting the unverified assertion is the one outcome that is both
+    deterministic and honest: the analysis keeps everything that can be
+    supported, and nothing unsupported ships under a confident voice.
+
+    Returns the applied RevisionRecords so the deletion is auditable.
+    """
+    from narrative.revision import apply_revisions
+
+    records: list = []
+    for _ in range(max_passes):
+        residual = scan_residual_risk(analysis_by_event)
+        if not residual:
+            break
+        by_event: dict[str, list] = {}
+        for claim in residual:
+            by_event.setdefault(getattr(claim, "eventId", ""), []).append(claim)
+        removed = 0
+        for event_id, claims in by_event.items():
+            analysis = analysis_by_event.get(event_id)
+            if not isinstance(analysis, dict):
+                continue
+            for claim in claims:
+                claim.publicationDecision = "REMOVE"
+                claim.reason = "修订轮次用尽，删除无直接证据支持的高风险断言"
+            _, applied = apply_revisions(analysis, claims, round_no=round_no)
+            records.extend(applied)
+            removed += len(applied)
+        if not removed:
+            break
+    return records
+
+
 def scan_residual_risk(analysis_by_event: dict) -> list:
     """Re-extract claims from the *revised* text and return any still high-risk.
 

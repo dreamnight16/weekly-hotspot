@@ -58,6 +58,7 @@ from narrative.article import (
 from narrative.revision import apply_revisions, summarise_records
 from quality import (
     is_quality_event,
+    prune_residual_risk,
     publication_gate,
     sanitize_narrative,
     scan_residual_risk,
@@ -961,6 +962,23 @@ def main(argv: list[str] | None = None) -> None:
         str(e.get("eventId") or e.get("id") or ""): e for e in quality_events
     }
     all_claims = [c for claims in claims_by_event.values() for c in claims]
+    # The revision loop is bounded; whatever it could not fix must not reach
+    # the gate as a confident assertion.  Delete only the sentences that are
+    # still high-risk after every round, and keep the deletion auditable.
+    pruned = prune_residual_risk(
+        analyses, round_no=args.max_revision_rounds + 1
+    )
+    if pruned:
+        revision_log.extend(pruned)
+        logger.warning(
+            "[Phase 6] 发布前删除 %d 条仍未修正的高风险断言", len(pruned)
+        )
+    remaining = scan_residual_risk(analyses)
+    if remaining:
+        logger.error(
+            "[Phase 6] 仍有 %d 条高风险断言未能定位删除，门禁将阻断",
+            len(remaining),
+        )
     gate = publication_gate(
         dossiers=list(dossiers.values()),
         claims=all_claims,

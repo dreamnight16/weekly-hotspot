@@ -422,6 +422,49 @@ class AdversarialReview(BaseModel):
         return data
 
 
+def _flatten_causal_loop_items(value: Any) -> Any:
+    """Render structured nodes/loops as the strings the schema publishes.
+
+    The model sometimes follows the *concept* in the prompt rather than its
+    declared shape, returning objects with id/label fields and loop objects
+    with a nodes path. Rejecting that output loses the whole phase-3 analysis,
+    so flatten it before validation while keeping the published contract a
+    list of readable strings.
+    """
+    if not isinstance(value, list):
+        return value
+    flattened: list[str] = []
+    for item in value:
+        if isinstance(item, str):
+            if item.strip():
+                flattened.append(item.strip())
+            continue
+        if not isinstance(item, dict):
+            text = str(item).strip()
+            if text:
+                flattened.append(text)
+            continue
+        identifier = str(item.get("id") or "").strip()
+        label = str(
+            item.get("label")
+            or item.get("description")
+            or item.get("statement")
+            or item.get("name")
+            or ""
+        ).strip()
+        path = item.get("nodes") or item.get("path") or []
+        if isinstance(path, (list, tuple)):
+            path_text = " → ".join(str(node) for node in path if str(node).strip())
+        else:
+            path_text = str(path).strip()
+        text = " ".join(part for part in (identifier, label) if part)
+        if path_text:
+            text = f"{text}（{path_text}）" if text else path_text
+        if text:
+            flattened.append(text)
+    return flattened
+
+
 class CausalLoopDiagram(BaseModel):
     """Causal loop diagram representing feedback structures."""
 
@@ -431,6 +474,22 @@ class CausalLoopDiagram(BaseModel):
     positiveFeedbackLoops: list[str] = Field(default_factory=list)
     negativeFeedbackLoops: list[str] = Field(default_factory=list)
     keyLeveragePoints: list[str] = Field(default_factory=list)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _coerce_structured_items(cls, data: Any) -> Any:
+        if not isinstance(data, dict):
+            return data
+        data = dict(data)
+        for field in (
+            "nodes",
+            "positiveFeedbackLoops",
+            "negativeFeedbackLoops",
+            "keyLeveragePoints",
+        ):
+            if field in data:
+                data[field] = _flatten_causal_loop_items(data[field])
+        return data
 
 
 class DataValidation(BaseModel):

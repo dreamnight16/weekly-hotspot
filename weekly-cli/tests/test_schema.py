@@ -103,6 +103,33 @@ class TestDialecticalModels:
         assert n.direction == "螺旋上升"
 
 
+class TestCausalLoopDiagram:
+    def test_structured_nodes_are_flattened(self):
+        diagram = CausalLoopDiagram(
+            nodes=[{"id": "N1", "label": "产量下降"}],
+            positiveFeedbackLoops=[
+                {"id": "R1", "description": "利润驱动加价", "nodes": ["N1", "N2"]}
+            ],
+            negativeFeedbackLoops=[{"id": "B1", "label": "购买力制约"}],
+        )
+        assert diagram.nodes == ["N1 产量下降"]
+        assert "R1 利润驱动加价（N1 → N2）" in diagram.positiveFeedbackLoops
+        assert diagram.negativeFeedbackLoops == ["B1 购买力制约"]
+
+    def test_plain_strings_still_pass_through(self):
+        diagram = CausalLoopDiagram(
+            nodes=["产量下降"], positiveFeedbackLoops=["利润驱动加价"]
+        )
+        assert diagram.nodes == ["产量下降"]
+        assert diagram.positiveFeedbackLoops == ["利润驱动加价"]
+
+    def test_unlabelled_object_keeps_its_node_path(self):
+        diagram = CausalLoopDiagram(
+            positiveFeedbackLoops=[{"nodes": ["A", "B"]}]
+        )
+        assert diagram.positiveFeedbackLoops == ["A → B"]
+
+
 class TestPhaseModels:
     def test_phenomenon_grasping_minimal(self):
         pg = PhenomenonGrasping(

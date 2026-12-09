@@ -18,6 +18,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   找不到 Phase 0.5 建立的档案，W50 的 5 个事件全部因“无证据档案”被质量门禁剔除。
   `_carry_source_urls` 现在保留稳定身份，Phase 3 与 3.5 按 id / eventId / 标题
   回退查找档案；修订后仍保留事件 id。
+- 因果回路图：模型返回带 `id`/`label` 的节点对象和带 `nodes` 路径的反馈环对象，
+  `CausalLoopDiagram` 只接受字符串，导致 Phase 3 的 `DialecticalUnfolding`
+  校验失败。现在在校验前把结构化节点拍平成可读字符串，发布契约不变。
+- 发布前残差清理：修订轮次用尽后，对仍被判为高风险的断言按路径确定性删除，
+  并写入修订记录；门禁不再因无法收敛的 QUALIFY 免责声明阻断整期分析。
 
 ### Changed
 

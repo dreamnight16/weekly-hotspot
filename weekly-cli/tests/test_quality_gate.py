@@ -1,8 +1,10 @@
 """Tests for the deterministic publication gate and the narrative safety net."""
 from quality import (
     assess_evidence,
+    prune_residual_risk,
     publication_gate,
     sanitize_narrative,
+    scan_residual_risk,
     scan_text_risk,
     validate_claim_references,
 )
@@ -81,6 +83,28 @@ class TestScanResidualRisk:
         from quality import scan_residual_risk
 
         assert scan_residual_risk({}) == []
+
+
+class TestPruneResidualRisk:
+    def test_removes_high_risk_sentence_and_rechecks(self):
+        analyses = {
+            "e1": {
+                "materialContent": (
+                    "保留这句。"
+                    "车企希望通过主动通报控制舆论，避免大规模召回和赔偿。"
+                )
+            }
+        }
+        records = prune_residual_risk(analyses, round_no=3)
+        assert "希望" not in analyses["e1"]["materialContent"]
+        assert "保留这句" in analyses["e1"]["materialContent"]
+        assert records and records[0].round == 3
+        assert scan_residual_risk(analyses) == []
+
+    def test_clean_analysis_is_untouched(self):
+        analyses = {"e1": {"materialContent": "车企可能希望通过主动通报控制舆论。"}}
+        assert prune_residual_risk(analyses) == []
+        assert "可能希望" in analyses["e1"]["materialContent"]
 
 
 class TestPublicationGate:
