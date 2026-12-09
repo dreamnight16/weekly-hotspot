@@ -1,0 +1,3632 @@
+{
+  "id": "2026-W50",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "events": [
+    {},
+    {}
+  ],
+  "phase1": {
+    "phaseSummary": "本周75个热点事件中，仅少数事件具备可核实的来源材料，多数事件仅有标题和热度标记，无任何证据材料，无法建立事实判断。具备材料的事件集中在社会暴力、消费欺诈、娱乐八卦和健康科普领域。来源质量参差不齐，主要为中文商业媒体转载，少量有官方通报或原始调查。整体上，信息碎片化严重，大量事件依赖二手转载，原始来源不明，且存在大量无关垃圾网站干扰。初步判断：亚裔遇袭、顺丰乱象、中国女性在日被殴等事件具有明确的社会冲突属性，但具体责任认定和后续进展仍待官方通报；娱乐事件仅能确认表面互动，不涉及物质利益冲突；健康科普信息可信度高，但属于常态性知识传播。",
+    "selectedEvents": [
+      {
+        "id": "1",
+        "title": "纽约又有2名亚裔遇袭",
+        "summary": "在中国厨师梁杰财于纽约地铁遇害引发亚裔公愤后，纽约又发生至少两起针对亚裔的袭击事件。一起发生在纽约地铁站，一名非洲裔男子持棍殴打一名亚裔女子腿部并高喊“滚出去”，乘客逃离，女子未受伤但称精神痛苦；另一起为一名华裔女子在自家美甲店遭非洲裔女性施暴。此外，媒体报道布鲁克林还有一名亚裔男子被捅十几刀，生命垂危。当地时间7日，大批华裔聚集在法院外，要求严惩袭击梁杰财的凶手。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=纽约又有2名亚裔遇袭",
+        "materialContent": "袭击发生在公共场所（地铁站、美甲店），施暴者与受害者种族身份不同，存在种族仇恨的可能；梁杰财案后亚裔社区出现恐慌和抗议，要求加强执法；纽约地铁警力配置是否不足尚无直接证据。利益关系：亚裔社区与施暴者之间存在直接暴力冲突；亚裔社区与警方之间存在要求加强保护的诉求关系。",
+        "isDirectExpression": true,
+        "sourceGrade": {
+          "reliability": "C",
+          "credibility": 6,
+          "rationale": "主要依赖中文媒体转载，原始英文报道未核实，但多家转载内容一致，可信度中等。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "2",
+        "title": "多部门介入顺丰货到付款乱象",
+        "summary": "潇湘晨报报道，一名85岁老人从2025年9月至2026年3月累计收取107个顺丰货到付款快递，花费4万多元购买保健品，工资卡只剩3.33元。记者卧底南昌一销售公司，发现寄件信息随便填，明知骗人仍发货。报道后，南昌市青山湖区市场监管局京东分局、辖区公安、南昌市邮政管理局等多部门介入调查。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=多部门介入顺丰货到付款乱象",
+        "materialContent": "货到付款模式中，快递公司代收货款，销售公司利用老年人信息不对称推销保健品；涉及金额较大；多部门介入调查，说明监管漏洞存在；顺丰作为承运方可能承担一定责任，但尚未定性。利益关系：消费者与销售公司之间是欺诈交易；快递公司与销售公司之间是合作关系，但快递公司是否明知故犯待查；监管部门与涉事企业之间是监管与被监管关系。",
+        "isDirectExpression": true,
+        "sourceGrade": {
+          "reliability": "B",
+          "credibility": 6,
+          "rationale": "有原始调查，多家转载，官方部门介入确认，但顺丰立场未明。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "5",
+        "title": "中国女性在日被殴打画面曝光",
+        "summary": "12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物时遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医。嫌疑人被日本警方当场控制。中国驻日本大使馆12月8日通报此事，并向日本警方提出交涉，要求依法严惩施暴者。监控视频曝光，目击者称嫌疑人戴口罩和眼镜，背包挂帮扶标识，言行反常。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=中国女性在日被殴打画面曝光",
+        "materialContent": "暴力发生在日本公共场所，受害者为中国公民；嫌疑人已被控制，日方警方处置中；中国大使馆介入要求严惩，保护中国公民；监控视频提供证据。利益关系：受害者与嫌疑人之间是直接暴力冲突；中国公民在日安全与日本警方保护义务之间存在张力；外交层面有领事保护诉求。",
+        "isDirectExpression": true,
+        "sourceGrade": {
+          "reliability": "A",
+          "credibility": 6,
+          "rationale": "有官方通报，细节一致，但施暴动机未说明。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "6",
+        "title": "黄景瑜看王楚然的眼神不像演的",
+        "summary": "在综艺《现在就出发4》的即兴表白游戏环节中，王楚然用山东方言向黄景瑜表白，黄景瑜愣住约两秒，相关片段引发网友热议，认为其反应不像演的。此前也有两人互动片段如“黄景瑜一只手按不住王楚然”登上热搜。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=黄景瑜看王楚然的眼神不像演的",
+        "materialContent": "这是娱乐综艺片段，涉及明星互动和粉丝解读；无实际物质利益冲突，主要是流量和关注度。利益关系：明星、节目组、粉丝之间存在关注度经济。",
+        "isDirectExpression": false,
+        "sourceGrade": {
+          "reliability": "C",
+          "credibility": 5,
+          "rationale": "事件发生属实，但“不像演的”是网友主观评价，无客观标准。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "7",
+        "title": "难怪柠萌老总一直感谢肖战",
+        "summary": "柠萌影视创始人、总制片人苏晓在《小城良方》爱奇艺热度破万庆祝活动及研讨会上公开感谢肖战，称其主动挑战复杂角色、卸下偶像光环，以素颜生活化表演让刘铮亮深入人心。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=难怪柠萌老总一直感谢肖战",
+        "materialContent": "影视公司高管公开表扬演员，属于行业评价；《小城良方》热度破万，商业成功；肖战作为主演，其表演被认可。利益关系：制作方与演员之间是合作关系，表扬可能有助于宣传。",
+        "isDirectExpression": false,
+        "sourceGrade": {
+          "reliability": "B",
+          "credibility": 6,
+          "rationale": "多个来源一致，但属于单方表扬，无争议。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "8",
+        "title": "儿童 流感疫苗",
+        "summary": "中国疾控中心及医学专家建议儿童接种流感疫苗，最佳时间为9-10月，6月龄以上儿童每年接种，部分儿童需接种2剂。接种后可能产生轻微不良反应。这是健康科普信息。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=儿童 流感疫苗",
+        "materialContent": "流感疫苗是预防流感的手段，存在接种时间、剂次等技术规范；儿童是高风险人群；疫苗有禁忌症。利益关系：公共卫生机构推荐接种，家长决定是否接种，疫苗生产企业供应疫苗，无直接冲突。",
+        "isDirectExpression": false,
+        "sourceGrade": {
+          "reliability": "A",
+          "credibility": 6,
+          "rationale": "来源为国家级疾控中心和专业医学网站，内容一致。"
+        },
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      }
+    ],
+    "excludedEvents": [
+      {
+        "id": "3",
+        "title": "中国外贸彰显制造业大国硬核实力",
+        "summary": "热搜标题，但检索到的材料多为2023年旧闻或无关垃圾网站，无当前事件具体内容。",
+        "exclusionReason": "现有材料无法支撑当前热点事件的事实判断，多数来源与标题不匹配或为旧闻，无法确定事件具体所指。"
+      },
+      {
+        "id": "4",
+        "title": "音乐平台疯狂收费的代价",
+        "summary": "热搜标题，但检索到的材料多为TFBOYS演唱会票价炒作或无关网站，与音乐平台收费无直接关联。",
+        "exclusionReason": "材料与标题内容脱节，无法确认该热搜指向的具体事件，证据不足。"
+      },
+      {
+        "id": "9",
+        "title": "后会友期",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "10",
+        "title": "巴萨2比1曼城",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "11",
+        "title": "谷爱凌火力全开了",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "12",
+        "title": "张继科锤刘丁硕",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "13",
+        "title": "王力宏为梁杰财捐出演唱会收益",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "14",
+        "title": "肖战被AI盗脸",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "15",
+        "title": "佟丽娅儿子朵朵减肥成功",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "16",
+        "title": "屋顶上的韩国人",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "17",
+        "title": "萌马删微信这事被低估了",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "18",
+        "title": "周杰伦 纽约地铁",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "19",
+        "title": "腾讯音乐月活流失与披露策略调整",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "20",
+        "title": "小米正式任命原特斯拉高管孔艳双",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "21",
+        "title": "华裔店主掏枪闹事者秒冷静",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "22",
+        "title": "对方拒绝了你的恶意并回以真诚一击",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "23",
+        "title": "分娩之痛不该被粗暴对待",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "24",
+        "title": "看懂肾脏发出的求救信号",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "25",
+        "title": "为了减肥麦迪娜也太狠了",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "26",
+        "title": "广东30岁小伙长期乱吃药双肾报废",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "27",
+        "title": "梁杰财家属要求不要前去慰问",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "28",
+        "title": "纽约地铁每天增派100名警员",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "29",
+        "title": "李一桐给李昀锐夹菜",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "30",
+        "title": "曝安乾镐郑伊安恋情",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "31",
+        "title": "白小纯6万会员534元退款",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "32",
+        "title": "字节跳动 抖音",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "33",
+        "title": "钢铁侠演员疑似歧视亚裔",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "34",
+        "title": "市民举报超载后遭被举报人深夜找上门",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "35",
+        "title": "拜仁3比5布拉格斯拉维亚",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "36",
+        "title": "王者荣耀羊年限定皮肤图透",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "37",
+        "title": "刘亦菲 永远怀念Jacky",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "38",
+        "title": "马化腾最担心的事情还是出现了",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "39",
+        "title": "给梁杰财捐超600万美元背后是三重情绪",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "40",
+        "title": "机票跌成地板价",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "41",
+        "title": "提醒在日本的中国公民注意安全",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "42",
+        "title": "无畏一诺三角洲撞车",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "43",
+        "title": "大批华裔在美国法院外发声",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "44",
+        "title": "众星悼念梁杰财",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "45",
+        "title": "欧冠",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "46",
+        "title": "美芯片新规对国产AI影响多大",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "47",
+        "title": "李雪琴曝陈昊宇朋友圈误伤田曦薇",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "48",
+        "title": "刘宇宁的聪明毛翘起来了",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "49",
+        "title": "信号",
+        "summary": "无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "50",
+        "title": "Nano Banana 3",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "51",
+        "title": "Vega",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "52",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "53",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "54",
+        "title": "After the Lead Detonation in Iowa",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "55",
+        "title": "GameStop sells Bitcoin stake for over $300M loss",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "56",
+        "title": "State of AI, 2026",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "57",
+        "title": "Life has seven secrets but I can only remember one at a time",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "58",
+        "title": "The War Thunder Forum Closure",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "59",
+        "title": "Why did big pharmaceutical companies abandon antibiotics?",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "60",
+        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "61",
+        "title": "Tell HN: Ten years ago I asked HN for help",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "62",
+        "title": "Local LLM development is here?",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "63",
+        "title": "Ask HN: I'm burned out",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "64",
+        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "65",
+        "title": "Security Update Regarding HashiCorp CI Systems",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "66",
+        "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "67",
+        "title": "Frank Miller has died",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "68",
+        "title": "Copilot Fusion",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "69",
+        "title": "Plasma physics progress towards fusion energy",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "70",
+        "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "71",
+        "title": "The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "72",
+        "title": "Repair vs. Replace",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "73",
+        "title": "Every infra tool eventually hosts a Minecraft server",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "74",
+        "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025)",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      },
+      {
+        "id": "75",
+        "title": "Measuring the impact of ads on Netflix",
+        "summary": "HN热点，无材料，仅标题。",
+        "exclusionReason": "未检索到证据材料，无法进行事实判断。"
+      }
+    ],
+    "gdeltBaseline": null,
+    "sourceQualityReport": "本周信息来源混杂，可靠性差异极大。少数事件（如中国女性在日被殴、儿童流感疫苗）有官方通报或权威指南，可信度高；部分事件（如顺丰乱象）有原始调查报道，可信度中等；而多数事件（约60个）完全缺乏证据材料，仅凭标题无法判断。此外，检索到的材料中存在大量垃圾网站、色情网站、无关广告，干扰严重。娱乐类事件多为主观解读，缺乏客观证据。整体上，本周热点事件的事实基础薄弱，需要后续追踪原始报道和官方回应，尤其是纽约亚裔遇袭、顺丰乱象等社会事件。",
+    "empiricalVerified": true,
+    "empiricalDegraded": false,
+    "empiricalSupplemental": [
+      {
+        "verificationSummary": "本次审查的对象是一份二手加工材料（系统摘要 + 分析字段），而不是原始报道。全部事实性内容都追溯到同一个媒体来源（潇湘晨报）及其转载；本材料没有附原文链接（sourceUrl 为 null），也没有任何监管部门的原始通报、顺丰的官方回应、银行流水、快递面单或卧底录音引述。因此：一、来源独立性不足——多家转载同一篇报道不构成多源交叉验证；二、最具体、最有冲击力的数据（107 单、4 万余元、余额 3.33 元）目前只有转述，没有可核查凭证；三、分析中存在两处明显越界：把“多部门介入”直接推出“监管漏洞存在”（推断链条断裂），把“交易是欺诈”当作已确定事实（缺少司法或行政认定）；四、涉及主观状态的表述（“明知骗人仍发货”“利用信息不对称”）在没有直接引述时不能以确定语气呈现。原材料自评的 B/7 等级在当前可核查材料下缺乏依据，应下调为 UNVERIFIED，待取得原文后重评。整体上，事件“存在且已被报道、被多部门关注”可以保留；关于责任归属、违法定性和监管归因的断言均需限定或补充检索。",
+        "claimReviews": [
+          {
+            "claimId": "C1",
+            "path": "summary（核心事实数据）",
+            "statement": "一名85岁老人从2025年9月至2026年3月累计收取107个顺丰货到付款快递，花费4万多元购买保健品，工资卡只剩3.33元。",
+            "supportingSources": [
+              "潇湘晨报报道（仅见于系统摘要转述，未取得原文）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "该组数据的唯一出处是潇湘晨报，而本材料提供的是系统对该报道的概括，不是报道原文。摘要属于二手加工，不是独立证据；对107单、4万余元、3.33元这类精确数字，转述环节极易失真或省略限定条件（如是否全部为保健品、是否含其他支出）。",
+            "counterEvidence": "无直接反例，但缺少任何原始凭证（快递单、银行流水、家属或老人自述原件）；报道时间点与所述区间（2025年9月至2026年3月）的关系也未说明，无法判断该区间是已发生事实还是记者推算。",
+            "unstatedAssumptions": [
+              "系统摘要忠实转述了原报道的数字",
+              "原报道的数字来自可核查的凭证而非仅凭当事人家属估算"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "据潇湘晨报报道，一名85岁老人自2025年9月起约半年内收到上百个顺丰货到付款快递，累计支出约4万元用于购买保健品，其工资卡余额一度仅剩3.33元（具体单数与金额待核对原报道及凭证）。",
+            "reason": "事实本身源自单一媒体的具体数字，方向可保留，但当前仅有转述且无凭证，需降低确定性并保留原始出处标记。"
+          },
+          {
+            "claimId": "C2",
+            "path": "summary（卧底调查结论）",
+            "statement": "记者卧底南昌一销售公司，发现寄件信息随便填，明知骗人仍发货。",
+            "supportingSources": [
+              "潇湘晨报（记者卧底调查）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "卧底采访属第一手观察，可支持“寄件人信息随意填写”这类可直接观察的行为事实。但“明知骗人仍发货”是对销售方主观明知的认定，必须有直接引述、录音或内部材料支撑，而本材料未提供任何原话，属于对动机/明知的归因。",
+            "counterEvidence": "存在竞争性解释：销售人员可能认为产品“效果不佳但不算骗人”，或仅是机械执行公司话术与流程；转述时把“承认效果有限”概括成“明知骗人”的可能性不能排除。",
+            "unstatedAssumptions": [
+              "记者片段性听闻足以代表公司层面的主观状态",
+              "转述保留了原报道中的限定语与引述语境"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "据潇湘晨报卧底调查，南昌一销售公司存在寄件人信息随意填写的情况；报道称记者记录到工作人员在产品功效难以兑现的情况下仍安排发货的相关表述（具体原话与语境待回溯原文核实，主观明知尚无司法或监管认定）。",
+            "reason": "触及“动机归因”高风险门槛：无当事人自述原话或认定，不能以确定语气断言“明知骗人”，须改写为带限定语并有待核实的表述。"
+          },
+          {
+            "claimId": "C3",
+            "path": "summary（处置进展）",
+            "statement": "报道后，南昌市青山湖区市场监管局京东分局、辖区公安、南昌市邮政管理局等多部门介入调查。",
+            "supportingSources": [
+              "潇湘晨报报道（转述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "具体机构名称与“介入调查”属于可核查的行政事实，通常由记者直接向部门求证或由部门通报确认。但本材料中该信息仍只是对报道的概括，未见任何部门的通报名、回应原文或时间点，无法确认是“已立案”“已到场核查”还是“表示关注”。",
+            "counterEvidence": "“介入调查”与“立案”“认定违法”是不同层级的动作，报道转述常把二者混同；亦可能只有单一部门实际立案，其他部门仅为配合。",
+            "unstatedAssumptions": [
+              "三个部门介入调查的程度与层级相同",
+              "报道对“介入”的表述未被转述夸大"
+            ],
+            "verdict": "RESEARCH",
+            "revisedStatement": null,
+            "reason": "该项决定后续责任认定与监管归因能否成立，属关键事实，但当前无任何部门原始信息。建议检索南昌市青山湖区市场监管局、南昌市邮政管理局及辖区公安的通报、回应或立案公示原文，再确定表述。"
+          },
+          {
+            "claimId": "C4",
+            "path": "materialContent（模式描述）",
+            "statement": "货到付款模式中，快递公司代收货款。",
+            "supportingSources": [],
+            "sourceSupports": "无来源",
+            "supportReason": "这是关于快递业务模式的通用性陈述，材料中未引用顺丰服务协议、运单条款或官网说明。虽属可公开核实的事实，但当前文本中没有任何来源支撑。",
+            "counterEvidence": "不同产品线（如代收货款、签收后付款、平台代收）在法律关系与资金流上不同，笼统称“代收货款”可能掩盖具体业务类型的差别。",
+            "unstatedAssumptions": [
+              "涉事快件确实适用顺丰的代收货款服务，而非其他到付形式"
+            ],
+            "verdict": "RESEARCH",
+            "revisedStatement": null,
+            "reason": "断言本身理论上可核实且大概率成立，但应引用顺丰服务条款或涉事运单作为依据；建议检索顺丰代收货款业务规则及涉事快件面单信息。"
+          },
+          {
+            "claimId": "C5",
+            "path": "materialContent（销售方行为定性）",
+            "statement": "销售公司利用老年人信息不对称推销保健品。",
+            "supportingSources": [
+              "潇湘晨报报道（老人高龄、货到付款、话术销售等要素，间接）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "报道可支持“向85岁老人以货到付款方式推销保健品”这一客观行为；但“利用信息不对称”是对销售方主观意图与策略的归因，需要话术脚本、培训材料或内部指令等直接证据，当前材料没有。",
+            "counterEvidence": "高龄、信息弱势与高价成交同时出现，只能说明交易结构不对等，不能直接推出销售方“以信息不对称为手段”的主观故意；也可能只是标准化推销流程对所有客户一视同仁。",
+            "unstatedAssumptions": [
+              "销售人员知悉并刻意利用客户的理解能力局限"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "销售公司以电话/上门与货到付款方式向高龄消费者推销保健品，交易双方在信息获取、议价能力上明显不对等；是否存在刻意利用该不对等的主观故意，尚待进一步证据。",
+            "reason": "属动机归因，须剥离主观认定，仅保留可观察的客观不对等事实。"
+          },
+          {
+            "claimId": "C6",
+            "path": "materialContent（程度判断）",
+            "statement": "涉及金额较大。",
+            "supportingSources": [
+              "潇湘晨报报道（4万余元，转述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "金额判断完全依赖 C1 的数据；且“较大”是法律/行业标准术语，不同规范（刑事诈骗、行政查处、消费者权益）门槛不同，笼统表述有歧义。",
+            "counterEvidence": "若实际金额经核低于报道数字，或部分支出不属于涉事销售公司，则“较大”的结论需重新评估。",
+            "unstatedAssumptions": [
+              "4万余元全部流向同一销售主体",
+              "采用某一未指明规范下的“数额较大”标准"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "若报道金额属实，单人支出约4万元，对退休老人而言数额不小；是否达到相关法律或规章意义上的“数额较大”，须依具体认定标准判断。",
+            "reason": "依赖未核实数据且缺乏标准界定，应降确定性并明确标准问题。"
+          },
+          {
+            "claimId": "C7",
+            "path": "materialContent（因果推断）",
+            "statement": "多部门介入调查，说明监管漏洞存在。",
+            "supportingSources": [
+              "无（由 C3 事实直接外推）"
+            ],
+            "sourceSupports": "不支持",
+            "supportReason": "这是从“发生了个案并被多部门调查”直接跳到“存在监管漏洞”的推断。多部门介入只能说明事件的严重性或跨部门管辖属性，调查本身既可能是对个案违法的追查，也可能是对寄递验视、保健品营销等环节的例行检查；在没有调查结论前，无法据此判定监管环节失效。",
+            "counterEvidence": "竞争性解释：①介入本身恰说明现有监管与舆情响应机制在运作；②问题可能出在寄件信息核验的企业执行层而非监管规则层；③也可能不存在系统性漏洞，仅为个案。",
+            "unstatedAssumptions": [
+              "多部门介入一定是系统性问题的表征",
+              "个案发生即可证明规则层面存在缺口"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "多部门介入调查表明该事件已进入监管视野，可能牵涉寄件实名验视、保健品营销宣传等环节的执行问题；但介入本身不足以证明存在系统性监管漏洞，须以调查结论为准。",
+            "reason": "相关不等于因果，且把推断当作证据结论，应改写为可能性表述并指向待查的调查结论。"
+          },
+          {
+            "claimId": "C8",
+            "path": "materialContent（责任假设）",
+            "statement": "顺丰作为承运方可能承担一定责任，但尚未定性。",
+            "supportingSources": [
+              "无直接来源（基于承运人身份的假设）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "该表述已使用“可能”“尚未定性”等限定语，属明确的待查假设而非事实断言，与其证据状态相匹配。",
+            "counterEvidence": "相反方向的可能：承运人对内件合法性与销售话术通常不负审查义务，责任认定可能止于寄递安全与实名验视义务；亦可能被认定无责。",
+            "unstatedAssumptions": [
+              "承运方对寄件内容或销售行为存在可归责的注意义务"
+            ],
+            "verdict": "KEEP",
+            "revisedStatement": null,
+            "reason": "措辞已充分限定为假设，符合高风险门槛；保留有助于后续围绕“承运人义务边界”补充材料。"
+          },
+          {
+            "claimId": "C9",
+            "path": "materialContent（利益关系）",
+            "statement": "快递公司与销售公司之间是合作关系，但快递公司是否明知故犯待查。",
+            "supportingSources": [
+              "无直接来源"
+            ],
+            "sourceSupports": "无来源",
+            "supportReason": "“合作关系”在中文语境中含共谋暗示，但现有材料只能支持双方存在承运与代收货款的服务合同关系；合同关系不等于合作意向，更不等于共同行为。后半句“是否明知故犯待查”标注恰当。",
+            "counterEvidence": "销售公司可能只是顺丰的普通月结客户或散单寄件人，与其他客户无异，双方并无超出标准服务的联系。",
+            "unstatedAssumptions": [
+              "双方关系超出标准承运合同",
+              "“合作”与“承运服务”可互换使用"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "快递公司与销售公司之间是承运及代收货款的服务合同关系；该关系是否超出标准服务范围（如异常件量、异常寄件人信息的内部预警），以及快递公司是否知悉销售行为的性质，现有材料无法判断。",
+            "reason": "术语带有未证实的共谋色彩，应改为可核查的法律关系描述并明确未知项。"
+          },
+          {
+            "claimId": "C10",
+            "path": "materialContent（交易定性）",
+            "statement": "消费者与销售公司之间是欺诈交易。",
+            "supportingSources": [
+              "潇湘晨报报道（商品功效与实际不符的一般性描述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "“欺诈”在法律上需满足构成要件并由司法或行政机关认定。报道可支持“存在虚假或夸大宣传的嫌疑”，但本材料没有任何生效判决、行政处罚决定或监管认定文书。",
+            "counterEvidence": "销售方可能主张已明示产品属性、消费者自愿购买；商品是否确有功效未经检测；交易中亦可能不存在明确的虚假陈述内容记录。",
+            "unstatedAssumptions": [
+              "宣传内容与事实不符已获证实",
+              "存在欺诈故意"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "消费者与销售公司之间的交易涉嫌欺诈（如虚假宣传、诱导高龄消费者高价购买），但尚无司法或行政机关的认定。",
+            "reason": "触及“违法认定”高风险门槛，在没有官方认定的情况下只能表述为“涉嫌”。"
+          },
+          {
+            "claimId": "C11",
+            "path": "evidenceBasis",
+            "statement": "依据潇湘晨报原始报道（转载多篇），有记者卧底调查，多部门确认介入，可信度较高。",
+            "supportingSources": [
+              "系统摘要自身（自评）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "“有记者卧底调查”若属实，属较强采访形式，可提升单篇报道的质量；但“转载多篇”不构成多源交叉验证（同一报道被转发仍是同一信源）；“多部门确认介入”在本材料中只有转述、无原文，不能作为已确认事实；“可信度较高”因此是自评结论而非审查结论。",
+            "counterEvidence": "单一信源+转载的典型结构容易造成“看起来很热闹、实则一个出处”的错觉；且缺少被指控方（顺丰、销售公司）的回应，报道的平衡性无法评估。",
+            "unstatedAssumptions": [
+              "转载数量可折算为来源独立性",
+              "摘要对“部门确认”的概括准确"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "依据潇湘晨报的报道（多家媒体转载，转载不构成独立信源），报道含记者卧底调查环节；所谓多部门介入目前仅见于转述，未取得部门原始回应；顺丰与涉事销售公司的回应均缺失，整体属单一信源、尚无交叉验证。",
+            "reason": "把转载当独立来源、把转述当确认，均削弱了“可信度较高”的结论，须按独立性规则改写。"
+          },
+          {
+            "claimId": "C12",
+            "path": "sourceGrade",
+            "statement": "reliability: B；credibility: 7；理由：有原始调查，多家转载，官方部门介入确认，但顺丰立场未明。",
+            "supportingSources": [
+              "无（未实际检索到任何原文）"
+            ],
+            "sourceSupports": "不支持",
+            "supportReason": "sourceUrl 为 null，本材料未提供任何可打开、可核对的原文或通报。按来源分级规则，未实际取得的来源不应给出已评估的等级；B/7 的评级缺少可复现依据。",
+            "counterEvidence": "若取得潇湘晨报原文且其中确有部门回应与卧底细节，B 级（或 C 偏上）可成立；目前属于未验证状态而非 B 级。",
+            "unstatedAssumptions": [
+              "摘要的质量等同于原文质量",
+              "“多家转载”提升了来源等级"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "来源可靠性暂记 UNVERIFIED、可信度 6：媒体身份（区域性主流报纸）指向中等可靠，但原文与部门回应均未取得，无法按 A–F 正式定级，取得原文后重评。",
+            "reason": "分级必须对实际持有的来源作出；当前持有的是二手摘要，不能支撑 B/7 的定级。"
+          }
+        ],
+        "sourceGrades": [
+          {
+            "sourceName": "潇湘晨报原始报道",
+            "sourceType": "独立报道",
+            "reliability": "UNVERIFIED",
+            "credibility": 6,
+            "rationale": "媒体身份指向中等可靠（区域性主流报纸、含卧底采访形式），但本材料未提供链接或原文，全部内容均为系统摘要转述，无法核对数字、引述与部门回应的原貌。",
+            "impact": "所有事实性断言（C1、C2、C3、C6）目前都只能列为“据报道”，不能作为已核实事实使用；事件是否发生可采信，具体数字与主观状态不可采信。"
+          },
+          {
+            "sourceName": "多家媒体转载",
+            "sourceType": "转载",
+            "reliability": "UNVERIFIED",
+            "credibility": 4,
+            "rationale": "同一篇报道的转发，未提供独立采写的附加信息，按独立性规则不构成新信源。",
+            "impact": "不提升任何断言的可信度；原分析中“转载多篇→可信度较高”的推理不成立。"
+          },
+          {
+            "sourceName": "多部门介入调查（监管部门/公安/邮政管理局）",
+            "sourceType": "官方通报（本材料中并未取得原始通报）",
+            "reliability": "UNVERIFIED",
+            "credibility": 6,
+            "rationale": "若存在部门通报或回应，本应为 A 级证据，但当前仅有对报道的概括，未见通报名、时间与表述原文。",
+            "impact": "C3 无法定级为已确认事实；C7 的“监管漏洞”推断因此更缺乏基础。"
+          },
+          {
+            "sourceName": "系统摘要与 materialContent 分析字段",
+            "sourceType": "其他（二手加工材料）",
+            "reliability": "F",
+            "credibility": 3,
+            "rationale": "系对报道的概括与作者归纳，含“监管漏洞存在”“欺诈交易”等分析性表述，不可作为证据本身使用。",
+            "impact": "凡以该字段为唯一依据的断言（C5、C7、C9、C10）均须降级、改写或另寻来源。"
+          },
+          {
+            "sourceName": "顺丰官方回应",
+            "sourceType": "官方通报",
+            "reliability": "UNVERIFIED",
+            "credibility": 6,
+            "rationale": "材料明确说明“顺丰官方回应尚未看到”，即该来源不存在于当前材料中，需补充检索后才能分级。",
+            "impact": "涉及承运方责任（C8、C9）的断言只能停留在假设层面。"
+          }
+        ],
+        "informationGaps": [
+          "潇湘晨报原文（含具体日期、107 单与金额的原始表述、卧底录音/对话引述原文）",
+          "顺丰官方就代收货款业务、寄件人信息核验、是否知情的正式回应",
+          "南昌市青山湖区市场监管局（京东分局）、南昌市邮政管理局、辖区公安的通报或回应原文，以及是否立案、立案案由",
+          "涉事销售公司的主体信息、经营资质、此前是否被投诉或处罚",
+          "老人的快递面单、银行流水等可核查凭证，以及家属/监护人是否知情",
+          "寄件人信息虚假填写是否已由邮政管理部门认定为违反实名收寄规定",
+          "商品是否经检测确无宣传功效，宣传话术与广告材料的原始样本",
+          "是否存在其他同类受害者及规模数据（用于判断个案还是模式）",
+          "快递公司内部对异常件量、异常寄件人信息的预警与处置规则"
+        ],
+        "verificationResults": [],
+        "corroborationMatrix": [],
+        "achResults": []
+      },
+      {
+        "verificationSummary": "输入未提供带 claimId 的断言列表，以下按摘要、材料内容和来源分级中的关键断言临时编号审查。整体证据基础为二手转述：没有提供中国驻日本大使馆通报原文、日本警方通报、监控视频原始链接或目击者原始采访记录。多家媒体转载不构成独立来源。具体细节（日期、年龄、地点、伤情、嫌疑人被控制、视频内容）目前均无法核验。来源分级标注 reliability A、credibility 8 缺乏实际检索依据，应降为未核实。关键信息缺口包括原始通报、警方记录、视频原件和嫌疑人动机。",
+        "claimReviews": [
+          {
+            "claimId": "c1",
+            "path": "summary",
+            "statement": "12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物时遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医。嫌疑人被日本警方当场控制。",
+            "supportingSources": [
+              "中国驻日本大使馆官方通报（来源中转述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "材料声称依据大使馆通报转述，但未提供通报原文、链接或日本警方记录。只能证明“存在一项被转述的官方通报”这一二手陈述，无法核验日期、年龄、地点、伤情程度和嫌疑人是否被当场控制等具体细节。",
+            "counterEvidence": "无直接反例，但缺乏原始通报和警方记录，无法排除转述失真或细节错误。",
+            "unstatedAssumptions": [
+              "转述者准确复述了官方通报内容",
+              "官方通报本身已核实所有细节",
+              "日本警方当场控制嫌疑人的说法有警方记录支持"
+            ],
+            "verdict": "RESEARCH",
+            "revisedStatement": null,
+            "reason": "关键事实细节均来自未提供原文的二手转述，需要获取大使馆通报原文和日本警方通报后再确认。"
+          },
+          {
+            "claimId": "c2",
+            "path": "summary",
+            "statement": "中国驻日本大使馆12月8日通报此事，并向日本警方提出交涉，要求依法严惩施暴者。",
+            "supportingSources": [
+              "中国驻日本大使馆官方通报（来源中转述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "材料称存在大使馆通报和交涉，但未提供通报原文或外交交涉记录。只能支持“有转述称大使馆介入”，不能独立验证具体日期和交涉内容。",
+            "counterEvidence": "无直接反例，但缺少大使馆官网或官方账号原文。",
+            "unstatedAssumptions": [
+              "转述准确反映了大使馆通报的日期和措辞",
+              "交涉内容确实包含“要求依法严惩”"
+            ],
+            "verdict": "RESEARCH",
+            "revisedStatement": null,
+            "reason": "外交行动属于可核验的官方行为，应检索大使馆官网或权威发布原文，当前材料不足。"
+          },
+          {
+            "claimId": "c3",
+            "path": "summary",
+            "statement": "监控视频曝光，目击者称嫌疑人戴口罩和眼镜，背包挂帮扶标识，言行反常。",
+            "supportingSources": [
+              "监控视频（未提供原始文件或发布渠道）",
+              "目击者称（未提供身份和原始采访记录）"
+            ],
+            "sourceSupports": "不支持",
+            "supportReason": "材料仅转述“有监控视频”和“目击者称”，未提供视频链接、发布媒体、目击者身份或采访原文。无法确认视频内容是否支持上述细节。",
+            "counterEvidence": "无直接反例，但视频和目击者陈述均不可查证。",
+            "unstatedAssumptions": [
+              "转述者看过完整视频",
+              "目击者陈述未被断章取义",
+              "背包挂帮扶标识等细节来自可靠识别"
+            ],
+            "verdict": "RESEARCH",
+            "revisedStatement": null,
+            "reason": "视频和目击者陈述是最可能被二手转述扭曲的证据类型，必须获取原始发布渠道和完整采访记录。"
+          },
+          {
+            "claimId": "c4",
+            "path": "evidenceBasis",
+            "statement": "但嫌疑人动机未明。",
+            "supportingSources": [
+              "现有材料未提供嫌疑人动机信息"
+            ],
+            "sourceSupports": "支持",
+            "supportReason": "这是一项关于信息缺口的陈述，而非关于嫌疑人动机的事实断言。现有材料确实没有提供动机信息，因此“未明”的表述与材料状态一致。",
+            "counterEvidence": "无。",
+            "unstatedAssumptions": [],
+            "verdict": "KEEP",
+            "revisedStatement": null,
+            "reason": "该句是对未知状态的准确描述，不构成动机归因，可以保留。"
+          },
+          {
+            "claimId": "c5",
+            "path": "sourceGrade",
+            "statement": "来源可靠性为 A，可信度为 8，理由是“有官方通报，细节一致，但施暴动机未说明”。",
+            "supportingSources": [
+              "输入中的 sourceGrade 自评"
+            ],
+            "sourceSupports": "不支持",
+            "supportReason": "审查过程中未实际检索到大使馆通报原文、警方记录或监控视频。仅凭“来源中转述”和“多家媒体转载”不能支撑 A 级可靠性和 8 分可信度。多家转载不是独立来源。",
+            "counterEvidence": "无原始来源可查，无法确认“细节一致”是独立核实还是同源转载。",
+            "unstatedAssumptions": [
+              "转述的官方通报真实存在且内容准确",
+              "多家媒体转载等于多源验证",
+              "细节一致意味着细节真实"
+            ],
+            "verdict": "REWRITE",
+            "revisedStatement": "在未获得中国驻日本大使馆通报原文、日本警方记录和监控视频原始文件前，来源可靠性暂定为 UNVERIFIED，可信度暂定为 6（中等偏低）。现有材料仅为二手转述，多家媒体转载不构成独立佐证，具体细节需进一步核验。",
+            "reason": "来源分级必须基于实际检索到的来源，当前没有可核验的原始来源，A/8 的评级缺乏依据。"
+          },
+          {
+            "claimId": "c6",
+            "path": "materialContent",
+            "statement": "中国公民在日安全与日本警方保护义务之间存在张力。",
+            "supportingSources": [],
+            "sourceSupports": "无来源",
+            "supportReason": "这是分析性推断，不是由来源直接支持的事实断言。现有材料只说明发生了暴力事件和大使馆交涉，没有提供日本警方保护义务履行情况的证据，无法确认“张力”实际存在。",
+            "counterEvidence": "嫌疑人被当场控制（若属实）可被视为警方已采取保护/处置措施，与“保护义务存在张力”的表述不完全一致。",
+            "unstatedAssumptions": [
+              "日本警方在事前或事中未履行保护义务",
+              "一起刑事案件足以证明制度性保护缺口"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "目前公开材料仅显示发生了一起针对中国公民的暴力事件，尚不足以判断日本警方保护义务的履行是否存在系统性缺口；若后续证实警方处置不足，才可讨论安全保护层面的张力。",
+            "reason": "相关事件不等于制度性张力，缺少警方处置记录和反事实比较。"
+          },
+          {
+            "claimId": "c7",
+            "path": "materialContent",
+            "statement": "外交层面有领事保护诉求。",
+            "supportingSources": [
+              "中国驻日本大使馆官方通报（来源中转述）"
+            ],
+            "sourceSupports": "部分支持",
+            "supportReason": "若大使馆确实就此事向日方提出交涉，则可支持存在领事保护诉求。但当前只有转述，没有通报原文或外交交涉记录，无法确认具体诉求内容和强度。",
+            "counterEvidence": "无直接反例，但缺少官方原文。",
+            "unstatedAssumptions": [
+              "大使馆交涉确实发生",
+              "交涉内容属于领事保护诉求而非一般性关注"
+            ],
+            "verdict": "QUALIFY",
+            "revisedStatement": "据转述，中国驻日本大使馆可能已就此事向日方提出交涉，显示领事保护关注；但需以大使馆官方发布原文为准，目前不宜确定具体诉求内容。",
+            "reason": "外交行动需官方原文支持，当前仅为二手转述，应降低确定性。"
+          }
+        ],
+        "sourceGrades": [
+          {
+            "sourceName": "中国驻日本大使馆官方通报（经材料转述，未提供原文或链接）",
+            "sourceType": "官方通报",
+            "reliability": "UNVERIFIED",
+            "credibility": 6,
+            "rationale": "来源性质本应为官方通报，但审查中未获得原文、发布渠道或链接，无法确认转述准确性。不能仅凭二手陈述给予 A 级。",
+            "impact": "依赖该来源的日期、伤情、交涉内容等断言只能作为待核实线索，不能作为确定事实发布。"
+          },
+          {
+            "sourceName": "多家媒体转载（未提供具体媒体名称和链接）",
+            "sourceType": "转载",
+            "reliability": "UNVERIFIED",
+            "credibility": 5,
+            "rationale": "转载不等于独立报道，且未提供媒体名称、报道原文或链接。无法判断是否存在同源转述。",
+            "impact": "不能作为独立佐证，不能支撑“细节一致所以可信”的结论。"
+          },
+          {
+            "sourceName": "监控视频（未提供原始文件或发布渠道）",
+            "sourceType": "其他",
+            "reliability": "UNVERIFIED",
+            "credibility": 6,
+            "rationale": "未提供视频链接、发布媒体或原始文件，无法查看和核验视频内容。",
+            "impact": "不能支持关于嫌疑人衣着、背包标识、言行反常等具体描述。"
+          },
+          {
+            "sourceName": "目击者称（未提供身份和原始采访记录）",
+            "sourceType": "其他",
+            "reliability": "UNVERIFIED",
+            "credibility": 5,
+            "rationale": "匿名转述，无目击者身份、采访时间、原始录音或报道链接。",
+            "impact": "只能作为线索，不能作为确定事实的依据。"
+          }
+        ],
+        "informationGaps": [
+          "中国驻日本大使馆12月8日通报的原文或官网链接",
+          "日本警方关于嫌疑人被控制、伤情和案发经过的正式通报",
+          "监控视频的原始发布渠道和完整内容",
+          "目击者的身份、原始采访记录和陈述全文",
+          "受害者的伤情鉴定或医院诊断证明",
+          "嫌疑人的身份、作案动机和司法处置进展",
+          "多家转载媒体的具体名称、报道原文及其是否独立采访"
+        ],
+        "verificationResults": [],
+        "corroborationMatrix": [],
+        "achResults": []
+      }
+    ]
+  },
+  "phase2": {
+    "phaseSummary": "本周事件涉及种族暴力、消费欺诈、涉外暴力、娱乐流量、商业合作与公共卫生等多元领域。矛盾格局呈分散状态：事件1、2、3存在已发生的现实对抗（暴力攻击、欺诈交易、人身伤害），事件2中快递公司角色存在潜在差异但未证实，事件6中家长选择与公共卫生目标存在潜在差异但未表达，事件4、5主要表现为共同利益下的合作与流量经济。阶级关系方面，亚裔劳工阶层、小业主、商业资本、国家监管机构、演艺劳动者等均有涉及，但多数事件中阶级属性与矛盾关联不强，证据不足。主要矛盾无法统一确认。",
+    "events": [
+      {
+        "id": "1",
+        "title": "纽约又有2名亚裔遇袭",
+        "summary": "纽约发生多起针对亚裔的袭击，亚裔社区抗议要求严惩凶手。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=纽约又有2名亚裔遇袭",
+        "materialContent": "袭击发生在公共场所（地铁站、美甲店），施暴者与受害者种族身份不同，存在种族仇恨的可能；梁杰财案后亚裔社区出现恐慌和抗议，要求加强执法；纽约地铁警力配置是否不足尚无直接证据。利益关系：亚裔社区与施暴者之间存在直接暴力冲突；亚裔社区与警方之间存在要求加强保护的诉求关系。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "2",
+        "title": "多部门介入顺丰货到付款乱象",
+        "summary": "85岁老人被货到付款快递欺诈花费4万多元，多部门介入调查。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=多部门介入顺丰货到付款乱象",
+        "materialContent": "货到付款模式中，快递公司代收货款，销售公司利用老年人信息不对称推销保健品；涉及金额较大；多部门介入调查，说明监管漏洞存在；顺丰作为承运方可能承担一定责任，但尚未定性。利益关系：消费者与销售公司之间是欺诈交易；快递公司与销售公司之间是合作关系，但快递公司是否明知故犯待查；监管部门与涉事企业之间是监管与被监管关系。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "3",
+        "title": "中国女性在日被殴打画面曝光",
+        "summary": "61岁中国女性在日本被陌生男子殴打至严重颅脑损伤，中国大使馆介入。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=中国女性在日被殴打画面曝光",
+        "materialContent": "暴力发生在日本公共场所，受害者为中国公民；嫌疑人已被控制，日方警方处置中；中国大使馆介入要求严惩，保护中国公民；监控视频提供证据。利益关系：受害者与嫌疑人之间是直接暴力冲突；中国公民在日安全与日本警方保护义务之间存在张力；外交层面有领事保护诉求。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "4",
+        "title": "黄景瑜看王楚然的眼神不像演的",
+        "summary": "综艺节目中黄景瑜对王楚然表白的反应引发热议，被认为不像表演。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=黄景瑜看王楚然的眼神不像演的",
+        "materialContent": "这是娱乐综艺片段，涉及明星互动和粉丝解读；无实际物质利益冲突，主要是流量和关注度。利益关系：明星、节目组、粉丝之间存在关注度经济。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "5",
+        "title": "难怪柠萌老总一直感谢肖战",
+        "summary": "柠萌影视创始人公开感谢肖战，称其表演使角色深入人心，作品热度破万。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=中国女性在日被殴打画面曝光",
+        "materialContent": "影视公司高管公开表扬演员，属于行业评价；《小城良方》热度破万，商业成功；肖战作为主演，其表演被认可。利益关系：制作方与演员之间是合作关系，表扬可能有助于宣传。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "6",
+        "title": "儿童 流感疫苗",
+        "summary": "中国疾控中心及专家建议儿童接种流感疫苗，最佳时间为9-10月，6月龄以上儿童每年接种。",
+        "sourceUrl": "https://s.weibo.com/weibo?q=黄景瑜看王楚然的眼神不像演的",
+        "materialContent": "流感疫苗是预防流感的手段，存在接种时间、剂次等技术规范；儿童是高风险人群；疫苗有禁忌症。利益关系：公共卫生机构推荐接种，家长决定是否接种，疫苗生产企业供应疫苗，无直接冲突。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      }
+    ],
+    "overallContradictionLandscape": "本周矛盾格局分散，以现实对抗为主：种族暴力（事件1）、消费欺诈（事件2）、跨国暴力（事件3）均存在明确的加害与受害双方，且部分事件已引发公共诉求。事件2、6存在潜在利益差异但尚未发展为对抗。事件4、5以共同利益为主导，无对抗。阶级矛盾不突出，多数事件无法进行严格的阶级定位，种族、国籍、消费关系成为主要冲突维度。",
+    "interestStructures": [
+      {
+        "interestGroup": "亚裔社区居民（受害者、抗议者）",
+        "materialInterest": "人身安全、免受种族攻击、社区安宁",
+        "expressionForm": "公开抗议、要求严惩凶手、媒体曝光",
+        "intensity": 5,
+        "relatedEventIds": [
+          "1"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "施暴者（非洲裔男子、非洲裔女性）",
+        "materialInterest": "不明确，可能有种族仇恨或随机暴力动机",
+        "expressionForm": "暴力行为本身",
+        "intensity": 4,
+        "relatedEventIds": [
+          "1"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "纽约警方",
+        "materialInterest": "维护公共安全、避免种族冲突升级、履行职责",
+        "expressionForm": "执法行动（未具体说明加强警力）",
+        "intensity": 3,
+        "relatedEventIds": [
+          "1"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": false
+      },
+      {
+        "interestGroup": "老年消费者（85岁老人）",
+        "materialInterest": "避免经济损失、健康不受损害",
+        "expressionForm": "通过媒体曝光、可能向监管部门投诉",
+        "intensity": 5,
+        "relatedEventIds": [
+          "2"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "销售公司（南昌一销售公司）",
+        "materialInterest": "通过销售保健品获取利润",
+        "expressionForm": "利用货到付款模式推销、默认欺诈",
+        "intensity": 5,
+        "relatedEventIds": [
+          "2"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "顺丰快递公司",
+        "materialInterest": "运费和代收货款手续费，同时避免法律责任和声誉损失",
+        "expressionForm": "未表达（材料未提及回应）",
+        "intensity": 2,
+        "relatedEventIds": [
+          "2"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": false
+      },
+      {
+        "interestGroup": "监管部门（市场监管局、公安、邮政管理局）",
+        "materialInterest": "维护市场秩序、保护消费者权益",
+        "expressionForm": "介入调查",
+        "intensity": 4,
+        "relatedEventIds": [
+          "2"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "中国籍受害者",
+        "materialInterest": "人身安全、获得公正处理",
+        "expressionForm": "通过中国大使馆交涉",
+        "intensity": 5,
+        "relatedEventIds": [
+          "3"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "嫌疑人（日本男子）",
+        "materialInterest": "不明，可能有暴力倾向",
+        "expressionForm": "被警方控制",
+        "intensity": 4,
+        "relatedEventIds": [
+          "3"
+        ],
+        "relationshipType": "现实对抗",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "日本警方",
+        "materialInterest": "维护治安、依法处理案件",
+        "expressionForm": "当场控制嫌疑人",
+        "intensity": 3,
+        "relatedEventIds": [
+          "3"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "中国大使馆",
+        "materialInterest": "保护中国公民权益、维护国家形象",
+        "expressionForm": "向日方提出交涉",
+        "intensity": 4,
+        "relatedEventIds": [
+          "3"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "明星（黄景瑜、王楚然）",
+        "materialInterest": "流量、形象、商业价值",
+        "expressionForm": "节目互动",
+        "intensity": 3,
+        "relatedEventIds": [
+          "4"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "节目组/制作方",
+        "materialInterest": "节目热度、收视率",
+        "expressionForm": "剪辑、宣传",
+        "intensity": 3,
+        "relatedEventIds": [
+          "4"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "粉丝/网友",
+        "materialInterest": "娱乐满足、社交话题",
+        "expressionForm": "热搜讨论",
+        "intensity": 2,
+        "relatedEventIds": [
+          "4"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "柠萌影视（制作方/苏晓）",
+        "materialInterest": "影视作品商业成功、口碑",
+        "expressionForm": "公开感谢",
+        "intensity": 3,
+        "relatedEventIds": [
+          "5"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "演员肖战",
+        "materialInterest": "职业认可、后续机会",
+        "expressionForm": "通过表演（未直接表达）",
+        "intensity": 3,
+        "relatedEventIds": [
+          "5"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": false
+      },
+      {
+        "interestGroup": "公共卫生机构（疾控中心、专家）",
+        "materialInterest": "提高疫苗接种率、降低流感传播",
+        "expressionForm": "发布建议",
+        "intensity": 3,
+        "relatedEventIds": [
+          "6"
+        ],
+        "relationshipType": "共同利益",
+        "evidenced": true
+      },
+      {
+        "interestGroup": "家长",
+        "materialInterest": "儿童健康、避免疫苗风险",
+        "expressionForm": "决定是否接种（未提及具体表达）",
+        "intensity": 2,
+        "relatedEventIds": [
+          "6"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": false
+      },
+      {
+        "interestGroup": "疫苗生产企业",
+        "materialInterest": "疫苗销售利润",
+        "expressionForm": "供应疫苗（未提及）",
+        "intensity": 2,
+        "relatedEventIds": [
+          "6"
+        ],
+        "relationshipType": "潜在差异",
+        "evidenced": false
+      }
+    ],
+    "classPositions": [
+      {
+        "className": "亚裔劳工阶层（厨师、美甲店员工）",
+        "position": "雇佣劳动者，靠出卖劳动力获取工资",
+        "coreInterest": "人身安全与劳动权益",
+        "contradictions": [
+          "与实施种族暴力的个体存在冲突，但施暴者阶级属性不明"
+        ],
+        "relatedEventIds": [
+          "1"
+        ]
+      },
+      {
+        "className": "小资产阶级（美甲店店主等）",
+        "position": "小规模经营者，拥有少量生产资料",
+        "coreInterest": "经营安全与财产保护",
+        "contradictions": [
+          "与暴力行为者冲突"
+        ],
+        "relatedEventIds": [
+          "1"
+        ]
+      },
+      {
+        "className": "商业资本（销售公司、快递公司、影视公司）",
+        "position": "资本所有者/经营者，追求利润",
+        "coreInterest": "利润最大化",
+        "contradictions": [
+          "销售公司与消费者在欺诈事件中对立；快递公司潜在责任未定"
+        ],
+        "relatedEventIds": [
+          "2",
+          "5"
+        ]
+      },
+      {
+        "className": "国家监管机构（警方、市场监管、邮政管理、公共卫生机构）",
+        "position": "国家机器，行使公共权力",
+        "coreInterest": "维护秩序与公共安全",
+        "contradictions": [
+          "与违法企业存在执法矛盾"
+        ],
+        "relatedEventIds": [
+          "1",
+          "2",
+          "3",
+          "6"
+        ]
+      },
+      {
+        "className": "演艺劳动者（演员、明星）",
+        "position": "文化生产中的雇佣劳动者或合约艺人",
+        "coreInterest": "职业发展与收入",
+        "contradictions": [],
+        "relatedEventIds": [
+          "4",
+          "5"
+        ]
+      },
+      {
+        "className": "普通消费者（老人、家长、粉丝）",
+        "position": "商品或服务的购买者，非生产性角色",
+        "coreInterest": "权益保护与健康",
+        "contradictions": [
+          "老人与销售公司的欺诈冲突；家长可能存在疫苗选择差异"
+        ],
+        "relatedEventIds": [
+          "2",
+          "4",
+          "6"
+        ]
+      }
+    ],
+    "nineDimScores": {
+      "magnitude": [
+        7,
+        0.7
+      ],
+      "scope": [
+        6,
+        0.6
+      ],
+      "velocity": [
+        7,
+        0.7
+      ],
+      "novelty": [
+        4,
+        0.5
+      ],
+      "cascadePotential": [
+        5,
+        0.5
+      ],
+      "actorProminence": [
+        6,
+        0.6
+      ],
+      "uncertainty": [
+        5,
+        0.5
+      ],
+      "polarity": [
+        6,
+        0.6
+      ],
+      "durability": [
+        4,
+        0.5
+      ]
+    },
+    "competingHypotheses": [
+      {
+        "hypothesisId": "H1",
+        "description": "事件1中的袭击是种族仇恨犯罪，而非随机暴力",
+        "supportingEvidence": "施暴者高喊“滚出去”，袭击针对亚裔，且近期梁杰财案引发公愤",
+        "contradictingEvidence": "犯罪动机尚未经司法认定，不能排除其他因素",
+        "assessedProbability": 0.7,
+        "relatedEventIds": [
+          "1"
+        ]
+      },
+      {
+        "hypothesisId": "H2",
+        "description": "事件2中顺丰明知销售公司欺诈仍提供代收货款服务",
+        "supportingEvidence": "记者卧底发现寄件信息随便填，明知骗人仍发货",
+        "contradictingEvidence": "没有证据表明顺丰内部知晓欺诈，可能只是执行合同",
+        "assessedProbability": 0.3,
+        "relatedEventIds": [
+          "2"
+        ]
+      },
+      {
+        "hypothesisId": "H3",
+        "description": "事件3中嫌疑人并非针对中国公民，而是随机暴力",
+        "supportingEvidence": "嫌疑人言行反常，可能精神问题",
+        "contradictingEvidence": "事件被中国大使馆关注，可能涉及种族或国籍因素，但材料未证实",
+        "assessedProbability": 0.5,
+        "relatedEventIds": [
+          "3"
+        ]
+      },
+      {
+        "hypothesisId": "H4",
+        "description": "事件4中明星互动是真实情感流露而非表演",
+        "supportingEvidence": "黄景瑜愣住约两秒，反应自然",
+        "contradictingEvidence": "综艺节目有剧本和剪辑，可能故意制造效果",
+        "assessedProbability": 0.4,
+        "relatedEventIds": [
+          "4"
+        ]
+      },
+      {
+        "hypothesisId": "H5",
+        "description": "事件5中柠萌老总感谢肖战是真诚的而非公关策略",
+        "supportingEvidence": "公开场合多次感谢，表演获认可",
+        "contradictingEvidence": "商业宣传可能夸大，以促进后续合作",
+        "assessedProbability": 0.6,
+        "relatedEventIds": [
+          "5"
+        ]
+      },
+      {
+        "hypothesisId": "H6",
+        "description": "事件6中流感疫苗推荐是纯粹基于科学而非利益驱动",
+        "supportingEvidence": "出自中国疾控中心及医学专家",
+        "contradictingEvidence": "疫苗生产企业可能施加影响，但材料未表明",
+        "assessedProbability": 0.8,
+        "relatedEventIds": [
+          "6"
+        ]
+      }
+    ],
+    "principalContradiction": "",
+    "principalContradictionUncertain": true,
+    "potentialContradictions": [
+      "快递代收货款模式与消费者权益保护之间的潜在差异（事件2）",
+      "亚裔社区安全诉求与警方执法效能之间的潜在差异（事件1）",
+      "中国公民海外安全与当地警方保护责任之间的潜在差异（事件3）",
+      "公共卫生机构接种建议与家长个体选择之间的潜在差异（事件6）"
+    ],
+    "commonInterests": [
+      "事件1：亚裔社区与警方都希望减少暴力、恢复治安",
+      "事件2：消费者、监管部门希望打击欺诈，快递公司（如无故意）也希望避免卷入违法",
+      "事件3：受害者、中国大使馆、日本警方都希望依法处理案件",
+      "事件4：明星与节目组都希望节目有热度、吸引观众",
+      "事件5：制作方与演员都希望作品成功、口碑良好",
+      "事件6：公共卫生机构与家长都希望儿童健康、预防流感"
+    ],
+    "empiricalVerified": true,
+    "empiricalDegraded": false,
+    "empiricalSupplemental": [
+      {
+        "eventId": "2",
+        "eventTitle": "多部门介入顺丰货到付款乱象",
+        "scoringSummary": "一起典型的老年消费者货到付款欺诈个案，因顺丰这一行业龙头的卷入和多部门介入而具备中等偏低的系统性意义；事件本身常规、缺乏新颖性，但潜在监管连锁反应与责任定性悬而未决值得关注。",
+        "dimensions": [
+          {
+            "id": "D1",
+            "name": "影响力规模",
+            "score": 4,
+            "confidence": "中",
+            "rationale": "直接受害者是单一85岁老人，直接影响限于个体家庭层面；但涉及4万多元金额及顺丰承运方，事件作为COD乱象的缩影有一定示范性，尚未达到区域性冲击，故定位于局部事件。"
+          },
+          {
+            "id": "D2",
+            "name": "影响范围",
+            "score": 6,
+            "confidence": "中",
+            "rationale": "横跨消费者权益、快递物流、老年群体保护、市场监管至少四个领域，涉及老年消费者、保健品销售方、顺丰等承运方、多部门监管者等多个群体，超出单一领域范畴。"
+          },
+          {
+            "id": "D3",
+            "name": "传播速度",
+            "score": 5,
+            "confidence": "低",
+            "rationale": "此类涉老欺诈个案通常凭短视频或媒体报道在24小时内形成局部热度，但缺乏引爆性的视觉或情绪素材，扩散速度中等，无证据显示数小时内全国关注。"
+          },
+          {
+            "id": "D4",
+            "name": "新颖程度",
+            "score": 3,
+            "confidence": "高",
+            "rationale": "货到付款配合保健品推销欺诈老年人是近年反复出现的常规案件类型，媒体屡有同类报道，缺乏意外性和黑天鹅特征，仅属少见但已有先例。"
+          },
+          {
+            "id": "D5",
+            "name": "连锁反应潜能",
+            "score": 6,
+            "confidence": "低",
+            "rationale": "多部门介入本身说明监管漏洞被识别，可能推动对COD代收货款模式、快递代收责任边界的专项整顿或行业规范调整，但能否上升为跨领域系统性变革尚不确定。"
+          },
+          {
+            "id": "D6",
+            "name": "行动者显著度",
+            "score": 7,
+            "confidence": "高",
+            "rationale": "顺丰是全国性快递行业龙头企业，直接作为涉事承运方被点名，行动者显著度接近行业顶级；虽受害者与销售公司为普通主体，但顺丰的体量显著拉高了整体显著度。"
+          },
+          {
+            "id": "D7",
+            "name": "不确定性",
+            "score": 6,
+            "confidence": "中",
+            "rationale": "关键事实尚未厘清——快递公司是否明知故犯待查、顺丰作为承运方的责任尚未定性、销售公司调查结果未出，信息呈现部分核心环节缺失的状态。"
+          },
+          {
+            "id": "D8",
+            "name": "极性",
+            "score": 4,
+            "confidence": "中",
+            "rationale": "公众对欺诈老人总体持一致的谴责立场，争议主要集中在快递公司应否承担连带责任这一细分问题上，分歧存在但未形成强烈两极化对立。"
+          },
+          {
+            "id": "D9",
+            "name": "持久性",
+            "score": 4,
+            "confidence": "低",
+            "rationale": "个案属性明显，若无后续政策落地或顺丰被正式追责，公众关注预计数日内消退；其影响延续主要取决于监管调查结论，当前预期为短期至数周。"
+          }
+        ],
+        "overallConfidence": "中",
+        "informationSufficiency": "基本够用——事件核心事实、涉事主体与利益关系已给出，但责任定性、调查进展、传播数据等细节缺失，部分维度（传播速度、连锁反应、持久性）主要依赖推断。",
+        "compositeScore": 5.0
+      },
+      {
+        "eventId": "3",
+        "eventTitle": "中国女性在日被殴打画面曝光",
+        "scoringSummary": "一起针对中国公民的个案暴力事件，因中国大使馆介入和监控视频曝光，从个人安全事件升级为在部分领域有影响、可能引发中日舆论摩擦，但冲击规模和持续性有限。",
+        "dimensions": [
+          {
+            "id": "D1",
+            "name": "影响力规模",
+            "score": 4,
+            "confidence": "高",
+            "rationale": "本质是一起针对个体的暴力刑事案件，直接受害者仅一人；虽有大使馆介入，将其提升至领事保护层面，但实际冲击仍限于当事人、在日华人社群及双边领事事务，未达全国性规模。"
+          },
+          {
+            "id": "D2",
+            "name": "影响范围",
+            "score": 4,
+            "confidence": "中",
+            "rationale": "波及公共治安、领事外交两个领域，并牵动在日中国公民群体的安全感，但未扩散至经济、政策制定等更广层面，属于单一暴力事件向外交领域的有限外溢。"
+          },
+          {
+            "id": "D3",
+            "name": "传播速度",
+            "score": 7,
+            "confidence": "中",
+            "rationale": "监控视频曝光类事件在社交平台具有强视觉冲击，通常数小时内即可冲上热搜并被大量转发；但缺乏明确传播数据支撑，速度估计带有推断成分。"
+          },
+          {
+            "id": "D4",
+            "name": "新颖程度",
+            "score": 3,
+            "confidence": "中",
+            "rationale": "中国公民在海外遭遇暴力侵害并非罕见，此前已有多起类似领事保护案例；本事件的独特之处仅在于有监控画面和伤情严重，整体仍属有先例的少见事件而非全新类型。"
+          },
+          {
+            "id": "D5",
+            "name": "连锁反应潜能",
+            "score": 4,
+            "confidence": "低",
+            "rationale": "可能推动使馆发布赴日安全提醒，或在短期内影响部分民众赴日意愿，并引发舆论对日本治安的讨论；但难以引发政策层面系统性调整，连锁效应有限且难以预判。"
+          },
+          {
+            "id": "D6",
+            "name": "行动者显著度",
+            "score": 7,
+            "confidence": "高",
+            "rationale": "中国大使馆是国家层面的外交机构，日方警方是日本官方执法主体，二者介入使事件行动者显著度远超普通刑案；但直接当事人为普通公民，拉高整体分值的因素主要在机构一方。"
+          },
+          {
+            "id": "D7",
+            "name": "不确定性",
+            "score": 5,
+            "confidence": "中",
+            "rationale": "监控视频提供了作案过程证据，基本事实（殴打、伤情、嫌疑人被控制）较清晰；但嫌疑人动机、是否为随机或针对性袭击、是否存在仇恨因素等关键信息尚不明确，仍存在多种解读空间。"
+          },
+          {
+            "id": "D8",
+            "name": "极性",
+            "score": 6,
+            "confidence": "中",
+            "rationale": "涉及中日关系与海外公民安全，极易在网络上形成“日本治安恶化、应抵制赴日”与“个案不应上升为国家对立”两种对立声音，也可能出现对受害者的不当评判，明显分化但未至社会撕裂。"
+          },
+          {
+            "id": "D9",
+            "name": "持久性",
+            "score": 4,
+            "confidence": "低",
+            "rationale": "此类个案的热度通常数日到数周随案件进展和使馆交涉起伏，随后被新热点覆盖；除非案件审理出现重大转折或引发外交争议，否则难以维持数月以上的持续关注。"
+          }
+        ],
+        "overallConfidence": "中",
+        "informationSufficiency": "基本够用——事件核心事实（暴力侵害、伤情、使馆介入、视频证据）清晰，但嫌疑人动机、传播数据及后续外交走向等信息缺失，部分维度依赖推断。",
+        "compositeScore": 4.89
+      },
+      {
+        "eventId": "4",
+        "eventTitle": "黄景瑜看王楚然的眼神不像演的",
+        "scoringSummary": "典型娱乐综艺话题，传播快但影响面窄、连锁反应弱、持久性短，主要价值在粉丝讨论和流量层面。",
+        "dimensions": [
+          {
+            "id": "D1",
+            "name": "影响力规模",
+            "score": 2,
+            "confidence": "高",
+            "rationale": "事件本身只是综艺片段中的眼神解读，冲击力限于娱乐话题和粉丝讨论，没有实际社会或制度影响。"
+          },
+          {
+            "id": "D2",
+            "name": "影响范围",
+            "score": 2,
+            "confidence": "高",
+            "rationale": "影响集中在综艺观众、明星粉丝和娱乐八卦受众，属于单一娱乐领域，未跨领域扩散。"
+          },
+          {
+            "id": "D3",
+            "name": "传播速度",
+            "score": 6,
+            "confidence": "中",
+            "rationale": "标题和摘要显示话题引发热议，娱乐热搜类内容通常在24小时内快速扩散；但缺少具体传播数据，速度评分有一定推断。"
+          },
+          {
+            "id": "D4",
+            "name": "新颖程度",
+            "score": 2,
+            "confidence": "高",
+            "rationale": "明星综艺互动被解读为“不像演的”是娱乐内容中的常见叙事，同类话题频繁出现，新颖性低。"
+          },
+          {
+            "id": "D5",
+            "name": "连锁反应潜能",
+            "score": 1,
+            "confidence": "高",
+            "rationale": "该事件无物质利益冲突，也不涉及政策或市场机制，几乎不会引发后续连锁反应。"
+          },
+          {
+            "id": "D6",
+            "name": "行动者显著度",
+            "score": 7,
+            "confidence": "高",
+            "rationale": "黄景瑜和王楚然均为全国知名演员，具备较高公众认知度，但并非国家级或国际顶级行动者。"
+          },
+          {
+            "id": "D7",
+            "name": "不确定性",
+            "score": 5,
+            "confidence": "中",
+            "rationale": "视频片段本身存在，基本事实清晰；但“眼神是否不像演”以及两人互动含义高度主观，解读空间大。"
+          },
+          {
+            "id": "D8",
+            "name": "极性",
+            "score": 3,
+            "confidence": "中",
+            "rationale": "粉丝和观众可能产生CP支持与反CP、过度解读与反对解读的分歧，但总体限于娱乐讨论，不构成强烈社会对立。"
+          },
+          {
+            "id": "D9",
+            "name": "持久性",
+            "score": 3,
+            "confidence": "中",
+            "rationale": "娱乐综艺话题通常数日内消退，除非后续有新的爆料或持续炒作；当前信息不足以支撑长期影响。"
+          }
+        ],
+        "overallConfidence": "中",
+        "informationSufficiency": "基本够用",
+        "compositeScore": 3.44
+      },
+      {
+        "eventId": "5",
+        "eventTitle": "难怪柠萌老总一直感谢肖战",
+        "scoringSummary": "娱乐行业内部评价事件：行动者显著度高（顶流演员+头部剧集公司）、新颖度极低、影响局限于影视与粉丝圈层，属短周期高显著度但低冲击的常规行业新闻。",
+        "dimensions": [
+          {
+            "id": "D1",
+            "name": "影响力规模",
+            "score": 3,
+            "confidence": "高",
+            "rationale": "高管对主演的公开表扬及单部剧热度破万，冲击力局限于该剧项目与相关从业者，属于行业局部事件，不构成全国性影响。"
+          },
+          {
+            "id": "D2",
+            "name": "影响范围",
+            "score": 3,
+            "confidence": "高",
+            "rationale": "波及面集中在影视制播领域内部的多个群体（粉丝、剧集从业者、营销号、平台方），未跨出娱乐产业边界。"
+          },
+          {
+            "id": "D3",
+            "name": "传播速度",
+            "score": 5,
+            "confidence": "中",
+            "rationale": "涉及顶流演员，相关话题通常在微博数小时内进入粉丝与娱乐媒体的关注热点，但缺乏跨圈层扩散的驱动力，故取中位。"
+          },
+          {
+            "id": "D4",
+            "name": "新颖程度",
+            "score": 2,
+            "confidence": "高",
+            "rationale": "制片方高管公开感谢/表扬自家主演是影视宣传期的常见操作，每年都会多次出现，几乎无意外性。"
+          },
+          {
+            "id": "D5",
+            "name": "连锁反应潜能",
+            "score": 2,
+            "confidence": "中",
+            "rationale": "该表态本质上属于宣传话语，最多影响粉丝对演员商业价值的讨论，不会触发行业政策或市场结构的调整。"
+          },
+          {
+            "id": "D6",
+            "name": "行动者显著度",
+            "score": 7,
+            "confidence": "高",
+            "rationale": "柠萌影视为国内剧集制作头部公司，肖战为全国性顶流演员，二者均属行业龙头级别，显著度明显高于普通从业者。"
+          },
+          {
+            "id": "D7",
+            "name": "不确定性",
+            "score": 2,
+            "confidence": "高",
+            "rationale": "事件本身是公开讲话加可查的热度数据，来龙去脉清晰，几乎不存在信息矛盾或走向分歧。"
+          },
+          {
+            "id": "D8",
+            "name": "极性",
+            "score": 5,
+            "confidence": "中",
+            "rationale": "肖战属于带有稳定“粉丝—抵制者”对立结构的艺人，任何对其表演的正面评价都可能引发两极评论，但事件本身争议点有限，故取中位。"
+          },
+          {
+            "id": "D9",
+            "name": "持久性",
+            "score": 3,
+            "confidence": "中",
+            "rationale": "作为宣传期表态，热度大概率在数日到一两周内消退，不会形成跨月度的持续影响。"
+          }
+        ],
+        "overallConfidence": "中",
+        "informationSufficiency": "基本够用",
+        "compositeScore": 3.56
+      }
+    ]
+  },
+  "phase4": {
+    "phaseSummary": "本周事件详细内容缺失，无法进行历史定位。请提供事件的具体物质内容、过程、涉及主体等信息。",
+    "events": [
+      {
+        "id": "evt-1",
+        "title": "(无标题)",
+        "summary": "事件内容缺失，无法概述。",
+        "sourceUrl": null,
+        "materialContent": "未提供任何物质内容。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      },
+      {
+        "id": "evt-2",
+        "title": "(无标题)",
+        "summary": "事件内容缺失，无法概述。",
+        "sourceUrl": null,
+        "materialContent": "未提供任何物质内容。",
+        "isDirectExpression": true,
+        "sourceGrade": null,
+        "eventId": null,
+        "topicAliases": [],
+        "sourcePlatform": null,
+        "firstSeenAt": null,
+        "lastSeenAt": null,
+        "eventStatus": null
+      }
+    ],
+    "crossCuttingSynthesis": "由于事件内容缺失，无法进行跨事件综合。",
+    "epochThemes": [],
+    "systemArchetypes": [],
+    "hiddenConnections": [],
+    "historicalAnalogies": [],
+    "empiricalVerified": false,
+    "empiricalDegraded": true,
+    "empiricalNotes": "实证层降级：数据不可用"
+  },
+  "phase5": {
+    "overallJudgment": "当前事件内容缺失，无法进行辩证分析和历史定位，因此无法给出基于具体矛盾的总体判断。需要补充事件的物质内容、过程、涉及主体等信息后，才能进行形势判断。",
+    "scenarios": [
+      {
+        "scenarioId": "sc-1",
+        "title": "基线情景（无法推演）",
+        "description": "由于事件内容缺失，无法基于矛盾运动逻辑推演最可能的发展路径。需要补充事件信息后才能构建基线情景。",
+        "scenarioType": "baseline",
+        "probability": 0.5,
+        "keyAssumptions": [
+          "事件信息缺失，无法列出关键假设"
+        ],
+        "earlySignals": [
+          "事件信息缺失，无法列出先行信号"
+        ],
+        "relatedEventIds": [
+          "evt-1",
+          "evt-2"
+        ]
+      },
+      {
+        "scenarioId": "sc-2",
+        "title": "替代情景（无法推演）",
+        "description": "由于事件内容缺失，无法基于关键条件变化推演替代情景。需要补充事件信息后才能构建替代情景。",
+        "scenarioType": "alternative",
+        "probability": 0.5,
+        "keyAssumptions": [
+          "事件信息缺失，无法列出关键假设"
+        ],
+        "earlySignals": [
+          "事件信息缺失，无法列出先行信号"
+        ],
+        "relatedEventIds": [
+          "evt-1",
+          "evt-2"
+        ]
+      },
+      {
+        "scenarioId": "sc-3",
+        "title": "黑马情景（无法推演）",
+        "description": "由于事件内容缺失，无法推演小概率高影响情景。需要补充事件信息后才能构建黑马情景。",
+        "scenarioType": "wildcard",
+        "probability": 0.5,
+        "keyAssumptions": [
+          "事件信息缺失，无法列出关键假设"
+        ],
+        "earlySignals": [
+          "事件信息缺失，无法列出先行信号"
+        ],
+        "relatedEventIds": [
+          "evt-1",
+          "evt-2"
+        ]
+      }
+    ],
+    "practiceSignificance": "事件内容缺失，无法提炼实践意义。需要补充事件信息后，才能分析当前可影响的矛盾、结构性既定条件、策略方向及窗口期。",
+    "signalsToWatch": [],
+    "lastWeekCalibration": {
+      "predictionSummary": "首次运行，无上周预测",
+      "actualOutcome": "无",
+      "calibrationNote": "首次运行，无校准。",
+      "accuracyScore": null
+    },
+    "empiricalVerified": true,
+    "empiricalDegraded": false
+  },
+  "evidenceTrace": {
+    "claims": [],
+    "totalVerifiedClaims": 0
+  },
+  "metadata": {
+    "modelVersions": {
+      "dialectical": "deepseek-v4-pro",
+      "empirical": "deepseek-v4-flash"
+    },
+    "verificationPasses": 0,
+    "empiricalDegradations": [
+      "Phase 4"
+    ],
+    "totalApiCost": 0.1021895,
+    "runDuration": 1062.6635432243347,
+    "runId": "0e75b34c5c8d",
+    "analysisDate": "2026-12-09",
+    "evidenceCutoff": "2026-12-09T00:38:11+00:00",
+    "promptVersion": "91815ba93ca1",
+    "pipelineVersion": "v3"
+  },
+  "evidence": [
+    {
+      "eventId": "evt-4c6186ddd2ad873e",
+      "title": "纽约又有2名亚裔遇袭",
+      "queries": [
+        "纽约又有2名亚裔遇袭",
+        "纽约又有2名亚裔遇袭 官方通报 声明 公告",
+        "纽约又有2名亚裔遇袭 争议 质疑 回应 澄清",
+        "纽约又有2名亚裔遇袭 背景 技术标准 规定 依据",
+        "纽约又有2名亚裔遇袭 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "e0d8367556835688",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhgRR3Z8nh2wmVTfBZBEGdcYdsOaoWlv8XKhStIk5eqnFYwtD4SvznoeSphrwqdka-zb99PAhEM3st_emQMr68lhs81HshH3muYjjy6rc7wUzcpkbL-wklJEn-vkVa_bC33M-vN7GbGl3DVS5RLLyk1HrIa3ITOYYyGhBquMLg2mxuieCAdzb3W63J4j3WUbsM1AI",
+          "title": "纽约又有2名亚裔遇袭 暴力事件频发引公愤_中华网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "1 hour ago - 纽约又有2名亚裔遇袭 当地时间7日，大批华裔聚集在法院外，要求严惩袭击梁杰财的凶手。他们强调，这样的暴力事件已经发生了太多次，只有提高犯罪成本才能防止未来的类似事件发生。",
+          "content": "",
+          "contentFingerprint": "f461320a6ece3cf9214c0fb91f11d508",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "616d1af4bad5b930",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhgscDjkzFTCBN7oyaBAbgtMf8HV10fk7JVIpuWRa3op6lj_Su7Q1RVu3N26-Aq3ub4DVuSU8-lxbWV-_SfGAKQ0yItnAXyeqvGnydfm-9PBhsCFxYaPGOqdRYpSe62RW-UwrQJwghcqA1uE4oEB-V0MpgHthfhFOn-vXBCLjwcZkTa1jkY2yNO16XX8XgXjAETOyNBw",
+          "title": "纽约又有2名亚裔遇袭 暴力事件频发引公愤_新闻频道_中华网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "1 hour ago - 其中一起发生在地铁站，一名非洲裔男子持棍殴打亚裔女子腿部，并高喊“滚出去”。乘客们立刻逃离现场，虽然该女子没有受伤，但她表示精神上受到了极大的痛苦和恐惧。",
+          "content": "",
+          "contentFingerprint": "cf3cdaad3d3a119be2d57126c41721bf",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "145e96a7c08f8df1",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhjIGFMv7wDDkUnZz-GzJbqR0oCb1WleTZf-XH0k8Oyc0_yt-ibQUq-qlImaGAAY-04h4RMnsog4NW6Q2xp1zwBcL2-621EAFv_eARnomNF1mnE1xmPag4EvpbHmQrgsHGKYaR-OhzK0JMlVFWMKTNn201Mp5cO17czBRKI1j7SpLXbvDZziWPeMhc6gwtAw",
+          "title": "#纽约又有2名亚裔遇袭#_微博",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "…中国厨师梁杰财在纽约地铁遇害激起亚裔公愤后，纽约又有2起袭击事件曝光，其中一起就发生在地铁站。一名非洲裔男子持棍殴打亚裔女子腿部，高喊“滚出去”，乘客立刻逃离，所幸没受伤，但当事人",
+          "content": "",
+          "contentFingerprint": "ca6d4af51258062f5ca19a6893746230",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "915d61e6159917d7",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhgy1QlfQqi8GrEUxmmhcb7dmYcYsLo4xKcAA9ZrW1a1JuHjgjd-8Ujmim_CCGrs6-UVFkI2mnbc-qZIceBQoGxI5ICaZqkLd2YAzVZZ4u6DlmZZJOvPA2HLYpyYxtTxTgBGRy-po_83fNceis99GJ7NemdzqjV_bIIIREl-YcyUNtbTfTDJ1g4FoG",
+          "title": "只想普通生活却身陷危险，纽约亚裔接连遇袭令人窒息|梁杰财|亚裔_新浪新闻",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "2 hours ago - “中国厨师梁杰财在纽约地铁遇害激起亚裔公愤后，#纽约又有2名亚裔遇袭# 其中一起就发生在地铁站。一名非洲裔男子持棍殴打亚裔女子腿部，另一名华裔女子则在自家美甲店遭非洲裔女性施暴……” 好恐怖啊。",
+          "content": "",
+          "contentFingerprint": "18f5386eaabe27388d98c16ac8dc6326",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "88764a0f75c7dde5",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhgBnDQ7czt0TxjGCjR4gDKesC8T843w6t6F44liL70bmmYpVna0znVbCHH944LnvV09ZFZz-LstymdiBGSmH58iRK25y_CgF2fBe0CxZ3gyA2n1Ex_CiB-GyJJHFIS8hhsuot4U-5XJcUnTNJGs43xkv5Iq8_iq6ACnlsXsLTFCLykuIdk2GcNgE",
+          "title": "纽约2名亚裔再遇袭！1人正在地铁谈论梁杰财案|华裔|刘清扬|非洲裔|华人厨师_网易订阅",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "14 hours ago - 中国厨师梁杰财在纽约地铁遇害激起亚裔公愤后，纽约又有2起袭击事件曝光，其中一起就发生在地铁站。一名非洲裔男子持棍殴打亚裔女子腿部，高喊“滚出去”，乘客立刻逃离，所幸没受伤，但当事人称，精神痛苦和恐惧是真切的。",
+          "content": "",
+          "contentFingerprint": "780bc6a7196d847025b4261e2e51aa22",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "d8d417b127a112f5",
+          "url": "/go/v1/AcXR5a6KTmMuaxiicAE2Bk41SGbg21buLn_w1tZhhKEKCLQjpThcgqxGLMkRoPPSHEELzgxSJsHEMdWVt1ID61lWdOMM2Un1z1pUXZaBzvWNXksECVGRTAHBNkJQtM__oCBr_2iR9M93LW1ZBtXtubK-KlFQJ4pikMf1NahbrLWBcAO40IjAeCljCQ",
+          "title": "纽约2名亚裔再遇袭！1人正在地铁谈论梁杰财案",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "8 hours ago - 纽约2名亚裔再遇袭！1人正在地铁谈论梁杰财案 · archived 8 Dec 2026 16:10:48 UTC",
+          "content": "",
+          "contentFingerprint": "9847dddd158003f6c0ad2ac928ea495b",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "1d8e6a26bef81feb",
+          "url": "https://longcat.chat/",
+          "title": "LongCat AI",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "我分享了【LongCat AI】，快来看吧！",
+          "content": "",
+          "contentFingerprint": "081791966e3e0317b9cc1d90d124896d",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "479b0251bfc0b087",
+          "url": "https://manus.im/",
+          "title": "Manus: Hands On AI",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "Manus is the action engine that goes beyond answers to execute tasks, automate workflows, and extend your human reach.",
+          "content": "",
+          "contentFingerprint": "fd37a7eaeb07d4657a756bbabdfb3738",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "79a12352634d1a15",
+          "url": "http://baidu.com/",
+          "title": "baidu.com",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "",
+          "content": "",
+          "contentFingerprint": "",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "b57d0f312345eaf0",
+          "url": "https://3w.huanqiu.com/a/c36dc8/9CaKrnKpNEu?agt=8",
+          "title": "3w.huanqiu.com/a/c36dc8/9CaKrnKpNEu?agt=8",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:22+00:00",
+          "snippet": "【环球网报道 记者 张晓雅】据《纽约邮报》8日报道，美国纽约市布鲁克林7日晚发生一亚裔男子遇袭案，受害者被捅十几刀，目前仍未脱离生命危险。",
+          "content": "",
+          "contentFingerprint": "2bc2b6d8c717d2bd2771bfacb8e641b4",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:36:22+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-7b3a45256d1d5b39",
+      "title": "多部门介入顺丰货到付款乱象",
+      "queries": [
+        "多部门介入顺丰货到付款乱象",
+        "多部门介入顺丰货到付款乱象 官方通报 声明 公告",
+        "多部门介入顺丰货到付款乱象 争议 质疑 回应 澄清",
+        "多部门介入顺丰货到付款乱象 背景 技术标准 规定 依据",
+        "多部门介入顺丰货到付款乱象 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "e60f7ce43fa4a5e9",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYgLJTtUnCJp2_CCnIlyiEog373lPXc4ezVgFpPofgNJEMBBmWKZmBn1ZC2tMdNJ9aDA2bOG-q3yTsErojXGaSvcZtab8qCY_dSefcKTAXvSKEbswHvZm89lZsAB-yuX8Ao51DwBCs-2ABY-xilpOf_lezJ96zMZroCQ",
+          "title": "明知骗人仍发货，寄件信息随便填，多部门介入调查顺丰“货到付款”乱象_凤凰网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "14 hours ago - …配合青山湖区市场监管局京东分局工作人员进行调查取证，未见到其他员工。记者了解到，报道发出当天，南昌市青山湖区市场监管局京东分局以及辖区公安已经前往涉事公司调查。",
+          "content": "",
+          "contentFingerprint": "b77dbc7339daeb68866e00110ccc49f2",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "f90ec6dd951a7400",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYgV-WYmnjCxkCPK4HAOoKIOKbwc3APXj5HjDZMXEWDlM_jDLoGbjlOASYiEDFzZ8EqW1ld2oEihCReTEHldHkcDvDJAeo6U5DLdGeKGQveE3HrBLLBIL_t9hzy9nDj3Rpn7eoj_Po1Cy5bW9okovXgITl8RLgOQE",
+          "title": "顺丰货到付款乱象遭多部门调查：网点为何装不知情，老人的钱还能要回来吗_IT互联网_什么值得买",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "11 hours ago - 报道发布当天，南昌市青山湖区市场监管局京东分局以及辖区公安已前往涉事销售公司调查；12月8日，南昌市邮政管理局确认，相关科室人员已介入核实处理顺丰相关情况。",
+          "content": "",
+          "contentFingerprint": "e82fc96479a867db5073bb2f3582128e",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "27da1f4dad945a27",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYgoUdX3Yoiv_3M8I0lZqE28_QW4D2Y63ZC1kYS11VILlAI1fzPExLCmq6CbvIy20lD0VdR1IJdEJGpjvmRFdNbU-cLUQLCAwK1kQ2e1D7B21gtTxKd6kLduZrU2-0EZhiI2bhnwsRKmjXl_fS4LouO3W42EgsVgQ",
+          "title": "顺丰快递“货到付款”乱象曝光 南昌多部门介入调查_凤凰网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "13 hours ago - …配合青山湖区市场监管局京东分局工作人员进行调查取证，未见到其他员工。记者了解到，报道发出当天，南昌市青山湖区市场监管局京东分局以及辖区公安已经前往涉事公司调查。",
+          "content": "",
+          "contentFingerprint": "de67b90bead90999a7fb17a043b976eb",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "023f1b3cd291f9ce",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYg1NjnlNDzCW7lcgk9In2ME4xGFf-_fiXiwYAyxlZNes4ym1lDyylFg9vamtLNNsLfRtFPp3XvM44-HkisEHt_-Ow6ptUtRMWGvHNIfy8C7z0CIdLyM5AhdmEOI5vGFfa5Kz5mgFz5W0K5YGcBtQoLDTjShW8dlvRtg1K1Of2zfZhWALZMw58v9p3wWm38bIGDCjxzJ5LDg",
+          "title": "潇湘调查曝光顺丰“货到付款”乱象，江西南昌多部门介入调查 | 潇湘晨报网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "15 hours ago - …配合青山湖区市场监管局京东分局工作人员进行调查取证，未见到其他员工。记者了解到，报道发出当天，南昌市青山湖区市场监管局京东分局以及辖区公安已经前往涉事公司调查。",
+          "content": "",
+          "contentFingerprint": "a224a5682641fa01ac525da927740ccb",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "invalid-url"
+        },
+        {
+          "sourceId": "9db3871c86ac622d",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYhCFufVzcmBR709LT79rZdQuCFYAE8aMtfJs6M_rcU7xNkUlVzojULg3nlqv9FmA3gFZ8dTdH-TxHm1ZEobKobuluLcD3wJCt6QgJcgGcElH3te6IMitOHsor4DgQZWTGUXeTBwaGkOoQzEw5iRh7doOjOcfVRBY7RJEHe0YYeRYMK4WCXJ2su6NHIYXWmjJ0z8H02-YN",
+          "title": "明知骗人仍发货 多部门调查顺丰“货到付款”乱象 | 文学城",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "15 hours ago - 记者了解到，报道发出当天，南昌市青山湖区市场监管局京东分局以及辖区公安已经前往涉事公司调查。",
+          "content": "",
+          "contentFingerprint": "05e278c4208366749a068e5dda42e697",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "60d10967a23de72c",
+          "url": "/go/v1/Aeve5SnqVM1OaxiicAHsK_ufmldRlCBU-eED3jUYhQA3jknAbNGZvjtVlRGue-cREAAhUv5EMnsER5OXugkZObCCFUWAVMSSbOcp_UsWVFVgYyVpsDVK5nWk6sG2ytyJhtQTZc22hvajAZ8iG-td1D4nx_jUbkThCwZ0jP8GMWV5HUDMmG38bAf0BejO_Z76SAW2PP8j7SmnXLmXo-F05ukCRTCNPecABQ",
+          "title": "寄件信息随便填，4 万养老钱剩 3.33 元，多部门介入调查|青山湖区市场监管局京东分局|南昌市邮政管理局|潇湘晨报|顺丰|货到付款|乱象_新浪新闻",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "Now - 记者卧底揭开货到付款利益链，涉事销售公司仅一名主管配合调查。南昌市青山湖区市场监管局京东分局、辖区公安及邮政管理局已介入核查顺丰快递相关情况。",
+          "content": "",
+          "contentFingerprint": "d30e22c2094b1d3aca5ff9096a9c793b",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "3fef0d88ea9d7e60",
+          "url": "https://jx.ifeng.com/c/8ygvFqRJPL9",
+          "title": "顺丰快递“货到付款”乱象曝光 南昌多部门介入调查_凤凰网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "1 day ago · 此前，潇湘晨报·晨视频报道： 11月初，潇湘调查（报料邮箱：xxdcbl@126.com）记者接到李先生投诉，他独居在广东梅州的父亲从2025年9月至2026年3月，累计收取107个顺丰货到付款快递，通过货到付款的方式，买了4万多元的保健品，工资卡里面只剩下3.33元。",
+          "content": "",
+          "contentFingerprint": "9ca85853e667273ec8206b090d2e6eca",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "bda48aec925d8779",
+          "url": "https://www.163.com/dy/article/LDL54IV60534P59R.html",
+          "title": "潇湘调查曝光顺丰“货到付款”乱象，江西南昌多部门介入调查|寄件|江西...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "1 day ago · 此前，潇湘晨报·晨视频报道： 11月初，潇湘调查（报料邮箱：xxdcbl@126.com）记者接到李先生投诉，他独居在广东梅州的父亲从2025年9月至2026年3月，累计收取107个顺丰货到付款快递，通过货到付款的方式，买了4万多元的保健品，工资卡里面只剩下3.33元。",
+          "content": "",
+          "contentFingerprint": "9ca85853e667273ec8206b090d2e6eca",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "606819a2a23045cf",
+          "url": "https://news.qq.com/rain/a/20261208V0CGOL00",
+          "title": "潇湘调查曝光顺丰“货到付款”乱象，江西南昌多部门介入调查",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "1 day ago · 潇湘调查曝光顺丰“货到付款”乱象，江西南昌多部门介入调查 2026-12-08 17:44 发布于湖南 | 53 观看",
+          "content": "",
+          "contentFingerprint": "78b4d8bef29e2e3726b4940ad6417222",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "6e2a236739cc1bae",
+          "url": "https://user.youth.cn/article/abk?signature=obAQV8Onej9kExY0mpZGBMnMWT08MD6N1a3w26MRdBNGzylgqW&is_history=1",
+          "title": "潇湘调查曝光顺丰“货到付款”乱象，江西南昌多部门介入调查",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:37+00:00",
+          "snippet": "12月7日，潇湘晨报·晨视频报道：85岁老人半年收107个到付快递，4万多元养老钱买完一堆保健品只剩3.33元，家属想通过快递信息退款，发现连商家是谁都弄不清。 潇湘调查记者卧底南昌一销售公司，并走访多个顺丰快递网点，揭开“货到付款”利益链。",
+          "content": "",
+          "contentFingerprint": "9558aaf9d5e6fdc75bebc8070ea0398d",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:36:37+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-1fc60a3bf32cf4ac",
+      "title": "中国外贸彰显制造业大国硬核实力",
+      "queries": [
+        "中国外贸彰显制造业大国硬核实力",
+        "中国外贸彰显制造业大国硬核实力 官方通报 声明 公告",
+        "中国外贸彰显制造业大国硬核实力 争议 质疑 回应 澄清",
+        "中国外贸彰显制造业大国硬核实力 背景 技术标准 规定 依据",
+        "中国外贸彰显制造业大国硬核实力 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "8550ca5fb9390c04",
+          "url": "https://bbs.flexinailsholdings.asia/qzhh5y6/",
+          "title": "(1秒懂真相)零元面馆周边商户全部关店_绵阳网易新闻",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "中国外贸彰显制造业大国硬核实力 / 密秉华2026-12-09.小罗伯特唐尼想尽快来中国. Mysteel日报：河北国产铁矿石市场价格主稳运行，市场成交冷清.",
+          "content": "",
+          "contentFingerprint": "b033f12c38f9a84bdce3ae2b29a72390",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "256a77888ede58cf",
+          "url": "https://www.gov.cn/yaowen/shipin/202306/content_6888072.htm",
+          "title": "我国外贸彰显“韧实力”_要闻视频_中国政府网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "随着外贸稳规模优结构系列政策措施持续发力，新业态新模式不断涌现，外贸韧性和新动能持续显现。 今年前五个月，我国与新兴市场贸易较快增长，跨境电商蓬勃发展。 记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。",
+          "content": "首页\n|\n简\n|\n繁\n|\nEN\n|\n登录\n个人中心\n退出\n|\n邮箱\n|\n无障碍\nEN\nhttps://www.gov.cn/\n我国外贸彰显“韧实力”\n2023-06-25 08:14\n来源：\n央视网\n字号：默认\n大\n超大\n|\n打印\n|\n今年前五个月，我国与新兴市场贸易较快增长，跨境电商蓬勃发展。记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。\n不久前，首列“义新欧”“新能源号”中欧班列满载光伏电站项目物资，从义乌出发，前往乌兹别克斯坦。今年以来，新兴市场已经成为我国外贸新的增长点，前五个月，我国对中亚贸易额增长超四成，对“一带一路”沿线国家合计进出口实现两位数增长。\n记者在调研中发现，面对全球经济不振、外需走弱的现实困难，外贸经营主体也在主动应变，提升竞争优势。在杭州这家外贸公司，企业通过柔性定制，生产个性化定制骑行服。这种新模式能实现快速交货、降低库存，多批次“叠加效应”让外贸企业实现利润增长。\n顺应低碳发展趋势，绿色化成为不少外贸企业的发力点，这条生产线上的户外建材产品就是用环保材料合成而来。今年前五个月，我国绿色低碳贸易主体规模持续扩大，高质量、高技术、高附加值、引领绿色转型的产品日益丰富。在数字化发展的推动下，我国跨境电商主体已超过10万家，建成1500多个跨境电商海外仓，一批新职业不断涌现，“柔性定制员”“海外分析师”等成为热门岗位。\n随着外贸稳规模优结构系列政策措施持续发力，新业态新模式不断涌现，外贸韧性和新动能持续显现。\n【我要纠错】\n责任编辑：沙鹏程\n扫一扫在手机打开当前页\n相关稿件\n链接：\n全国人大\n|\n全国政协\n|\n国家监察委员会\n|\n最高人民法院\n|\n最高人民检察院\n国务院部门网站\n|\n地方政府网站\n|\n驻港澳机构网站\n|\n驻外机构\n中国政府网\n|\n关于本网\n|\n网站声明\n|\n联系我们\n|\n网站纠错\n主办单位：国务院办公厅　运行维护单位：中国政府网运行中心\n版权所有：中国政府网　中文域名：中国政府网.政务\n网站标识码bm01000001　京ICP备05070218号　京公网安备11010202000001号\n国务院客户端\n国务院客户端小程序\n中国政府网微博、微信\n电脑版\n客户端\n小程序\n微博\n微信\n邮箱\n退出\n注册\n登录\n网站纠错\n主办单位：国务院办公厅　运行维护单位：中国政府网运行中心\n版权所有：中国政府网　中文域名：中国政府网.政务\n网站标识码bm01000001\n京ICP备05070218号　京公网安备11010202000001号\n我国外贸彰显“韧实力”\n今年前五个月，我国与新兴市场贸易较快增长，跨境电商蓬勃发展。记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。",
+          "contentFingerprint": "562c1bc01381d3accb8faae29a0133e8",
+          "kind": "PRIMARY",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "3858f3745301ab9e",
+          "url": "https://cloud.tencent.com/developer/news/1100056",
+          "title": "我国外贸彰显“韧实力” - 腾讯云开发者社区-腾讯云",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "我国外贸彰显“韧实力”. 文章来源：企鹅号 - 国际在线.记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。",
+          "content": "腾讯云\n开发者社区\n文档建议反馈控制台\n登录/注册\n首页\n学习\n活动\n专区\n圈层\n工具\nMCP广场\n文章/答案/技术大牛搜索\n搜索关闭\n发布\n我国外贸彰显“韧实力”\n文章来源：企鹅号 - 国际在线\n举报\n央视网消息（新闻联播）：今年前五个月，我国与新兴市场贸易较快增长，跨境电商蓬勃发展。记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。\n不久前，首列“义新欧”“新能源号”中欧班列满载光伏电站项目物资，从义乌出发，前往乌兹别克斯坦。今年以来，新兴市场已经成为我国外贸新的增长点，前五个月，我国对中亚贸易额增长超四成，对“一带一路”沿线国家合计进出口实现两位数增长。\n记者在调研中发现，面对全球经济不振、外需走弱的现实困难，外贸经营主体也在主动应变，提升竞争优势。在杭州这家外贸公司，企业通过柔性定制，生产个性化定制骑行服。这种新模式能实现快速交货、降低库存，多批次“叠加效应”让外贸企业实现利润增长。\n顺应低碳发展趋势，绿色化成为不少外贸企业的发力点，这条生产线上的户外建材产品就是用环保材料合成而来。今年前五个月，我国绿色低碳贸易主体规模持续扩大，高质量、高技术、高附加值、引领绿色转型的产品日益丰富。在数字化发展的推动下，我国跨境电商主体已超过10万家，建成1500多个跨境电商海外仓，一批新职业不断涌现，“柔性定制员”“海外分析师”等成为热门岗位。\n随着外贸稳规模优结构系列政策措施持续发力，新业态新模式不断涌现，外贸韧性和新动能持续显现。\n发表于: 2023-06-112023-06-11 21:15:38\n原文链接：https://kuaibao.qq.com/s/20230611A071E700?refer=cp_1026\n腾讯「腾讯云开发者社区」是腾讯内容开放平台帐号（企鹅号）传播渠道之一，根据《腾讯内容开放平台服务协议》转载发布内容。\n如有侵权，请联系 cloudcommunity@tencent.com 删除。\n0\n分享\n分享快讯到朋友圈\n分享快讯到 QQ\n分享快讯到微博\n复制快讯链接到剪贴板\n上一篇：展会现场｜广州国际建筑电气技术展览会第三天持续火爆，飞奕科技一直等你\n下一篇：【新时代新征程新伟业——真抓实干推动高质量发展】数字赋能 助推江西制造业高质量发展\n相关快讯\n武汉星起航——跨境电商逆势增长，促进我国外贸出口稳定发展\n2022-11-12\n喀什至乌兹别克斯坦塔什干首列跨境电商专列正式开行\n2021-11-26\n滨州市入选中国外贸百强城市榜单\n2023-12-07\n外贸行业终于有了新转机\n2020-10-13\n新闻发布｜今年前十月滨州外贸进出口额突破千亿元\n2022-12-08\n跨境电商推动外贸新动能加速成长\n2023-08-28\n2023跨境电商金矿还在？最新跨境市场洞察\n2023-01-30\n对外贸易创新发展，跨境电商绽放“光芒”\n2020-03-17\n数读外贸“开门红” 新型数字化助力中国产品扬帆“出海”\n2024-03-14\n跨境电商平台海外市场发展“加速跑” 成为不容忽视的“中国力量”\n2024-03-30\n2024外贸行业发展现状如何？\n2024-01-23\n新疆外贸持续向好\n2023-01-08\n科技与家电加剧融合，车载咖啡机等创新产品繁多\n2024-11-05\n重庆九龙坡：“龙行全球荟”外贸沙龙聚焦跨电新机遇\n2023-05-01\n本地收款账户家族再添新成员！连连国际泰国本地收款账户重磅上线\n2023-04-14\n报告显示我国外贸稳定复苏 外贸企业数字化转型加速\n2020-11-19\n外贸收款用福贸，轻松应对全球布局中的挑战、趋势和机遇\n2023-05-10\n金贸奖——外贸行业年度巅峰榜评选已启动，全球出口贸易角逐等你来战！\n2023-11-06\n后疫情时代，中国外贸迎来“黄金窗口期”！\n2020-11-18\n社区\n技术文章\n技术问答\n技术沙龙\n技术视频\n学习中心\n技术百科\n技术专区\n活动\n自媒体同步曝光计划\n邀请作者入驻\n自荐上首页\n技术竞赛\n圈层\n腾讯云最具价值专家\n腾讯云架构师技术同盟\n腾讯云创作之星\n腾讯云TDP\n关于\n社区规范\n免责声明\n联系我们\n友情链接\nMCP广场开源版权声明\n腾讯云开发者\n扫码关注腾讯云开发者\n领取腾讯云代金券\n热门产品\n域名注册\n云服务器\n区块链服务\n消息队列\n网络加速\n云数据库\n域名解析\n云存储\n视频直播\n热门推荐\n人脸识别\n腾讯会议\n企业云\nCDN加速\n视频通话\n图像分析\nMySQL 数据库\nSSL 证书\n语音识别\n更多推荐\n数据安全\n负载均衡\n短信\n文字识别\n云点播\n大数据\n小程序开发\n网站监控\n数据迁移\nCopyright © 2013 - 2026 Tencent Cloud. All Rights Reserved. 腾讯云 版权所有\n深圳市腾讯计算机系统有限公司 ICP备案/许可证号：粤B2-20090059 粤公网安备44030502008569号\n腾讯云计算（北京）有限责任公司 京ICP证150476号 | 京ICP备11018762号\n领券",
+          "contentFingerprint": "6496a7cb4c6b5e43ac2f20943972aeef",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "31ec23688389fc2e",
+          "url": "https://www.163.com/news/article/I714P1FA000189FH.html?clickfrom=w_yw",
+          "title": "我国外贸彰显“韧实力” |跨境电商|进出口_网易政务",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "我国外贸彰显“韧实力” ,外贸,跨境电商,进出口.（原标题：我国外贸彰显“韧实力”）. 我国外贸彰显“韧实力” （来源：视频综合）.",
+          "content": "",
+          "contentFingerprint": "41c3173dd3adb27b1a551c108eec64cb",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "f3f9e0288b267d25",
+          "url": "https://www.p1zcxmq7.yachts/krcdds/",
+          "title": "(6分简说一下)微博年度汽车大选_杭州环球时报微信公号",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "俄外交部就网络流传的通话记录召见英法两国大使,光明网,俄外交部就网络流传的通话记录召见英法两国大使. 就是不让走！ 记者：基地外球迷表示“什么时候上场我们说了算！” 五档即时成交剩余撤销是什么？",
+          "content": "",
+          "contentFingerprint": "18bcb08acc7a07960d8fd7f475eb5ed6",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "fetched-no-text"
+        },
+        {
+          "sourceId": "8da02b3d4920123f",
+          "url": "https://china.qianlong.com/2023/0612/8048550.shtml",
+          "title": "我国外贸彰显“韧实力”-千龙网·中国首都网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "今年前五个月，我国与新兴市场贸易较快增长，跨境电商蓬勃发展。 记者在调研中发现，各地外贸主体主动思变，加快数字化绿色化转型，外贸韧性持续显现。",
+          "content": "",
+          "contentFingerprint": "d461d68c7fe37cbef7bc8eb735ac5d88",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "92875536ec9a734d",
+          "url": "http://zixun.hlxliy8x.cyou/qikbsc/",
+          "title": "(2分简说一下)槟榔行业到底怎么了_梧州网易新闻",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "萌学园. 中国外贸彰显制造业大国硬核实力.中国平安阳江行：保险科技赋能海洋牧场，落地“非遗守艺保”,中国平安阳江行：保险科技赋能海洋牧场，落地“非遗守艺保”12-05.",
+          "content": "",
+          "contentFingerprint": "bfbeca8f048d17bdafc306bff90c0767",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "5684416045c85bc6",
+          "url": "https://flexinailsholdings.asia/otbus1q/",
+          "title": "(4秒带你了解)徐冬冬现状_湘潭网易新闻",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "小猫脚受伤看病被大狗插队. 中国外贸彰显制造业大国硬核实力. 中国海警对菲船采取水炮喷射等措施. 中国vs日本. 提醒在日本的中国公民注意安全.",
+          "content": "",
+          "contentFingerprint": "6e96d7aa9f90e33f02b6ff832d8af021",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "4a074c977b0c9fdd",
+          "url": "https://www.p4y2k60l.boats/1n6r/",
+          "title": "(3秒简明解析) 马斯克声援纽约万人游行称干得好_扬中青年报微信公号",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "中国外贸彰显制造业大国硬核实力 电影贺岁档片单来了. 首页. 公司简介. 产品列表. 新闻动态. 企业文化.",
+          "content": "",
+          "contentFingerprint": "b1567656f682eca0b18cd16f56c78c28",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "6925d30689f75626",
+          "url": "https://www.spvl8prz.motorcycles/list_7bjc6j/",
+          "title": "(3秒简明解析) 曝江疏影结婚了_福州经济日报客户端",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:36:53+00:00",
+          "snippet": "中国外贸彰显制造业大国硬核实力. 向幸福出发. 龙之战.探长：CBA官方再次强调 注册国内球员不得私自参与其他商业赛事.",
+          "content": "",
+          "contentFingerprint": "f106fff35ac0c489b77e60e594b9d34c",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:36:53+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-2fbedb0b0295bac0",
+      "title": "音乐平台疯狂收费的代价",
+      "queries": [
+        "音乐平台疯狂收费的代价",
+        "音乐平台疯狂收费的代价 官方通报 声明 公告",
+        "音乐平台疯狂收费的代价 争议 质疑 回应 澄清",
+        "音乐平台疯狂收费的代价 背景 技术标准 规定 依据",
+        "音乐平台疯狂收费的代价 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "fd1dca6f14a24178",
+          "url": "https://www.nbd.com.cn/rss/toutiao/articles/2928174.html",
+          "title": "TFBOYS十周年演唱会未卖先火！ 前五排票价已被炒至15万、20...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "值得一提的是，购票平台显示，“TFBOYS十年之约”演唱会不支持自主选座、要求实名制入场，执行观演人一票一证规定。“（粉丝）疯狂到我不敢收钱，这是我这段时间见过的最疯狂的一场演出。 ”上述“黄牛”说。 黄牛忙于炒高票价的同时，门票的代抢人员也在通过社交平台疯狂揽活。",
+          "content": "TFBOYS十周年演唱会未卖先火！前五排票价已被炒至15万、20万甚至200万...代抢自称万人团队！黄牛：粉丝疯狂到我不敢收钱\n来源:每日经济新闻\n07月24日 00:53\n显示图片\n7月21日晚，人气组合TFBOYS的“TFBOYS十年之约”演唱会官宣，这是TFBOYS组合成立十周年的重要纪念活动，演唱会将于8月6日在西安奥体中心体育场举行。\n偶像即将组队回归演唱会舞台的聚光灯之下，在万千粉丝中掀起热议，这也让门票的“待抢”队伍不断壮大。据购票平台，本次演唱会不支持选座，要求实名制观演，平台不支持转赠与转售，入场需要人脸、证件、票面信息相匹配。官方购票平台以“强实名”形式限制，黄牛则以购票难为由头涨价约20倍售票，更有大批“资深”代抢在社交平台“揽活”，并自述背后有万人团队共同抢票，成功率99%，而代抢则收费3000元起步。\nTFBOYS演唱会官宣 前五排票价已被炒至六位数，代抢费达数万元\n预热长达一个月后，“TFBOYS十年之约”演唱会官宣定档8月6日。\n据九派财经7月23日报道，7月21日下午，“TFBOYS官博在线”词条就已登上微博热搜。在演唱会消息正式官宣后，“时代峰峻”“大麦”“强实名”等近十个TFBOYS演唱会相关词条占据微博热搜榜。演唱会官宣一个半小时后，官宣博文转发量已超过一百万次。在大麦app，十年之约演唱会的想看人数也在其上架一小时后就增加至100万。\n据悉，在2013年出道之初，TFBOYS“三小只”就与粉丝定下“十年之约”。十年之约演唱会尚未官宣时，相关消息就已多次在社交平台刷屏。一个月前，服装品牌VOBA开始售卖演唱会相关纪念周边，目前，价格198元的联名纪念T恤总销量已超过8000件。\n此前，演唱会举办城市西安发布的“TFBOYS演唱会观演指南”细化到备案曲目、交通指南、酒店推荐等内容，备受粉丝称赞。西安市网络安全和信息化委员会办公室官方微信公众号“网观西安”也在近期推文中多次提及TFBOYS演唱会，并表示“像TFBOYS此类人气组合或歌手演唱会的落地，也将为西安带来可观的‘演出经济’收入。”\n而在二级市场，TFBOYS十年之约演唱会的火爆程度有更为直观的体现。演唱会官宣后不久，第一排的门票已被“黄牛”标价至20万元一张，第二、第三排也要15万元一张。另一份聊天记录显示，演唱会前五排单张门票的价格已被炒至50万元，一张第一排门票的价格为200万元。\n值得一提的是，购票平台显示，“TFBOYS十年之约”演唱会不支持自主选座、要求实名制入场，执行观演人一票一证规定。验票时将对入场观演人的人脸、证件、座位及纸制门票的观演人信息进行比对，全部信息确认一致后方可入场。同时，平台实名购票后，所购门票不支持转赠与转售。\n据北京商报23日报道，“不是强实名购票吗，而且也没开票，这么多黄牛票到底哪儿来的？”粉丝孟芝对黄牛票表示怀疑。\n记者辗转联系到多位黄牛，黄牛A表示，手中持有的并非传统意义上的门票，而是演唱会的“邀请函”，属于内部票，支付票款后，会录入买家个人信息，然后在购票平台的票夹内就能够看到电子票信息。\n“除了付款是付给我们，信息我们来输入，其他的跟在购票平台买票、收票快递、看演出，没有区别。”该黄牛如是说。\n此外，黄牛B向记者表示，“这两天询问的歌迷一批接一批，很多人都想等7月24日正式开票后再来确定是否购买‘邀请函’，但我一律回复：明天抢票之后‘邀请函’是会涨价的。”\n而黄牛C则表示，2013元档位定价均在五位数，不公开具体数字及位置信息，在正式开票前统计征集多位消费者报价，价高者先得到购买“邀请函”的资格。\n另据九派财经，还有“黄牛”占据了演唱会场馆外可以看到舞台的大树，向粉丝出租爬树看演唱会的位置。网络流传的截图显示，该“黄牛”每人每小时要价5000元，如需望远镜、购买保险等服务，还要另外加钱。\n据记者观察，更多“黄牛”忙于开展代拍业务。据多位“黄牛”介绍，相比天价邀请函，代拍是买到TFBOYS演唱会门票最为划算的方式。一位“黄牛”向记者提供的代拍费用表显示，一张TFBOYS演唱会最高价位2013元的门票，代拍费用超过7000元，票面价值806元的门票，代拍费用也要3000元以上。\n另一位“黄牛”晒出的聊天记录显示，有自称TFBOYS粉丝的客户向其支付了20000元代抢费，并称“不够再叫我加”。还有“黄牛”感叹，目前代拍费用仍在持续涨价，“还是低估了市场”。\n高昂的代抢费用没能阻挡粉丝们的热情。“没想到最后不是同行哄抬价格，而是粉丝硬加钱。只要有票，（粉丝）有价跟价。”一位“黄牛”告诉记者。由于涌入咨询的粉丝太多，不少“黄牛”表示“消息回不过来”，宣布将暂时停止接单。\n“（粉丝）疯狂到我不敢收钱，这是我这段时间见过的最疯狂的一场演出。”上述“黄牛”说。\n黄牛忙于炒高票价的同时，门票的代抢人员也在通过社交平台疯狂揽活。\n“看台座位加3000元代抢费，内场加5000元，万人团队成功率99%，不成功包退。”某代抢向北京商报记者报价并表示，下单需要备注身份证号、姓名、电话，抢票当天需要关注代抢消息，根据实际需要提供手机验证码。\n面临个人信息泄露风险\n据北京商报，演出行业分析人士黎新宇表示，“强实名”能减少黄牛囤积大量门票的情况，但其本身通过软件等技术建立了高效率的抢票手段，衍生出了代抢以应对“强实名”。代抢与黄牛票均属于不被官方认可的购票渠道，一旦出现付款后无法正常观演的情况，消费者挽回损失的难度非常大。\n与此同时，有黄牛直言：“正经票务很少在平台交易的。”\n当记者提出，如果不通过二手交易平台，付了钱票却没到手怎么办？对方则表示，时间间隔很短，没有定金，直接全款，付了就发二维码，填完个人信息就能直接在官方购票渠道看到观演信息。而不通过平台交易的原因则是，担心票发货后，消费者申请退款，对他们造成损失。\n如果按照该黄牛的流程购票，则意味着，消费者的个人信息、上万元的票款，黄牛直接掌握，但门票交易能否实现，主动权在黄牛。“我们干票务都是靠口头承诺的。”该黄牛如是说。\n北京高文律师事务所合伙人江本伟指出，实名制是打击黄牛的一种重要售票方式和手段。这种情形下，消费者擅自将自己的身份信息、验证码均告知黄牛，存在身份信息被用于其他活动的可能，因此消费者在向他人提供身份信息和验证码时，应当谨慎。\n江本伟谈到，黄牛交易本身属于一种违法交易，私下通过支付软件预付定金后，如果无法拿到票，将无法得到正规交易平台方的交易规则保护，难以通过平等既定的规则，及时要回预付定金，甚至可能票财两空。\n“如果出现票财两空的情形，消费者可以通过民事诉讼、向公安机关报案的方式进行维权。但通过上述渠道维权的前提是消费者能够准确提供黄牛的有效身份信息，否则将难以及时追回损失。”江本伟表示。\n编辑|程鹏 盖源源\n校对|陈柯名\n封面图片来源：视觉中国（资料图）\n每日经济新闻综合自九派财经（记者：黄梦琪）、北京商报\n每日经济新闻",
+          "contentFingerprint": "8e3b653d952b8a02f69d333bcf3dc577",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "afcd935f83b4f483",
+          "url": "https://mvrds7.cc/",
+          "title": "每日大赛_最新热门大赛持续更新｜独家原创资源聚合平台免费看",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "每日大赛专注高能反差与热门主题赛事的持续更新，热门大赛禁忌大赛，平台汇聚全网优质原创资源，素人挑战与精彩创意投稿，按赛区精细分类，开放千. 万原创资源免费看，为您提供高清流畅的视觉体验。",
+          "content": "",
+          "contentFingerprint": "bc9190357c23512c7ca0a3c974dccdbb",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "07d2df44677816d8",
+          "url": "https://notebook.google/",
+          "title": "Gemini Notebook | AI Research Tool & Thinking Partner",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "Meet Gemini Notebook, the AI research tool and thinking partner that can analyze your sources, turn complexity into clarity and transform your content.",
+          "content": "",
+          "contentFingerprint": "ef44db3854d8d2dc601faf8848bd9ed6",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "fetched-no-text"
+        },
+        {
+          "sourceId": "5fe459a8c798f708",
+          "url": "https://www.qtfm.cn/no-content/",
+          "title": "蜻蜓404页面",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "内容，涵盖了有声小说、相声小品、新闻、音乐、脱口秀、历史、情感、财经、儿童、评书、健康、教育、文化、科技、电台等三十余个大分类。",
+          "content": "精选\n分类\n电台\n社区\n我的\n主播入驻\nAPP下载\nHOT\n联系我们\n登录\n小蜻蜓找不到你想要的页面...\nAPP内再找找返回首页\n蜻蜓FM倾听海量音频内容\n蜻蜓FM网络收音机，囊括了国内外数千家网络广播，并与全国各大地方电台合作，将传统电台整合到网络电台中，为用户呈现前沿丰富的广播节目和电台内容，涵盖了有声小说、相声小品、新闻、音乐、脱口秀、历史、情感、财经、儿童、评书、健康、教育、文化、科技、电台等三十余个大分类。蜻蜓FM是多年来用户喜爱的音频应用，手机必装的应用！\n关于蜻蜓联系我们公众平台开放平台稿映AI加入我们隐私政策用户服务协议侵权投诉指引涉互联网算法推荐反馈算法备案信息公示\n信息网络传播视听节目许可证：0922681网络出版服务许可证：（总）网出证（京）字第128号出版物经营许可证：新出发沪批字第N6911号\nICP经营许可证编号：沪B2-20040650企业工商信息公示\n沪ICP备06026464号-4沪ICP备06026464号-6沪公网安备：31011502009349\n跟帖评论自律管理承诺书举报受理和处置管理办法\n上海互联网举报中心\n网上有害信息举报专区\n举报邮箱：jubao@qingting.fm\n客服电话：400-699-2927\nCopyright © 2011-2026 上海麦克风文化传媒有限公司 All Rights Reserved\n网络文化经营许可证编号：沪网文(2023)4924-333号\n手机端下载\n微信公众号\n新浪微博\n回到顶部\n/\n2.0\n1.75\n1.25\n1.0\n0.8\n0.5\n收听历史\n清空列表",
+          "contentFingerprint": "40a68ae2b6f5f7f0f78a8750cc43fe33",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "d10180df05483f0c",
+          "url": "https://m.desertmuffins.com/",
+          "title": "抖音粉丝卡盟自助平台-抖音涨粉神器-全网最低自助下单购买平台",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "4.2 个人见解：保持热情，持续输出优质内容是吸引粉丝的关键。 创作者要善于发掘自己的兴趣所在，保持创作热情，才能在抖音这个平台上脱颖而出。 五、结语. 在抖音这个平台上，寻找有效粉丝并非易事。",
+          "content": "",
+          "contentFingerprint": "1e53c8a33d1fdbc43980ae0fe7718c2c",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "94f7836c1abf876c",
+          "url": "https://rltvd.otrdsmhk.cc/archives/41435/",
+          "title": "rltvd.otrdsmhk.cc/archives/41435",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "【全网疯求】没想到我能被你操了！ 勾搭朋友老婆出来喝酒！ 疯狂消费套路灌醉骗上床7小时完整版！先是一波疯狂消费再用套路将其灌醉骗上床！ 喝醉后的女人是真的骚，管不了你是谁，直接先享受一波了再说！",
+          "content": "",
+          "contentFingerprint": "bf88c8182471cb9fe2c96f9a2ba2af4d",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "fabcd65a291fa48a",
+          "url": "https://d6lvl8l2l26yp.cloudfront.net/",
+          "title": "51视频网-热门黑料爆料资源全聚合，吃瓜看片必备平台",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "51视频APP 地址发布页 官方电报 官方QQ群 官方推特.关于我们. 最新地址. 官方公告. 往期内容.",
+          "content": "",
+          "contentFingerprint": "a286337819849a811e9f1d26b3096165",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "26a9315bbf838f9a",
+          "url": "https://manus.im/app",
+          "title": "Manus",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "Manus is the action engine that goes beyond answers to execute tasks, automate workflows, and extend your human reach.",
+          "content": "",
+          "contentFingerprint": "fd37a7eaeb07d4657a756bbabdfb3738",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "24500f68b792f7d7",
+          "url": "https://www.google.com/?hl=zh_TW",
+          "title": "Google",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "Google 的其他語言版本： српски srpski.",
+          "content": "",
+          "contentFingerprint": "7366f49996e99b18a52cc777a67b457a",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "51c384e184cf4184",
+          "url": "https://www.douyin.com/",
+          "title": "douyin.com",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:09+00:00",
+          "snippet": "抖音 抖音 一家专注新生代的音乐短视频社区.",
+          "content": "",
+          "contentFingerprint": "88ab8c210da631b4e355d587d567a493",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:37:09+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-5a9f02fe20f298dc",
+      "title": "中国女性在日被殴打画面曝光",
+      "queries": [
+        "中国女性在日被殴打画面曝光",
+        "中国女性在日被殴打画面曝光 官方通报 声明 公告",
+        "中国女性在日被殴打画面曝光 争议 质疑 回应 澄清",
+        "中国女性在日被殴打画面曝光 背景 技术标准 规定 依据",
+        "中国女性在日被殴打画面曝光 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "aa37528cb0e1344f",
+          "url": "https://feng.ifeng.com/c/8yh9AsDnlBi",
+          "title": "61岁中国女子在日本遭陌生男子殴打致颅脑损伤，监控曝光：行凶男子身...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 据中国驻日本大使馆：12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。 中国驻日本大使馆已第一时间向日本当地警方提出 ...",
+          "content": "61岁中国女子在日本遭陌生男子殴打致颅脑损伤，监控曝光：行凶男子身材魁梧，现场无人敢制止；目击者称其戴口罩和眼镜，走路样子很反常\n城市速递\n2026年12月08日 19:51:10 来自北京市\n据中国驻日本大使馆：12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。\n中国驻日本大使馆已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保护在日中国公民生命财产安全。\n中国驻日本大使馆再次提醒在日中国公民务必提高安全防范意识，加强自我保护。\n有目击者称嫌疑人身形魁梧，戴着口罩和眼镜，走路样子很反常，背包上挂着帮扶标识，对着受害者说“别拍了，删掉”，上前和对方起了冲突，接着反复殴打、踢踹对方的脸。中国大使馆已第一时间向日本警方提出交涉，要求日方依法严惩施暴者。\n此前报道：\n61岁中国籍女性在日本横滨购物时遭陌生男子尾随并殴打至严重颅脑损伤，嫌疑人被日本警方当场控制，我驻日使馆提醒中国公民注意安全\n内容来源：都市快报、央视新闻、红星新闻\n责任编辑：亚辉\n往期推荐\n山东省纪委监委最新通报\nWE宣布上单Cube离队\n马斯克就华人厨师梁杰财遇害案最新表态\n青岛新闻网\n报料电话\n0532-68873279\n报料微信\n15588603050\n本文来自大风号，仅代表大风号自媒体观点。\n凤凰V现场\n少一步快一点：开源鸿蒙里的深圳日常\n不是所有L2都叫华为乾崑智驾，一场生态大会，看懂车为什么越用越好新世代BMW i3正式上市，起售价公布独家对话深蓝CEO姜海荣：大模型上车，车机正在告别“听指令”德国IFA直击：中国企业如何用AI读懂一个家？查看更多",
+          "contentFingerprint": "d50f03651f4e84dc15051e51076e7855",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "1a2238562830290e",
+          "url": "https://news.china.com/socialgd/10000169/20261208/50017863.html",
+          "title": "中国女子日本街头遭殴打 监控曝光 嫌疑人被当场控制",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 12月8日，中国驻日本大使馆通报了一起事件。一名61岁的中国籍女性在12月3日于日本横滨桥通商店街购物时遭到陌生男子尾随，并被殴打导致严重颅脑损伤，随后被紧急送往医院抢救。嫌疑人已被警方当场控制",
+          "content": "首页\n资讯\n军事\n财经\n娱乐\n汽车\n游戏\n文化\n援藏\n插画\n健康\n公益\n优选\n法制\n守艺中华\n应急中国\n更多\n佛学文史古诗词人物解梦生活商业成长\n地方频道\n湖北山东山西丝路\n注册登录\n中华网 china.com\n国内\n国际\n社会\n体育\n专题\n军事\n财经\n滚动\n中国女子日本街头遭殴打 监控曝光 嫌疑人被当场控制\n小\n大\n用微信扫描二维码分享至好友和朋友圈\n关键词：\n2026-12-08 20:21:09 澎湃新闻\n12月8日，中国驻日本大使馆通报了一起事件。一名61岁的中国籍女性在12月3日于日本横滨桥通商店街购物时遭到陌生男子尾随，并被殴打导致严重颅脑损伤，随后被紧急送往医院抢救。嫌疑人已被警方当场控制。\n目击者描述，嫌疑人身形魁梧，戴着口罩和眼镜，走路姿势异常，背包上挂着帮扶标识。他对受害者说“别拍了，删掉”，随即与对方发生冲突，反复殴打并踢踹受害者的脸部。中国大使馆已向日本警方提出交涉，要求依法严惩施暴者。\n(责任编辑：zx0001)\n关闭\n学生盛两碗米饭被批“重大违纪” 教育方式引争议\n学生盛两碗米饭被批重大违纪2026-12-08 20:15:47\n华裔美甲店老板遭袭退伍军人相救 种族仇恨引发暴力事件\n华裔美甲店老板遭袭退伍军人相救2026-12-08 20:13:11\n​货车爆改理发店洗剪吹10元还包接送 网友：不知道这一趟油费够不够\n货车爆改理发店洗剪吹10元还包接送2026-12-08 20:08:23\n珠海航展遍地靓机 大国重器集中亮相\n珠海航展遍地靓机2026-12-08 20:17:36\n曝梁杰财刚还清外债生活有起色 勤奋厨师梦断纽约地铁\n曝梁杰财刚还清外债生活有起色2026-12-08 19:53:14\n女童抑郁住院遭猥亵涉事男子被刑拘 女童回家后多次自伤至今未复学\n女童抑郁住院遭猥亵涉事男子被刑拘2026-12-08 19:50:45\n46年前踮脚看46年后被拍 角色反转见证实力变迁\n46年前踮脚看46年后被拍2026-12-08 19:48:06\n纽约华人店主遭暴徒无故殴打 案件新进展嫌疑人落网\n纽约华人店主遭暴徒无故殴打2026-12-08 18:02:30\nDeepSeek三个月投三家具身智能公司 加速布局具身智能赛道\nDeepSeek三个月投三家具身智能公司2026-12-08 19:47:32\n特朗普说那孩子简直是禽兽 13岁嫌疑人被控二级谋杀\n特朗普说那孩子简直是禽兽2026-12-08 17:35:26\n突发讣告！李泽椿同志逝世 气象学界巨星陨落\n突发讣告,李泽椿同志逝世2026-12-08 19:45:28\n多地放雪假孩子们户外撒欢 会玩的孩子更有竞争力\n多地放雪假孩子们户外撒欢2026-12-08 19:56:18\n小泉进次郎本人也被撞了 家人意外牵动人心\n小泉进次郎本人也被撞了2026-12-08 18:00:02\n多部门介入调查顺丰“货到付款”乱象 老人养老钱被骗引发关注\n多部门介入调查顺丰货到付款乱象2026-12-08 19:50:10\n越南拟建86层特朗普大厦，拓展特朗普商业版图 东南亚新地标\n越南拟建86层特朗普大厦,拓展特朗普商业版图2026-12-08 19:42:43\n​货车爆改理发店洗剪吹10元还包接送 网友：不知道这一趟油费够不够\n货车爆改理发店洗剪吹10元还包接送2026-12-08 20:08:23\n特朗普施压国会要求达成拨款协议 避免政府“停摆”\n特朗普施压国会要求达成拨款协议2026-12-08 17:43:53\n讨薪未果男子喝农药身亡 雇主言语刺激引悲剧\n讨薪未果男子喝农药身亡2026-12-08 20:07:55\nA股领涨全球 市场迎来转机了吗 外围消息与资金博弈成关键\nA股领涨全球市场迎来转机了吗2026-12-08 20:00:03\n特朗普称凶手简直是禽兽 必须付出代价\n特朗普称凶手简直是禽兽2026-12-08 17:38:18\n没有成本全是利润！人类对闲鱼的开发根本没有瓶颈期\n人类对闲鱼的开发根本没有瓶颈期2026-12-08 20:05:36\n学生盛两碗米饭被批“重大违纪” 教育方式引争议\n学生盛两碗米饭被批重大违纪2026-12-08 20:15:47\n美国人去医院做CT开始用中国机器了 中国制造赢得国际认可\n美国人去医院做CT开始用中国机器了2026-12-08 17:47:20\n包子铺负责人说剪趾甲员工没能力补偿 目前已重新装修开业\n员工剪趾甲包子铺已重新装修开业2026-12-08 20:05:09\n枪杀美国医保高管嫌犯写信拒绝民众钦佩 否认英雄形象\n枪杀美国医保高管嫌犯写信拒绝民众钦佩2026-12-08 17:46:50\n梁杰财母亲独自在村内居住 乡亲暂时隐瞒悲痛消息\n梁杰财母亲独自在村内居住2026-12-08 17:44:24\n中国航展解码空天产业新风向 硬核装备与智能趋势齐飞\n中国航展解码空天产业新风向2026-12-08 17:51:55\n珠海航展上运-20B的隐藏技能 国产动力彰显自主实力\n珠海航展上运-20B的隐藏技能2026-12-08 20:12:13\n林书豪为梁杰财发声 呼吁正义与平安回家的权利\n林书豪为梁杰财发声2026-12-08 20:20:32\n侵华战犯谷寿夫公审现场细节曝光 历史见证审判真相\n侵华战犯谷寿夫公审现场细节曝光2026-12-08 17:54:38\n新型补给舰方案模型装上130毫米舰炮 罕见重炮配置引发关注\n新型补给舰方案模型装上130毫米舰炮2026-12-08 20:21:01\n纽约华人店主遭黑人女性暴力袭击 种族主义攻击再起\n纽约华人店主遭黑人女性暴力袭击2026-12-08 17:49:28\n华裔美甲店老板遭袭退伍军人相救 种族仇恨引发暴力事件\n华裔美甲店老板遭袭退伍军人相救2026-12-08 20:13:11\n母亲留下70多万给残疾姐妹，两年取不出卡在哪？\n母亲留给残疾姐妹70多万两年取不出2026-12-08 20:02:39\n华人厨师遇害案未成年嫌疑人恶行累累 大陪审团批准二级谋杀指控\n华人厨师遇害案未成年嫌疑人恶行累累2026-12-08 17:41:06\n相关新闻\n中国最大房地产企业重整案出炉 华夏幸福开启巨额债务重组\n近日，华夏幸福披露了该公司及6家子公司的重整计划草案。根据草案，截至今年6月30日，华夏幸福单体经审计的资产总额约为447.18亿元，负债总额约为3456.24亿元，经评估资产市场价值约为447.51亿元\n2026-12-08 20:18:37中国最大房地产企业重整案出炉\n学生盛两碗米饭被批“重大违纪” 教育方式引争议\n近日，有网友发帖反映，河南滑县教师进修学校一名学生因在食堂盛了两碗米饭，被三名老师当众围堵批评，事件引发广泛关注。12月8日，滑县县委宣传部工作人员回应称，网传情况基本属实，教育部门已作出处理。该校食堂实行包餐制，学生可以自主续饭\n2026-12-08 20:15:47学生盛两碗米饭被批重大违纪\n华裔美甲店老板遭袭退伍军人相救 种族仇恨引发暴力事件\n纽约下东区一名华裔美甲店店主Qin Loiang（英文名Angel）在自家店内遭到一名24岁黑人女性的暴力袭击。这名袭击者进店后大喊针对华裔的种族主义口号，并对店内员工及店主实施殴打，导致安吉尔全身多处受伤，面部鲜血直流\n2026-12-08 20:13:11华裔美甲店老板遭袭退伍军人相救\n纳斯达克一天开23小时方便谁 全球交易所争夺交易时间\n12月7日，美国纳斯达克等五家交易所正式启动每周五天、每天23小时的交易制度。港交所和日本交易所集团也在考虑延长交易时间。中国社会科学院金融研究所研究员胡志浩表示，交易所延长交易时间是一种趋势，全球金融市场的影响将更加紧密交织\n2026-12-08 20:10:37纳斯达克一天开23小时方便谁\n​货车爆改理发店洗剪吹10元还包接送 网友：不知道这一趟油费够不够\n近日，山东一网友拍到有趣一幕：一辆轻型货车的车厢里，理发师正在给顾客理发。车厢挂着横幅，写着移动洗剪吹10元，还可以免费送回家。货车直接变身流动理发店，一边理发一边在路上。网友：不知道这一趟油费够不够。...\n2026-12-08 20:08:23货车爆改理发店洗剪吹10元还包接送\n讨薪未果男子喝农药身亡 雇主言语刺激引悲剧\n今年6月，家住贵州六盘水的万某因800元带班费未结清，一度吞钥匙寻死相逼。杨某让万某去喝农药，结果万某因敌敌畏中毒身亡。六盘水市水城区检察院以杨某涉嫌故意杀人罪提起公诉，该案将于12月8日一审开庭\n2026-12-08 20:07:55讨薪未果男子喝农药身亡\n今日热点\n梁杰财家属已获超700万美元捐款 善款助家人赴美团聚悼念\n歼11BS女飞行员说我在空天等你 空天玫瑰展现飞行魅力\n7岁女童骑车摔倒嘴里11厘米木棍直插脖颈 紧急手术成功取出\n肺结节出现这个变化可能是癌症预警 持续增大需警惕\n频道热点\n中医小妙招：甲流后“刀片嗓”难受？在家用0成本方法缓解咽痛\n一名华人厨师之死，暴露美国治安顽疾 纽约地铁安全危机\n埃森科特组阁成功，能否终结内塔尼亚胡时代？少数政府面临挑战\n巡查组指出重大隐患 谢卫江督导整改 坚决守牢安全生产底线\n主编邮箱\n网上不良信息举报电话：010-56177181\n关于中华网 |\n广告服务 |\n联系我们 |\n招聘信息 |\n版权声明 |\n豁免条款 |\n友情链接 |\n中华网动态\n版权所有 中华网",
+          "contentFingerprint": "354fcc13ff8f1a10058f366cfb9780be",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "eca0e4578ff64a17",
+          "url": "https://www.bilibili.com/video/BV171CFz9EuP/",
+          "title": "61岁中国女子日本街头遭男子尾随殴打致颅脑损伤：无人敢制止，监控曝...61岁中国女子在日本遭陌生男子殴打致颅脑损伤，监控视频曝光：行凶男...61岁中国女子日本街头遭尾随殴打 ：无人敢制止，监控曝光|警情通报|颅...61岁中国女子日本街头遭尾随殴打：无人敢制止，监控曝光|受害者|施暴...61岁中国籍女性在日本遭陌生男子殴打至严重颅脑损伤，驻日使馆发声_哔...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 61岁中国女子日本街头遭男子尾随殴打致颅脑损伤：无人敢制止，监控曝光, 视频播放量 6673、弹幕量 1、点赞数 619、投硬币枚数 17、收藏人数 47、转发人数 34, 视频作者 环球网, 作者简介 环球时报在线（北京）文化传播有限公司，相关视频：美国政客为什么要问猫王死没死？揭秘黄仁勋听证会背后的 ... 1 day ago · 据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被警方当场控制。 1 day ago · 【#61岁中国女子日本街头遭尾随殴打# ：无人敢制止，监控曝光】#日一男子背包挂帮扶标识却殴打路人#据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被警方当场控制。有目击者称嫌疑人 ... 1 day ago · 原标题：61岁中国女子日本街头遭尾随殴打：无人敢制止，监控曝光据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。 1 day ago · 61岁中国籍女性在日本遭陌生男子殴打至严重颅脑损伤，驻日使馆发声, 视频播放量 2029、弹幕量 0、点赞数 187、投硬币枚数 0、收藏人数 13、转发人数 14, 视频作者 青蜂侠-Bee, 作者简介 中青网品牌短视频栏目。 严肃打捞各类有趣、有品的新闻边角料。",
+          "content": "",
+          "contentFingerprint": "a3f777a7b2fc3fa692e144e87197c379",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "a314e77958503f39",
+          "url": "https://www.toutiao.com/article/7716898744730239526/",
+          "title": "61岁中国女子在日本遭陌生男子殴打致颅脑损伤，监控视频曝光：行凶男...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被警方当场控制。",
+          "content": "",
+          "contentFingerprint": "bab79cefb0785ed3ba62baf098c8c7ab",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "58ff2ff61f1ed825",
+          "url": "https://k.sina.com.cn/article_1644114654_m61ff32de03302e8s1.html",
+          "title": "61岁中国女子日本街头遭尾随殴打 ：无人敢制止，监控曝光|警情通报|颅...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 【#61岁中国女子日本街头遭尾随殴打# ：无人敢制止，监控曝光】#日一男子背包挂帮扶标识却殴打路人#据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。嫌疑人被警方当场控制。有目击者称嫌疑人 ...",
+          "content": "",
+          "contentFingerprint": "56e0313b099bb248ecbd758f6a37cae8",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "aaefc18054686b30",
+          "url": "https://m.163.com/dy/article/LDLD0O7N0001899O.html",
+          "title": "61岁中国女子日本街头遭尾随殴打：无人敢制止，监控曝光|受害者|施暴...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "1 day ago · 原标题：61岁中国女子日本街头遭尾随殴打：无人敢制止，监控曝光据中国驻日本大使馆12月8日通报，一名61岁中国籍女性12月3日在日本横滨桥通商店街购物途中遭陌生男子尾随，并殴打致严重颅脑损伤，被紧急送医抢救。",
+          "content": "",
+          "contentFingerprint": "254d928d219e3d5aef9f50061cc57c3f",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "fa9676189def936f",
+          "url": "https://h5.ifeng.com/c/vivoArticle/v002rFJU0r9oS2AJ9g5G6V9XNK3o5Zgk--f3qLF12RYN4DkQ__?isNews=1&showComments=0",
+          "title": "跨省追捕与舆论声讨：唐山烧烤店女性被殴事件36小时",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "唐山烧烤店打人事件36小时时间线. 监控画面显示，6月10日凌晨2时40分许，唐山一家烧烤店内，男子陈某志对正在用餐的四名女子中的一人进行骚扰并殴打对方，后与陈某志同行用餐的.",
+          "content": "跨省追捕与舆论声讨：唐山烧烤店女性被殴事件36小时\n澎湃新闻\n2022-06-11\n唐山一烧烤店内多名男子围殴女性事件令人发指，引发舆论强烈反响。舆论关注后，唐山警方对外通报了案情，并连夜抓捕涉案人员。至6月11日14时26分，事发近36小时后，唐山警方通报，在江苏抓获最后一名涉案人员。至此，9名涉案人员全部被抓获。\n针对此事，多家媒体发表评论，认为此事挑战法治底线和公众安全感。\n如@人民日报发表人民微评认为，唐山这起群殴女子事件，令人震惊，不仅挑战了法律，还挑战了社会秩序，挑战了大众的安全感。被打女子仍在医院治疗，病床上的她们需要一个公道，全社会需要一个交代。尽快依法办理，让施暴者付出沉重代价。\n@中国妇女报评论认为，唐山烧烤店打人狂徒激起全网公愤，他们的恶行触碰法治社会底线，挑战保障妇女权益的国家意志，不严惩不足以平民愤，不严惩不足以抚伤痕，不严惩不足以护尊严，不严惩不足以儆效尤，不严惩不足以树法威。\n光明日报客户端刊发评论认为，因为挑衅社会法治和道德双重底线，这个案件已经产生了传导效应，使所有屏幕前的人们感受到了一种剧烈的不安。人们的愤怒与困惑非常合理：唐山不是法治社会的一部分么，何以“法”这个字没有任何震慑力？唐山没有有效的社会治理么，何以“当时有顾客报警，警方已介入处理”，十余小时后警方才抓捕到主要犯罪嫌疑人？要知道，这是在常态化的疫情防控之下，十多个小时的时间已经远远超过了寻找和锁定密接的时间。\n唐山烧烤店打人事件36小时时间线\n监控画面显示，6月10日凌晨2时40分许，唐山一家烧烤店内，男子陈某志对正在用餐的四名女子中的一人进行骚扰并殴打对方，后与陈某志同行用餐的多人参与殴打，还将受害人拖至店外继续殴打。警方后来通报，案发后，犯罪嫌疑人逃离现场。\n6月10日下午，相关视频在网络广泛传播，引发舆论对打人者的声讨。\n6月10日16时许，澎湃新闻报道，唐山市公安局路北分局机场路派出所民警回应称，此事凌晨有出警。\n6月10日17时许，唐山市委政法委书记回应澎湃新闻称，嫌疑人已锁定，正抓捕。唐山市路北区妇联一名工作人员告诉澎湃新闻，妇联正在跟进中。\n6月10日17时50分，唐山市公安局路北分局官微发布通报称，该案为一起寻衅滋事、暴力殴打他人案件，已锁定嫌疑人，正在实施抓捕。\n6月10日晚，唐山市委书记、市疫情防控工作总指挥部总指挥武卫东主持召开全市疫情防控工作总指挥部会议暨重点工作调度会议。会议强调，彻底铲除黑恶势力这一人民群众深恶痛绝的社会毒瘤，对烧烤店发生的寻衅滋事、暴力殴打他人恶劣事件，要从严从快依法严惩， 同时要举一反三在全市开展扫黑除恶专项斗争“回头看”。\n6月10日23时26分，路北公安分局官微通报称，主要犯罪嫌疑人陈某志及刘某被抓获，二人已被刑事拘留，其他犯罪嫌疑人正在抓捕中。两名受伤女子在医院治疗，伤情稳定；另两名女子伤势较轻未住院。\n6月11日5时15分，路北公安分局官微通报称，6月11日凌晨，又抓获李某瑞等三名涉案人员。唐山市公安部门已组织警力赴外省对其他四名外省籍涉案人员进行抓捕。\n6月11日上午，唐山市涉黑涉恶举报中心一名工作人员向澎湃新闻表示，正在进一步核查嫌疑人前科劣迹，公检法对此事正全力推进。\n6月11日11时23分，路北公安分局官微通报称，唐山公安组成抓捕组赶赴江苏，在江苏警方的支持配合下，于当日上午将陈某亮、马某齐等三名涉案人员在某检查站抓获。另一名涉案人员正在全力抓捕中。\n6月11日14时26分，路北公安分局官微通报称，当日下午，在江苏警方的协助下，最后一名涉案人员沈某俊被抓获。目前，受伤女子伤情稳定。\n至此，事发近36小时后，9名涉案人员全部被抓获。两名被打女子尚在医院接受治疗。\n继续阅读(剩余50%)\n查看全文\n我要举报",
+          "contentFingerprint": "6a480f99b93c268a5678a95161e5396b",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "3dda3e349ee9d086",
+          "url": "https://ds6r63epm75a1.cloudfront.net/archives/111778/",
+          "title": "ds6r63epm75a1.cloudfront.net/archives/111778",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "越南女子被殴打. 提醒以官方为准勿扩散施暴内容.吃瓜. 殴打. 视频显示控制与勒索情节. 流出视频里能看到当事人被限制行动并出现索要钱财或威胁的对话。 具体手法和更多背景暂无权威完整说明公开信息仍以警方通报为准。",
+          "content": "越南妹子 在柬埔寨木牌地区 遭绑架殴打勒索 现场被按在地上狂踹视频流出\n黑料网-乐乐\n• 2026年08月08日\n最新黑料\n社会新闻\n黑料网最新入口（中转）：\nhlwi25.com\n黑料网海外主站：\nhttps://heiliao.com\n黑料网海外中转：\nheiliao88.com\n黑料 APP 免费看，下载还能拿福利\n立即下载官方 APP\n获取最新地址：发送内容 最新地址 至邮箱 注意：如若没有收到邮件，请查看垃圾邮箱\n18hlw@pm.me\n唯一官方商务合作：\nhttps://telegram.me/NVFALAO\n网上流出一段与越南女子遭绑架殴打并勒索相关的视频。画面中当事人处于被控制状态并伴有威胁与索要钱财的情节。具体事发地点涉事人员身份以及是否已立案目前公开信息仍然有限。视频传播速度很快情绪也很激动但完整经过和真伪仍需以当地警方通报为准。这类内容容易被二次剪辑和配文放大事实细节未必准确。有人关注受害者安危有人质疑视频来源和拍摄动机。无论真假把施暴过程反复扩散都可能对当事人造成二次伤害。提醒网友不要传播具体施暴画面发现线索应直接向警方反映。保护当事人与配合调查始终比跟风转发更优先。\n提醒以官方为准勿扩散施暴内容\n此类绑架勒索视频真伪混杂随意传播可能干扰调查或造成二次伤害。发现线索请直接报警不要二次剪辑传播施暴过程。\n视频显示控制与勒索情节\n流出视频里能看到当事人被限制行动并出现索要钱财或威胁的对话。具体手法和更多背景暂无权威完整说明公开信息仍以警方通报为准。看完这个，欢迎在评论区聊聊你最意外的是哪一点。\n播放器加载中...\n正在连接线路\n当前线路加载失败 换一条线路，继续观看 更换线路\n00:00 00:00\n音量100\n弹幕 关\n弹幕设置 已关闭\n显示区域\n海量 全屏 半屏 上方\n字体大小\n大 中 小\n不透明度 70%\n1.0×\n0.5 0.75 1.0 1.25 1.5 2.0\n反馈\n越南妹子 在柬埔寨木牌地区 遭绑架殴打勒索 现场被按在地上狂踹视频流出\n视频播放缓冲慢？画质不够清晰？下载黑料网APP，高清内容实时播放，加载更快、观看更流畅，告别卡顿等待，精彩内容即点即看！\n官方App下载地址\n湖南宜章27岁 余井红 涉嫌组织卖淫集团 警方悬赏8万元通缉 堪称长沙玉兰路2.0版本\n绑架\n殴打\n勒索\n吃瓜\n越南\n绑架勒索视频\n越南女子被绑架\n越南女子被殴打\n越南妹子被绑架视频\n黑料网\n黑料吃瓜\n黑料曝光\n柬埔寨木牌\n越南女子在木牌被绑架\n完整精彩内容尽在APP\n分享给朋友\n🔥重磅热瓜🔥\n抖音百万粉丝网红 汪政扬 被绿五次 长文曝光女友 热焦糖可可 多次出轨 互爆裸聊性爱视频冲上热搜\n说唱歌手 张震岳 关子岭温泉约炮小台妹 Ins限时动态晒骚扰短信 配阿美语粗俗词汇 这操作太离谱\n官方公告\n黑料网 · 官方吃瓜圣地，永久免费不翻车，谨防假冒！\n最新入口（中转页）：\nhlwi25.com\n永久海外主站：\nheiliao.com\n备用地址1（镜像站）：\ndxr34.com\n备用地址2（镜像站）：\ndxr36.com\n黑料免费 App 下载：\n立刻安装\n黑料司机站：\n立刻前往\n永久海外中转：\nheiliao88.com\n黑料网官方QQ群：\n点击扫码入群\n加入官方TG群\n发邮件至官方邮箱\n视频播放异常时请尝试刷新页面；仍无法播放时，建议切换至APP\n推荐使用chrome/safari/edge/夸克浏览器访问网站\n可通过邮箱联系获取最新地址：18hlw@proton.me\n请广大瓜友复制保存官方地址，牢记并添加收藏夹，谨防假冒\n重要提示：分享请告知黑料网好友，复制网址用浏览器打开\n上一篇\n斗鱼20万粉女神主播 考拉 热舞直播录屏 身材太完美 直接顶不住\n下一篇\n凌晨两点才回来的姐姐魅惑我 必须狠狠用大屌操她 亲姐的诱惑71-75集 海角社区\n大家都在搜\n更多\n独家爆料 抖音网红 小妍 最新大尺度视频曝光 白虎私处水润紧致 让人想入非非\n抖音40W粉丝网红 起酥猫 开盒网暴男友 李柯毅 前女友 刘涵艺 通话录音曝光直接实锤 引发网友舆论热议\n用户求瓜 抖音网红 溺水的小狗 土豪大哥要求双视角直播 大哥要看第二视角裙底视觉\n推特大屌男娘 Aroma 两位双马尾白丝可爱男娘肛交性爱 深喉口交互插紧致肛门爽感 多姿势暴力打桩爽感十足\n推特御姐福利姬 芋圆呀呀 居家大尺度私拍 镜头展示娇躯嫩穴无比诱人\n每日Top10排行榜分享！凉山彝族聚会婚俗恶劣 抢女孩抢伴娘进屋开火车到腿软 Lisa与美甲师晒合照被传新恋情？\n已更正\n展开更多\n加载失败，点击重试\n评论（24）\n最新\n最热\n0/500\n发表评论\n在这里输入你的评论…\n发表评论\n0 / 500\n发布评论\n评论回复\n回复评论\n置顶\n评论回复（0）\n全部已读\n×\nhlwi25黑料网.com，免费吃瓜爽翻天，找瓜难题一扫光！快来围观最新热瓜！\n×\n黑料网\n最新地址：https://hlwi25.com\n复制\n登录\n注册\n×\n账号安全\n修改密码\n账号安全\n绑定邮箱\n请确认你已\n年满18岁\n本站含有年龄限制内容，仅限已满18周岁，且达到所在地法定成年年龄的用户访问。请确认你的年龄后继续。\n我未满18岁，离开\n我已满18岁，进入\n你的年龄选择仅用于本次访问",
+          "contentFingerprint": "3af51a86753db80212933e0369d3b3fb",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "3988f5b01b84c919",
+          "url": "https://jianghu.taobao.com/detail/47301_71146851",
+          "title": "jianghu.taobao.com/detail/47301_71146851",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "3月24日，大理市相关部门发布正式通报，确认事件属实，并公布了处理进展：公安机关已对涉事人员依法采取强制措施，受伤女生经治疗无生命危险，相关. 部门正全力做好善后工作。 大理通报女生被殴打事件，官方回应来了！",
+          "content": "",
+          "contentFingerprint": "531dcaff83540159f39dd42e48c99ea5",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "577ada07881b6ff1",
+          "url": "https://www.jpchinapress.com/static/content/SS/2025-07-31/1400497351458045952.html",
+          "title": "突发！ 2名中国人在日本东京街头，被4名不认识的年轻人用钢管打伤",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:23+00:00",
+          "snippet": "据调查人员透露，该住宅常住者为一名20多岁女性及其家人，两名伤者是前来拜访的亲属。 事发时，70多岁女性正在应答门禁对讲系统时突遭袭击，随后另一名50多岁女性在玄关处也遭到殴打。",
+          "content": "",
+          "contentFingerprint": "d14e074735c0e422982316e6362974ee",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:37:23+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-1264893bfe75b66f",
+      "title": "黄景瑜看王楚然的眼神不像演的",
+      "queries": [
+        "黄景瑜看王楚然的眼神不像演的",
+        "黄景瑜看王楚然的眼神不像演的 官方通报 声明 公告",
+        "黄景瑜看王楚然的眼神不像演的 争议 质疑 回应 澄清",
+        "黄景瑜看王楚然的眼神不像演的 背景 技术标准 规定 依据",
+        "黄景瑜看王楚然的眼神不像演的 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "d43b6ca4c18b92b8",
+          "url": "https://m.163.com/dy/article/KM5N9V4505566TF6.html",
+          "title": "m.163.com/dy/article/KM5N9V4505566TF6.html",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "泼天流量涌入：王楚然眼神封神，黄景瑜靠沈腾燃爆，他们接得住吗.一个是春节档大银幕上，那个让全场观众“哇塞”出声的赛车手“林臻东”。 王楚然与黄景瑜，一男一女，在2026年的这个春节，接住了这泼天的流量。",
+          "content": "",
+          "contentFingerprint": "568f78b4794d74d1114559db5b77c59a",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "2644f97c7a8c0719",
+          "url": "https://www.youtube.com/watch?v=p8vOU6-tg7c",
+          "title": "youtube.com/watch?v=p8vOU6-tg7c",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "黃景瑜在廚房難忍洶湧的愛意，當場吻上女友！ 曖昧氛圍不像演的！黃景瑜在廚房難忍洶湧的愛意，當場吻上女友！ 曖昧氛圍不像演的！ 桃浦萬劇場TopTop.",
+          "content": "",
+          "contentFingerprint": "aa59bf644ec34d7b800bf7d18f4b1658",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "fb5849ae657f4324",
+          "url": "https://archiveofourown.org/works/81211536",
+          "title": "你们两个真的没在谈恋爱？ - Burntlime - 现在就出发3 [Archive of Our...]",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "不时被快速游过的黄景瑜打碎，散落成幽蓝的波光。 王安宇看着在泳池里扑腾的黄景瑜，感慨黄Sir真不愧是内娱第一Alpha，这身材！ 这体格！这对明亮的眼睛此刻注视着黄景瑜，波光散落在里面，融化成一首破碎的诗。",
+          "content": "",
+          "contentFingerprint": "a8fb3cb082689845c6097e889322feaa",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "5845de6f5132a18f",
+          "url": "https://post.smzdm.com/p/aggq8pld/",
+          "title": "post.smzdm.com/p/aggq8pld",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "黄景瑜×王楚然瓜上热搜：《京洛再无佳人》两年传了4轮选角，这次先核这3件事.黄景瑜粉丝的刷屏更直接：“首先黄景瑜演不演不知道先期待#黄景瑜觉醒之重启#其次别试探了有市场黄景瑜天选高干文男主”。",
+          "content": "我的兴趣\n兴趣管理\n全部兴趣\n×\n什么值得买App下载 App ›\n下载 App ›\n发布\n消息通知\n登录\n连续签到专享现金活动\n签到领奖\n黄景瑜×王楚然瓜上热搜：《京洛再无佳人》两年传了4轮选角，这次先核这3件事\n源自152位全网作者09-19 03:32\n一个瓜今天上了热搜，但官宣一个字都没有\n9月18日下午，#曝王楚然黄景瑜出演京洛再无佳人#登上微博热搜，转得最广的一条帖子的说法是：“这俩人挺搭的，黄景瑜身高差体型差都有了”。 而话题导语里也写得很直白：“目前还只是网传消息，静待官方官宣”。 对这个瓜，瑜粉、书粉、楚然粉各说各话，但有一件事是共同的：在双方工作室开口之前，它只值一次\"分层核验\"的时间。微博微博\n饼从哪来：先在综艺里同路，再在热搜上\"同框\"\n这轮饼不是凭空刷出来的，两位眼下就是《现在就出发4》的常驻。6月底网传四家确认进组，金晨退出、王楚然补位：“范丞丞黄景瑜王安宇王楚然四家已确认录制《现在就出发4》，船疑似顶替了金晨。其他老成员不变，首站三亚”。 8月下旬转场川西录制，路透里的说法是\"陪伴节目走过三季的金晨缺席，由王楚然接棒成为本季唯一女常驻\"。 黄景瑜本人还在九寨沟发过一条营业：“被九寨沟净化了🤩#现在就出发#”。微博微博微博\n磕点从综艺路透一路攒到正片档期临近，选角饼在同一个下午落地——“先同路、再同框、后配戏”，这条时间线才是今天热搜的真实结构。至于是真递了本子，还是营销号顺着综艺热度热了个饼，往下看。\n这个IP是\"饼厂\"：两年一轮换，从电影传到现在\n《京洛再无佳人》原著的影视化传闻至少已经滚动了两轮以上。抖音上8月底一条6万多赞的热门视频说：“24年就说要影视化，选角竟然到现在都还没有确认吗”，标签挂着井柏然、包上恩。 今年2月，传的版本还是王楚然搭丞磊：“王楚然丞磊二搭来的这么快的吗”，同一条视频7.9万赞。 更早还有宋祖儿出演黄西棠的网传版本。换句话说：女主的名字换过一轮又一轮，而王楚然自己就已经在这个IP的传闻里出现过两个版本（2月搭丞磊、9月搭黄景瑜）；男主这边更是\"高干文天花板\"级的选角难题。抖音抖音\n这部剧改编自乔维安的同名言情小说，讲的还是那对跨阶级的旧情人。 原著是出了名的\"虐与争议齐飞\"：有名台词\"西棠之后，京洛再无佳人\"，也有知乎高浏览回答毫不留情：“京洛再无佳人看了之后恶心了很久，不敢再看网文了”。 评论区对改编最大的火气也在这里：“别把高干改成富二代啊”。知乎知乎微博\n评论区才是主战场：四种声音，一个共同点\n媒体人的分析代表了\"气场派\"：这个角色最难靠服化道补出来的那种状态，黄景瑜身上本来就有一部分。 瑜粉这边则翻出两条互相打架的\"作者侧闻\"：一条说创作阶段男主形象参考的就是他，“外貌、身形、胃病等特征有参考他的气质”。 另一条却说作者\"也回复过投资规模应该请不到黄景瑜\"。两处都是二传、都无法溯源——这正是这个瓜最典型的形状：每个阵营都能找到对自己有利的说法。微博微博\n王楚然一家的态度是标准的反溜饼姿势：“非官宣不约，多多期待大美女的作品《烽影燃梅香》《明月录》《浮生》”。 黄景瑜粉丝的刷屏更直接：“首先黄景瑜演不演不知道先期待#黄景瑜觉醒之重启#其次别试探了有市场黄景瑜天选高干文男主”。 四种声音里唯一一致的就是这句\"非官宣不约\"——被饼喂了两年的社区，防御机制已经点满了。微博微博\n排期账算下来：短期官宣的概率本来就低\n把黄景瑜手里的行程摆开就明白了。《觉醒之重启》正在拍：“拍摄《觉醒之重启》期间，因为新剧以80年代西北石油勘探为背景，又是科幻题材，基本上在戈壁取景”，本人9月16日刚发风蚀油墟海报，项目挂在\"优酷2027年度片单\"。 综艺这边，《现在就出发4》播出时间网传10月3日开始，每周六、日播出，一直排到12月中。 也就是说：剧在拍、综待播、代言还在排——《京洛》哪怕真谈了，最快也是他\"下一个档期\"的事，今冬之前等官宣不现实。微博微博微博\n要不要追这个瓜：三个信号，一条提醒\n真正值得盯的是三件事：一是项目备案与开机报道里能不能查到《京洛再无佳人》剧集实体，那才是从\"饼\"变\"项目\"的临界点；二是\"高干改富二代\"这个改编口径是否出现在开机信息里，它直接决定书粉盘的塌与不塌；三是双方工作室在《出发4》播出期（10-12月）的行程释放节奏——采访里提不提\"高干文\"，比热搜本身更能说明问题。至于磕不磕这对\"综艺先同路\"的组合，非官宣之前，把它当免费的售后糖就好——这饼毕竟从2月传到9月，名字都换过一轮了。\n000\n分享\n手机\n查看\n打开手机「什么值得买App」\n扫码查看更方便\n#黄景瑜#现在就出发#影视\n0踩00\n分享\n举报\n参考来源\n1黄景瑜王楚然《京洛再无佳人》这俩人挺搭的，身高差体型差都有了\n友谊已走到尽头啦\n来自新浪微博\n2曝王楚然黄景瑜出演京洛再无佳人：网传剧集改编，原著高干设定调整为富二代背景\nDora_拉拉\n来自新浪微博\n全\n部\n评论\n评论千万条，友善第一条～\n当前文章无评论，是时候发表评论了\n影视\n查看兴趣\n电影剧集纪录片，陪你把一部部好片追下去也聊明白\n相关好价\n《哈利波特》（精装典藏版全7册）265.2元\n新东方《西游记》+《火箭女孩》英文版 赠闪卡163元\n《狐狸家：封神演义绘本》（1-7）81.67元（满150-50元）\n《故宫日历2027年》生肖版79.58元包邮（双重优惠）\n热门众测\n查看更多\n雷鸟鹤6 Ultra 27款立即申请\n维达0敏纯水湿厕纸立即申请\n维达商用擦手纸立即申请\n新世界：暗影成双立即申请\n维达0敏纯水湿厕纸立即申请\n维达商用擦手纸立即申请\n最新文章 最热文章\n查看更多\n明天7点，魔兽无限首批团本上线，这四瓶合剂进奥妮就亏00\n16.9元的草莓熊堆满好特卖：二手价崩了，盲盒先分清「稀缺」和「值钱」00\n锅烧不开、罐子结霜：冬天火小，不怪炉头怪你选错了气00\n装修网线军备竞赛？别买屏蔽线，钱花在真坑上00\n下一篇\n整个夏天都在广告\"不怕暴力托运\"的超跑箱：国庆托运前，先对完NEXIS话术和第一条战报00",
+          "contentFingerprint": "f1f6ee8bf346a7f5a22b6e17aa46c254",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "2a34845d7150d7aa",
+          "url": "http://baidu.k4.tdhyfw.com/news/65d299434.html",
+          "title": "王楚然躲到王安宇身后，黄景瑜原地发愣，沈腾的眼神耐人寻味",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "Mako Έρως 王楚然躲到王安宇身后，黄景瑜原地发愣，沈腾的眼神耐人寻味官方网站-APP下载(2024好运滚滚)系统类型:王楚然躲到王安宇身后，黄景瑜原. 王楚然躲到王安宇身后，黄景瑜原地发愣，沈腾的眼神耐人寻味游戏介绍.",
+          "content": "",
+          "contentFingerprint": "b16a21cd93a156b386a57ae71169c03a",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "da00abed374871d0",
+          "url": "https://ent.sina.cn/2026-07-28/detail-inikhyqk8138647.d.html?vt=4",
+          "title": "ent.sina.cn/2026-07-28/detail-inikhyqk8138647.d.html?vt=4",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "王楚然的加入，从一开始就被老粉视为“变数”，但路透和综艺预告迅速改变了这一印象。黄景瑜和贾冰的硬汉式关怀：黄景瑜深V穿搭亮相时，王楚然在旁自然互动；贾冰则延续了照顾晚辈的风格，在项目间隙为她递水、讲解规则。",
+          "content": "",
+          "contentFingerprint": "41f86c84425547d136e14db01b6d8e77",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "5191352b418f7ff4",
+          "url": "https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802h82s",
+          "title": "王楚然表白黄景瑜为什么愣住了两秒？一文看懂《现在就出发》名场面反...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "Nov 8, 2026 · 一文看懂《现在就出发》名场面在综艺《现在就出发》的即兴表白游戏环节中，王楚然用山东话向黄景瑜发起直球告白，告白结束后黄景瑜当场愣住约两秒，随后沈腾笑场并拒绝任务，同一套方言告白在两位搭档身上打出了完全不同的综艺效果 [1]。",
+          "content": "",
+          "contentFingerprint": "3d8ce827eefbee845c779aa72b4f7cb8",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "be5094dfe6b71f80",
+          "url": "https://ent.sina.cn/2026-12-08/detail-inkcmuzh6002679.d.html?vt=4",
+          "title": "网友为什么说黄景瑜面对王楚然时的反应不像演的？_手机新浪网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "1 day ago · 名场面出自即兴表白游戏 任务设定：这是《现在就出发4》的即兴表演环节，王楚然被安排演一段“表白”，还带着“被对方拒绝”的任务设定。 方言突袭：轮到黄景瑜时，王楚然没有按常规台词走，直接用家乡山东淄博话抛出“俺觉得你好帅”“刚喜欢你了，我”，方言的实在劲儿打乱了预设节奏 ...",
+          "content": "",
+          "contentFingerprint": "37676db68a6d9fc787b3dc0e1227cf8e",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "cab6393f06e15dd0",
+          "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802kn92.html",
+          "title": "黄景瑜一只手按不住王楚然是怎么回事？一文看懂综艺名场面与两人关系...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "2 days ago · 黄景瑜一只手按不住王楚然到底是怎么回事？黄景瑜与王楚然在综艺《现在就出发4》中的一段游戏互动引发热议：黄景瑜开局放话单手就能按住王楚然，结果游戏刚开始就被对方灵活挣脱，相关词条“黄景瑜一只手按不住王楚然”迅速登上热搜[1][2]。两人因节目中的自然互动被网友称...",
+          "content": "",
+          "contentFingerprint": "4f0083fda47e3fb77092fae7d65282a3",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "6f1d53d22bd146fe",
+          "url": "https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802kn90",
+          "title": "黄景瑜单手按不住王楚然是翻车还是综艺效果？本人回应了吗？真相究竟...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:40+00:00",
+          "snippet": "2 days ago · 事件还原：一句狠话引发的综艺名场面在综艺《现在就出发4》的一期节目中，常驻嘉宾黄景瑜在游戏开始前放出狠话，表示自己“一只手就能按住”同场嘉宾王楚然。然而游戏刚启动，王楚然便从黄景瑜的胳膊缝隙中灵活脱身，导致黄景瑜的flag迅速被打破。",
+          "content": "",
+          "contentFingerprint": "cbeadce5300875f116c0f7298e9fa220",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:37:40+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-78b147b538c49791",
+      "title": "难怪柠萌老总一直感谢肖战",
+      "queries": [
+        "难怪柠萌老总一直感谢肖战",
+        "难怪柠萌老总一直感谢肖战 官方通报 声明 公告",
+        "难怪柠萌老总一直感谢肖战 争议 质疑 回应 澄清",
+        "难怪柠萌老总一直感谢肖战 背景 技术标准 规定 依据",
+        "难怪柠萌老总一直感谢肖战 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "c587bee415a9ebc1",
+          "url": "https://www.youtube.com/watch?v=MQBi4KgZXUg",
+          "title": "youtube.com/watch?v=MQBi4KgZXUg",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "",
+          "content": "",
+          "contentFingerprint": "",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "b9add01463ae0042",
+          "url": "https://laowangzo.top/",
+          "title": "老王磁力 - 专业的磁力,磁力链接搜索引擎",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "热门搜索...",
+          "content": "热门搜索\n怒海潜沙&秦岭神树\n封神演义\n奔跑吧第三季\n极限挑战第五集\n流浪地球\n破冰行动\n黑衣人\n少年派\n秦岭神树\n笑傲江湖\n我要和你在一起\n今日热门种子\n怒海潜沙秦岭神树13-14\n怒海潜沙秦岭神树11-12\n破冰行动45-46\n树墩镇侦探.Stumptown.S01E01.中英字幕.HDTVrip.720P-人人影视.mp4\n难以置信.Unbelievable.S01E01.720p-官方中字.mp4\n盗梦空间720P高清中英字幕\n流浪地球.BD高清国语中字版\n绿皮书.BD.720p.国英双语双字\n本周热门种子\n厉害了我的国.国语中字.2018.WEB-DL.H264.AAC.1080P&2160P\n触不可及.Intouchables.2011.BD-MP4-人人影视原创翻译中英双语字幕.mp4\n真相捕捉.The.Capture.S01E01.中英字幕.HDTVrip.720p-人人影视.mp4\n毁灭战士：灭绝-2019_BD中英双字.mp4\n速度与激情：特别行动.1080p.HD美版中英双字\n美国恐怖故事.american.horror.story.S09E02.720p-天天字幕组.mp4\n致命女人.Why.Women.Kill.S01E04.中英字幕.WEBrip.720P-ANON.mp4\n月影杀痕.1080p.HD中英双字\n友情提示\n本站不存储任何资源内容，只对其它搜索引擎的结果做汇总、展示，是一个完全合法的搜索引擎系统。 网站不提供种子下载服务，也不对BT种子真实性及合法性负责，请用户注意甄别！\n友情链接\n百度 | 疼讯 | 网易 | 神马 | 谷歌\nCopyright @2021 老王磁力 关于我们 联系我们",
+          "contentFingerprint": "99550dd7b16eb8cab71ac16a99beb23f",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "2a01a03a919a2257",
+          "url": "https://d1gzkfbv62hj5e.cloudfront.net/",
+          "title": "d1gzkfbv62hj5e.cloudfront.net",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "",
+          "content": "Skip to content\n瓜老师の笔记\n未开通 VIP\n一起吃瓜！\n在线反馈 登录 更多\n未开通 VIP\n关闭菜单\n今日推荐\n至101章节[长篇连载:和亲侄女的真实叙事]总是忍不住射进去脑子里就是想让侄女怀x——来自海角社区的真实故事经历\n查看内容\n[长篇连载:发小老婆吸引我]想尝试推到发小老婆吸允那圆润饱满的大匈又怕搞出事——来自海角社区的真实故事经历\n查看内容\n64万粉丝抖音反差姐妹花清风皓月定制福利作品16部合集纯享版\n查看内容\n周排行\n周排行\n最新发布\nacfun神贴碧蓝航线独角兽娃娃x爱使用展示依旧动漫量\n2 小时 ago\n26万粉丝抖音网红小非洲超媚欲女包臀裙黑丝定制福利6分钟完整版\n2 小时 ago\n暴击cp粉抖音火热情侣崔暴尼陶恩益裂开女方实锤男方出轨惯犯\n1 天 ago\n卡车夫妻恩怨升级抖音卡车女汉子自曝被前夫威胁放出小视频\n1 天 ago\n大凉山彝族抢亲开火车现场短视频爆火网络伴娘被当街暴揍\n1 天 ago\n181万粉丝抖音网红喵多曦大杯微胖御姐制服定制福利3分7秒完整版\n1 天 ago\n22万粉丝抖音网红阿朱顶级平匈魅魔定制福利15分钟完整版\n1 天 ago\n116万粉丝抖音网红芃芃大人二次元嫩妹定制剧情福利3分25秒完整版\n1 天 ago\n38万粉丝抖音网红小优优子微胖反差御姐露背毛衣定制福利3分11秒完整版\n1 天 ago\n64万粉丝抖音网红芙仔肉丝JK制服定制福利5分钟完整版\n1 天 ago\nOnlyFans白虎御姐台北娜娜长篇作品惩罚出轨的妻子\n2 天 ago\n河南开封尉氏八房井当街抓小三事件原配街头怒怼出轨渣男\n2 天 ago\n说唱圈大瓜天才歌手小酷塌房前女友自曝被绿脚踏多只船睡粉事件\n2 天 ago\n河南安阳梁梁老师与轩轩爸爸的爱情故事小学老师爱上了有妇之夫\n2 天 ago\n126万粉丝抖音网红圈顶级美腿御姐qqny定制福利9分32秒完整版\n2 天 ago\n55万粉丝抖音网红琳铛魅魔御姐无内黑丝定制福利3分钟完整版\n2 天 ago\n160万粉丝抖音网红汤圆可甜了剧情定制惩罚迟到的女友7分33秒完整版\n2 天 ago\n503万粉丝抖音网红童锣烧反铲呢没qqny定制福利2分7秒完整版\n2 天 ago\n8万粉丝抖音网红小猫大王纯欲风嫩妹内衣定制福利外流\n2 天 ago\ncp粉末日抖音93万粉丝提提子自曝被绿实锤前男友出轨睡粉\n3 天 ago\n本网站仅提供予海外之华人成人使用，请依当地法律法规浏览。 本站由GLS Studio Collective(新加坡) 团队维护营运。 This website is intended for overseas Chinese adults only. Please comply with local laws and browse responsibly. Operated and maintained by the GLS Studio Collective, based in Singapore.如有隐私或版权问题请透过联络我们/ Contact Us｜支持团队：XLOG\n隐私政策 / Privacy Policy\n联系我们\n导航页面",
+          "contentFingerprint": "33d8b92b97c7f3047dc49b70eae3af5d",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "b67044bc69dbd418",
+          "url": "https://www.deepseek.com/",
+          "title": "DeepSeek | 深度求索",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "法务 & 安全. 反馈安全漏洞 透明度...",
+          "content": "获取 APP\n扫码下载 DeepSeek App\n中文EN\n中文EN\nDeepSeek V4.1 Flash 现已更新至 V4.1-Flash-1017 版本，项目开发能力提升显著，更低成本、更快速度完成任务；新增 API 支持网页搜索与抓取，欢迎测试和反馈\n探索未至之境\n深度思考智能搜索\n和 DeepSeek 对话API 开放平台Harness 桌面端",
+          "contentFingerprint": "a7a82810e4eef816e1e3251dfd54af75",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "728a0cef1e20a4fb",
+          "url": "https://www.iq.com/",
+          "title": "iQIYI - Watch Asian dramas shows movies animes Free online...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "Watch online free and latest Chinese dramas, Korean dramas, Thai dramas, variety shows, movies and animes with multiple subtitles and dubbing at your fingertips on iQIYI(iQ.com)! VIP unlock more hot shows and contnet. Enjoy in HD with on your mobile,...",
+          "content": "For You\nTrending\nDrama\nMovie\nVariety Show\nK-Station\nVietnam Dubbed\nThai Collection\nAnime\nKids\nDocumentary\nMore\nPopular Searches\nHistory\nHistory\nWatch Later\nLanguage\nMe\nLogin to watch trendy content\nLogin\nLogin/Signup\nWatch Later\nReservation\nSubtitle Translation\nMy Account\nLogout\nAPP\nAPP\nVIP privileges\nWatch on multiple devices1080PAdvanced viewingSkip AD\nVoucher Code\nFor You\nTrending\nDrama\nMovie\nVariety Show\nK-Station\nVietnam Dubbed\nThai Collection\nAnime\nKids\nDocumentary\nLogin/Signup\nMy Account\nEnglish\nHistory\nWatch Later\nReservation\nSubtitle Translation\nAbout iQIYI\nAbout us\nProducts and Services\nWays to Watch\nInvestor Relations\nCooperation\nAdvertise\nCorporate relations\nPreinstall Cooperation\nVIP Reseller Application\nHelp and support\nHelp and Feedback\nSecurity Response Center\nTerms of Service\nPrivacy Policy\nTerms of Service\nCookie settings\nDo Not Sell or Share My Information\niQIYI - Watch Asian dramas shows movies animes Free online - Streaming Korean drama, Chinese drama, Thai drama, with subtitles and dubbing – iQIYI | iQ.com\n9.82026TV-PG26 Episodes\nChinese MainlandDramaCostumeMandarin\n“River of No Return” is a historical drama directed by Zhang Li and An Wei. The series stars Cheng Yi (Mysterious Lotus Casebook, Love and Redemption), Lin Gengxin (Scarlet Heart, Princess Agents), Jiang Peiyao (Archives: The Nanyang Mystery), and Wu Xingjian (A Lifelong Journey).Adapted from the novel of the same name written by Ma Boyong, the story follows crown prince Zhu Zhanji, who is trapped in Nanjing and caught in a shocking conspiracy. Together with constable Wu Dingyuan, female doctor Su Jingxi, and junior official Yu Qian, he dodges layers of manhunt and travels all the way back to the capital via the Grand Canal within 15 days to receive the imperial edict. This drama will be available for streaming on iQiyi International (iQ.com).\nWatch Later\nWatch Later",
+          "contentFingerprint": "a60ff800fafa694182c0595d4abf643a",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "e8b39f0bff7d2304",
+          "url": "https://arrange.ciunamhn.cc/archives/21804/",
+          "title": "arrange.ciunamhn.cc/archives/21804",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "佩迪和侄子极致快感缠绵大战翘臀高抬被粗长肉棒猛烈抽插酒店大床上激烈狂干。画面里两个男人在白色大床上缠绵，一个仰躺双腿被高抬，另一个跪在身前双手按着腿根下身紧密交合抽送。你喜欢这个被侄子按着操的佩...",
+          "content": "",
+          "contentFingerprint": "ec9bfc9a4e70b150493c2967b03e94dd",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "81174ccff7b35ce2",
+          "url": "https://cj.sina.com.cn/articles/view/7879776328/1d5abd84806802kk5l",
+          "title": "柠萌老总为什么公开感谢肖战？一文看懂《小城良方》刘铮亮选角与表演...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "3 days ago · 柠萌影视创始人、《小城良方》总制片人苏晓在看片会及研讨会上公开感谢肖战，称其主动挑战复杂角色、卸下偶像光环，以素颜生活化表演让刘铮亮深入人心。 这一表态将肖战与《小城良方》的选角逻辑、表演方法论推至公众视野。",
+          "content": "",
+          "contentFingerprint": "1a1b3bbf5c486e993d66cc35481819a4",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "f0c3231fa73f6123",
+          "url": "https://k.sina.com.cn/article_7879995944_1d5af3228068038fmu.html",
+          "title": "柠萌老总破万现场感谢肖战：卸下偶像光环成就刘铮亮|爱奇艺|小城良方|...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "3 days ago · 在《小城良方》爱奇艺热度破万的庆祝活动上，柠萌老总公开感谢肖战“能够让刘铮亮落地，深入人心”；同场发言中，柠萌董事长还特别提到肖战卸下偶像光环、以素颜生活化表演塑造角色。 一、感谢发言的现场原话与语境",
+          "content": "",
+          "contentFingerprint": "cd07e2ffdb0472caf877818e5cc64f39",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "5924b2a7a3b5cfa5",
+          "url": "https://cj.sina.com.cn/articles/view/7879995944/1d5af3228068038fmv",
+          "title": "卸下偶像光环！柠萌老总为何公开感谢肖战？_新浪财经",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "3 days ago · 在《小城良方》爱奇艺热度破万的庆祝活动上，柠萌老总公开感谢肖战“能够让刘铮亮落地，深入人心”；同场发言中，柠萌董事长还特别提到肖战卸下偶像光环、以素颜生活化表演塑造角色。 一、感谢发言的现场原话与语境",
+          "content": "",
+          "contentFingerprint": "cd07e2ffdb0472caf877818e5cc64f39",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "00f4dca5297f8cf7",
+          "url": "https://k.sina.com.cn/article_7879923021_1d5ae154d06801qr6m.html",
+          "title": "柠萌影视总裁苏晓为何在研讨会上公开感谢肖战？|小城良方|刘铮亮|表演...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:37:55+00:00",
+          "snippet": "Nov 25, 2026 · 柠萌影视总裁苏晓在《小城良方》研讨会上公开感谢肖战，直接原因是肖战卸下偶像光环、以素颜生活化表演让刘铮亮深入人心，完成了从“天才医生”到“有缺陷却持续成长”的复杂角色塑造。",
+          "content": "",
+          "contentFingerprint": "4894a8572b5e1a5cf47e6bf81169fb8d",
+          "kind": "REPUBLISHED",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:37:55+00:00",
+      "searchFailed": false
+    },
+    {
+      "eventId": "evt-5fd22c94ce4d9e54",
+      "title": "儿童 流感疫苗",
+      "queries": [
+        "儿童 流感疫苗",
+        "儿童 流感疫苗 官方通报 声明 公告",
+        "儿童 流感疫苗 争议 质疑 回应 澄清",
+        "儿童 流感疫苗 背景 技术标准 规定 依据",
+        "儿童 流感疫苗 后续 调查 进展 处理结果"
+      ],
+      "sources": [
+        {
+          "sourceId": "fbe7717977c806e7",
+          "url": "https://m.youlai.cn/tjingbian/article/0DEA6CmABm5.html",
+          "title": "儿童流感疫苗什么时候打-有来医生",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "儿童流感疫苗一般在9月份到10月份的时候接种，可以在之后流感流行时起到预防作用，达到预防感染的效果，但应注意需在儿童身体状况良好时接种。",
+          "content": "有来医生\n儿童流感疫苗什么时候打\n朱芮儿科主任医师\n武汉大学中南医院三甲复旦榜 A++\n儿童流感疫苗一般在9月份到10月份的时候接种，可以在之后流感流行时起到预防作用，达到预防感染的效果，但应注意需在儿童身体状况良好时接种。\n流感是由于流感病毒入侵机体引起感染所导致的疾病，可导致喉炎、气管炎、肺炎等，可伴随发热、头痛、乏力等症状。流感疫苗可预防流行性感冒，在每年的冬季可能会出现流感流行的情况，所以要在冬天来临之前到医院接种才可以达到预防流感病毒的效果，通常在每年的9月份到10月份接种是比较好的。\n流感疫苗适用于6个月到8岁之间的儿童接种，首次接种应为2剂次，间隔应≥4周，可选择上臂三角肌或大腿前外侧接种，在接种后2-4周可产生保护效果，且在6-8个月后效果逐渐减退。\n在接种疫苗之前需注意，如果对疫苗中所含成分过敏者，需禁止接种，如果伴有疾病，需等疾病好转后进行接种。在接种后可能有局部出现硬结、红肿的表现，还可能出现发热、头晕、恶心呕吐等症状，一般症状较为轻微且可自己逐渐好转，无需过于担心。\n儿童流感疫苗在注射之后要做好伤口的卫生以及护理工作，避免在伤口愈合前碰水，避免伤口出现感染症状，不要吃辛辣和刺激性比较强的食物，还应充分休息，做好保暖等。\n2024-06-19\n本内容不能代替面诊，如有不适请尽快就医\n如您发现信息有误或更新不及时，请反馈 >\n小儿内科医生推荐",
+          "contentFingerprint": "98d4b55a462a7290fa2320328fbbf6d6",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "312d822c0083512e",
+          "url": "https://www.psmchina.cn/safe_medicines_information/safe_medicines_knowledge/jbcs/6123",
+          "title": "流感来袭！ 我可否接种流感疫苗",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "我可否接种流感疫苗？6月龄-8岁儿童：首次接种流感疫苗的该年龄段儿童应接种2剂次，间隔≥4周；以前接种过1剂或以上流感疫苗的儿童，则建议接种1剂。 9岁及以上儿童和成人：仅需接种1剂。",
+          "content": "WORKING TOGETHER TO PROTECT THE SAFETY OF YOUR PRESCRIPTION DRUGS.\n请登录 | 注册\n我是医生\n首页\n药品安全知识\n安全用药常识\n安全用药专题\n患者用药必读\n中药安全使用\n安全用药视频\n药品安全贮存\n网上购药指导\n用药交流\n药品安全动态\n国外用药安全时讯\n国外药物警戒快讯\n国内药品安全通报\n国内最新医药政策\n药物警戒\n知识速递\n科普园地\n精选推荐\n最新资讯\n活动会议\n志愿者风采\n首页\n> 药品安全知识\n> 安全用药常识\n> 基本常识\n流感来袭！我可否接种流感疫苗？\n发布日期：2021-10-02\n来源：PSM志愿者\n作者：惠州市第一人民医院 副主任药师 李燕青\n流感是流感病毒引起的对人类健康危害较重的呼吸道传染病。\n其抗原性易变，传播迅速，每年可引起季节性流行，在学校、托幼机构和养老院等人群聚集的场所可发生爆发疫情，全人群对流感普遍易感，孕妇、婴幼儿、老年人和慢性病患者等高危人群感染流感后危害更为严重。\n每年接种流感疫苗是预防流感的最有效手段，可显著降低接种者患流感和发生严重并发症的风险。\n今天我们来了解一下，哪些人需要接种？接种几次？需要注意什么？\n优先接种人群\n原则上，接种单位应为≥6月龄所有愿意接种疫苗且无禁忌症的人提供接种服务。国内外大量流感疾病负担的科学证据表明，不同人群患流感后的临床严重程度和结局不同，故我国推荐以下人群为优先接种对象：\n1、6月龄-5岁儿童：\n患流感后出现重症的风险高，流感住院负担重，应优先接种。\n2、孕妇或准备在流感季节怀孕的女性：\n国内外大量研究证实孕妇罹患流感后发生重症、死亡和不良妊娠结局的风险更高，国外对孕妇在孕期任何阶段接种流感疫苗的安全性证据充分。\n但由于国内缺乏孕妇接种流感疫苗的安全性评价数据，我国上市的部分流感疫苗产品说明书仍将孕妇列为禁忌症。\n我国《流感疫苗预防接种技术指南》（2019-2020）建议孕妇或准备在流感季节怀孕的女性接种流感疫苗，孕妇可在妊娠任何阶段接种。\n3、60岁以上老年人：\n患流感后死亡风险最高，是流感疫苗接种的重要目标人群。\n4、医务人员：\n是流感疫苗接种的重要优先人群，不仅可保障医务人员职业健康、院内感染控制的措施，还可维持流感流行季节医疗服务的正常运转，同时可有效减少医务人员将病毒传给流感高危人群的机会。\n5、慢性基础性疾病患者：\n心血管疾病（单纯高血压除外）、慢性呼吸系统疾病、肝肾功能不全、血液病、神经系统疾病、神经肌肉功能障碍、代谢性疾病（包括糖尿病）等慢性患者、患有免疫抑制病或免疫功能低下者，患流感后出现重症的风险很高，应优先接种。\n6、6月龄以下婴儿的家庭成员和看护人员：\n由于现有流感疫苗不可以直接给6月龄以下婴儿接种，该人群可通过母亲孕期接种和对婴儿的家庭成员和看护人员接种，以预防流感。\n接种次数\n目前我国批准上市的流感疫苗包括三价和四价灭活疫苗，其中：\n■ 三价可用于≥6月龄人群接种，包括0.25ml和0.5ml两种剂型；\n■ 四价可用于≥36月龄人群接种，为0.5ml剂型。\n对于不同年龄接种剂次也不同。\n6月龄-8岁儿童：首次接种流感疫苗的该年龄段儿童应接种2剂次，间隔≥4周；以前接种过1剂或以上流感疫苗的儿童，则建议接种1剂。\n9岁及以上儿童和成人：仅需接种1剂。\n不良反应\n接种流感疫苗可能会出现不良反应。\n常见负责主要表现为局部反应（接种部位红晕、肿胀、硬结、疼痛、烧灼感等）和全身反应（发热、头痛、头晕、寒战、头痛、肌痛、恶心、呕吐、腹泻等）。\n通常是轻微的，并在几天内自行消失。极少出现重度反应。\n接种注意事项\n1、如正在或近期曾使用过其他任何疫苗或药物，包括非处方药，请接种前告知接种医生。\n2、免疫抑制剂（如皮质类激素、化疗药或放射治疗）的使用可能影响接种后的免疫效果。\n3、服用流感抗病毒药物如奥司他韦预防和治疗期间可以接种流感疫苗。\n4、患伴有或不伴发热症状的轻中度急性疾病者期间严禁接种疫苗，在症状消退后再接种。\n5、流感疫苗需要每年接种。疫苗效果研究证实了重复接种的必要性。\n审稿专家：惠州市第一人民医院 副主任药师 谢海雄\n我要赞\n0个人觉得赞\n分享到：\n相关文章\n标签\n流感疫苗\n流感疫苗\n得了流感不可怕，缩短病程很重要！2024-10-29\n贴肚脐、不口服的感冒药——银胡感冒散2024-01-19\n流感来袭，家长应正确喂服抗流感病毒药物2024-01-19\n防治流感中药小妙招2024-01-09\n流感疫苗+新冠疫苗=双保险2022-11-07\n重点推荐\n1\n2\n3\n4\n5\n6\n热门动态\n周\n月\n年\n1\n2\n3\n4\n5\n6\n7\n8\n1\n2\n3\n4\n5\n6\n7\n8\n1\n2\n3\n4\n5\n6\n7\n8\n最新专家推荐 | 更多\n金少鸿\n研究员\n张继春\n主任药师\n张翠莲\n主任药师\n意见\n反馈\n返回\n顶部\n关于PSM | 联络我们 | 加入PSM志愿者 | 美国PSM | 印度PSM | 问题反馈\n免责声明 《中华人民共和国电信与信息服务业务经营许可证》编号：京ICP备16068672号\n京公网安备11010802009573号\n技术支持：深圳瑞麦科技有限公司",
+          "contentFingerprint": "384495c1f09bbb43f439f305c4eda21d",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "5dab64a46ac87c74",
+          "url": "https://m.jkzl.com/doctor/mip/mip_article.html?contentId=305935",
+          "title": "儿童流感疫苗接种年龄-健康之路",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "流感疫苗是预防流行性感冒病毒引起的流行性感冒的疫苗。所以流感疫苗很有必要接种。 每年冬春季节是流感的好发季节，在十月冬春季来临之前，接种流感疫苗可以很好地预防流行性感冒。",
+          "content": "儿童流感疫苗接种年龄\n2022-05-19\n熊晶\n南昌大学第一附属医院 全科 主任医师\n流感疫苗是预防流行性感冒病毒引起的流行性感冒的疫苗。\n流感病毒在自然界广泛存在，人群普遍易感，接种的年龄没有限制。\n中国疾病预防控制中心推荐的优先接种对象为：一、孕妇。二、6月龄以下的婴儿的家庭成员和看护人员。三、六月龄到五岁儿童。四、六十岁及以上的老年人。五、特定的慢性病患者。六、医务人员。\n流感病毒分为甲、乙、丙三种血清型，感染后临床表现为发热、头痛、全身无力，严重者可以累积到心肺重要脏器危及生命。所以流感疫苗很有必要接种。\n每年冬春季节是流感的好发季节，在十月冬春季来临之前，接种流感疫苗可以很好地预防流行性感冒。\n展开全部内容",
+          "contentFingerprint": "968db472620bf979af8b5b750bff3222",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "ok"
+        },
+        {
+          "sourceId": "413843aaa086c2e4",
+          "url": "https://www.bohe.cn/article/view/j7ovtxfj3kvnosy.html",
+          "title": "儿童流感疫苗打完会发烧吗-专家文章-博禾医生",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "儿童流感疫苗打完会发烧吗. 儿童接种流感疫苗后可能出现发热反应，但通常为短暂低热且能自行缓解。 流感疫苗引起的发热可能与疫苗激活免疫反应、个体体质差异、接种后护理不当、潜在感染或疫苗成分过敏等因素有关。",
+          "content": "",
+          "contentFingerprint": "f66405f899b4a431bbcc64f2cf407b6f",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "network-error"
+        },
+        {
+          "sourceId": "eb4bfb160ee8ef14",
+          "url": "https://www.mama.cn/z/art/3945027/",
+          "title": "流感疫苗注意事项 - 妈妈网百科",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "然而，通过每年接种流感疫苗，可以显著降低这种风险。 本文将详细介绍流感疫苗接种的注意事项、适用人群及其他相关信息，帮助家长更好地保护孩子的健康。 流感疫苗接种的注意事项.接种疫苗是保护儿童免受流感侵害的最有效手段之一。",
+          "content": "",
+          "contentFingerprint": "4777bdf7d92185b43823d38eb6c28b5a",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "a4516dd848c35228",
+          "url": "https://moment.rednet.cn/pc/content/646043/67/16308611.html",
+          "title": "为什么建议孩子的流感疫苗赶在10月底前打？_ 时刻_红网",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "专家提示，关于流感疫苗，有几个常见误区需要厘清。 第一，流感不是普通感冒。 流感可能引发肺炎、神经系统损伤、心脏损伤等并发症，儿童感染后并发症风险更高。 第二，流感疫苗不是打一次就终身管用。",
+          "content": "",
+          "contentFingerprint": "3d7e04a269d7e642156713dddcd7a0ef",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "17e40f530b8a45ac",
+          "url": "https://www.chinacdc.cn/jkyj/crb2/bl/lxxgm/jswj_lg/202511/P020251103515859581925.pdf",
+          "title": "《中国流感疫苗预防接种技术指南（2025 2026）》",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "以下人群禁止接种 LAIV: 1因使用药物、艾滋病毒感染等任何原因造成免疫功能低下者; 2长期使用含有阿司匹林或水杨酸成分药物治疗的儿童及青少年; 32~4 岁患有哮喘的儿童; 4妊娠女性; 5有格林-巴利综合征病史者; 6接种前 48 小时使用过奥司他韦、扎那米韦等抗 ...",
+          "content": "",
+          "contentFingerprint": "e35368d1ff574270d078d2baf06d44ae",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "4d78efd644dd382b",
+          "url": "https://www.chinacdc.cn/jkts/202609/t20260903_1839780.html",
+          "title": "中国疾病预防控制中心",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "Sep 3, 2026 · 若该年龄段儿童接种流感病毒减毒活疫苗，无论既往是否接种过流感疫苗，仅需接种1剂次。 对于9岁及以上儿童和成人，无论既往是否接种过流感疫苗，仅需接种1剂次。 通常接种流感疫苗2—4周后，可产生具有保护水平的抗体。",
+          "content": "",
+          "contentFingerprint": "6a5dedf070ebbe95cbcda5661a95176c",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "f4f6738fdaf771ec",
+          "url": "https://www.medsci.cn/guideline/show_article.do?id=10b171c005a20243",
+          "title": "2026-2027 AAP儿童流感的预防与控制建议：政策声明-指南&解读指南-Med...",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "本声明更新了美国儿科学会（AAP）关于在2026-2027年流感季节预防和治疗儿童流感时使用流感疫苗和抗病毒药物的建议。 AAP 建议所有无医学禁忌症的儿童从6个月大开始每年接种流感疫苗。",
+          "content": "",
+          "contentFingerprint": "8c444be0f8c02524e2e41c1179a83880",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        },
+        {
+          "sourceId": "541111369a2405ac",
+          "url": "https://guide.medlive.cn/index.php/guideline/35986",
+          "title": "2025-2026 AAP儿童流感的预防与控制建议：政策声明",
+          "publisher": "",
+          "publishedAt": null,
+          "retrievedAt": "2026-12-09T00:38:11+00:00",
+          "snippet": "Jul 29, 2025 · 引言 儿童流感感染危害 低龄及有基础病儿童易出现严重并发症 儿童在流感传播中起关键作用 儿童流感疫苗接种的重要性 2024-2025季接种率下降，需提升接种率 2025-2026流感季更新内容 美国可用疫苗均为三价 疫苗成分更新 治疗与预防建议简化",
+          "content": "",
+          "contentFingerprint": "773e87da1bcdda7f0e2caa932f22c2a9",
+          "kind": "UNKNOWN",
+          "reliability": "UNVERIFIED",
+          "credibility": 6,
+          "fetchStatus": "snippet-only"
+        }
+      ],
+      "claims": [],
+      "conflicts": [],
+      "unknowns": [],
+      "timeline": [],
+      "retrievedAt": "2026-12-09T00:38:11+00:00",
+      "searchFailed": false
+    }
+  ],
+  "revisionLog": [
+    {
+      "claimId": "3-r1-001",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "暴力发生在日本公共场所，受害者为中国公民；",
+      "after": "据现有材料，一名中国女性在日本遭陌生男子殴打（事件地点是否为公共场所未见明确说明，待核实）。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：主体部分可由标题/概述支持，「公共场所」无来源，须降确定性并显式标注待核实。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-002",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "嫌疑人已被控制，日方警方处置中；",
+      "after": "嫌疑人处置状态不明，需检索日本警方通报或当地媒体报道确认是否已逮捕/立案。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：这是关于案件法律状态的关键事实断言，无任何来源支持，且属于不可用常识填补的空缺，应作为补充检索项而非以陈述形式发布。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-003",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "中国大使馆介入要求严惩，保护中国公民；",
+      "after": "据报道中国大使馆已就该案介入（具体诉求内容与措辞未见来源，待核实）。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：「介入」有概述支持，但「要求严惩」与目的归因属外推，须降确定性。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-004",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "监控视频提供证据。",
+      "after": "标题提及「画面曝光」，或存在相关影像材料，但其来源（监控/路人拍摄）、内容与是否作为证据使用均未见说明。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：影像存在可部分推断，但「监控」性质与「证据」效力均无来源，属双重外推。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-005",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "REWRITE",
+      "before": "利益关系：受害者与嫌疑人之间是直接暴力冲突；",
+      "after": "据现有材料，嫌疑人为与受害者素不相识的陌生男子，实施单方面殴打；双方之间是否存在任何先前纠纷，材料未予说明。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：「冲突」一词与来源语义不符且可能误导定性，须改写为来源支持的单方面施暴表述，并显式标注纠纷动机未知。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-006",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "中国公民在日安全与日本警方保护义务之间存在张力；",
+      "after": "（分析框架，非事实断言）可从「外国公民人身安全诉求」与「东道国公共安全保障义务」的关系角度切入分析，但本案中二者是协作还是紧张，现有材料不足以判断。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：应重分类为分析框架而非 FACT，并明确其不可由现有证据确证。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-007",
+      "eventId": "3",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "外交层面有领事保护诉求。",
+      "after": "概述称中国大使馆已介入，是否构成正式领事保护诉求及其具体内容，待核实。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：属于对「介入」一词的语义升格，须降确定性。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-008",
+      "eventId": "3",
+      "path": "phaseSummary",
+      "action": "QUALIFY",
+      "before": "本事件是一起跨国暴力伤害案件，核心矛盾在于中国公民在日人身安全受到侵害与日本公共安全保护义务之间的张力。",
+      "after": "据现有材料，该事件为一名中国女性在日本遭陌生男子殴打致重伤、中国大使馆已介入的个案；本文从「公民海外安全—东道国保护义务」角度提出一种分析框架，该框架为解释性选择而非事实认定。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：事实部分可保留，定性框架部分须标明为分析视角。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-009",
+      "eventId": "3",
+      "path": "phaseSummary",
+      "action": "REWRITE",
+      "before": "对立统一规律可以揭示该矛盾的内在结构；",
+      "after": "（方法论声明，非事实断言）本文选用对立统一规律作为组织分析的框架，其解释效力未经经验检验。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：类型误标为 FACT；应改写为方法论声明，避免以事实口吻发布不可检验的主张。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-010",
+      "eventId": "3",
+      "path": "phaseSummary",
+      "action": "QUALIFY",
+      "before": "量变质变和否定之否定规律因缺乏历史过程和量化信息而不适用。",
+      "after": "因现有材料缺乏时间过程与量化数据，无法评估量变质变与否定之否定规律的适用性，故本文暂不采用。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：理由成立，但结论表述应区分「不适用」与「因信息不足无法评估」。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-011",
+      "eventId": "3",
+      "path": "phaseSummary",
+      "action": "REWRITE",
+      "before": "分析基于有限信息，置信度中等。",
+      "after": "分析仅基于一个搜索聚合页的标题与概述，无独立来源交叉验证，整体置信度为低（LOW）。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：与文档内部评级冲突，且缺乏支持中等置信度的依据，须统一为 LOW。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-012",
+      "eventId": "3",
+      "path": "unityOfOpposites.identity",
+      "action": "QUALIFY",
+      "before": "受害者与施暴者在日本公共场所发生接触，均处于日本法律和社会管理框架之下；",
+      "after": "受害者在日本境内遭侵害，案件（在无相反信息的情况下）适用日本属地管辖；事件具体场所性质待核实。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：「公共场所」无来源，管辖表述应标明为法律原则推断而非事实。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-013",
+      "eventId": "3",
+      "path": "unityOfOpposites.identity",
+      "action": "QUALIFY",
+      "before": "中国外交机构与日本警方围绕案件处置形成工作联系。",
+      "after": "中国大使馆已介入（据概述），其介入渠道与是否与日本警方形成直接工作联系，现有材料无从确认，需检索使馆公告或日方通报。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：无来源支持具体机构互动，且该链条是后文「外部压力」推论的前提，应作为补充检索项。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-014",
+      "eventId": "3",
+      "path": "unityOfOpposites.struggle",
+      "action": "QUALIFY",
+      "before": "施暴者对受害者实施暴力，造成严重伤害；",
+      "after": "施暴者对受害者实施暴力，造成严重伤害；（此为推断，尚无直接证据支持）",
+      "reason": "推断无直接来源支持，须降低确定性；复核：断言未超出概述所陈述的内容，作为转述性事实可保留；伤情最终认定仍以司法/医疗文书为准（见信息缺口）。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-015",
+      "eventId": "3",
+      "path": "unityOfOpposites.struggle",
+      "action": "QUALIFY",
+      "before": "中国大使馆要求日方严惩，对日本司法处置形成外部压力。",
+      "after": "中国大使馆已介入该案（据概述）；其是否提出惩处诉求、以及该介入对日方处置是否产生影响，现有材料无法证实。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：诉求内容与因果效果均为无来源推断，属高风险因果断言，须大幅降确定性。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-016",
+      "eventId": "3",
+      "path": "unityOfOpposites.particularity",
+      "action": "QUALIFY",
+      "before": "此事件特殊性在于受害者为中国公民，暴力行为引发外交介入，区别于日本国内普通治安案件。",
+      "after": "本案可观察的特征是受害人为中国公民且中国大使馆已介入；至于其与日本一般治安案件在处置或性质上有何实质差别，缺乏对照数据，暂不做判断。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：「区别于普通案件」为无基线的比较判断，须降确定性。",
+      "round": 1
+    },
+    {
+      "claimId": "3-r1-017",
+      "eventId": "3",
+      "path": "unityOfOpposites.universality",
+      "action": "QUALIFY",
+      "before": "任何国家都可能发生暴力犯罪，但涉及外国公民时往往引发领事保护和外交交涉，这是国际关系中的普遍现象。",
+      "after": "涉外刑事案件在部分情形下会引发领事保护与外交交涉，但触发条件与频率需要比较案例或领事实践数据支撑，本文暂不作普遍性断言。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：为无引证的全称概括，需补充领事保护实践或案例统计后方可保留。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-001",
+      "eventId": "5",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "影视公司高管公开表扬演员，属于行业评价；",
+      "after": "据给定事件概述，柠萌影视创始人曾公开感谢/表扬肖战，该表态可被视为制作方对演员的正面评价；但该表述仅见于事件概述，未获原始报道或官方渠道佐证，sourceUrl 与事件不匹配，事实待核实。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：来源只能支持『有公开表态』这一层，且来源本身未经核实；分类判断属于分析框架，不应以事实句呈现。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-003",
+      "eventId": "5",
+      "path": "materialContent",
+      "action": "REWRITE",
+      "before": "肖战作为主演，其表演被认可。",
+      "after": "据事件概述，柠萌影视创始人在公开场合表示肖战的表演使角色深入人心；这属于制作方对主演的正面公开评价，其是否为行业或观众的普遍认可，材料不足以判断。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：把利益相关方的单方表态表述为『被认可』，是对证据强度的放大；必须限定为『制作方一方的评价』。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-004",
+      "eventId": "5",
+      "path": "materialContent",
+      "action": "QUALIFY",
+      "before": "利益关系：制作方与演员之间是合作关系，表扬可能有助于宣传。",
+      "after": "制作方与演员在作品上存在合作关系；在此类合作中，公开表扬客观上可能起到宣传作用，但这只是一种可能的机制假设，材料未提供该表述确实产生宣传效果的证据，也不排除其他动机。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：已有『可能』限定，方向正确，但需要更明确地标注为未经验证的机制假设，并补充竞争性解释。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-005",
+      "eventId": "5",
+      "path": "phaseSummary",
+      "action": "REWRITE",
+      "before": "该事件的核心机制是：演员表演质量推动作品热度与商业成功，引发制作方公开感谢，而感谢本身具有宣传功能，可能进一步强化作品热度和演员声誉，形成正反馈循环。",
+      "after": "一种可能的解释是：作品的播出表现与制作方的公开肯定之间存在相互强化的关系，即良好的播出反馈可能促成制作方公开致谢，而公开致谢在客观上可能进一步扩大作品与演员的曝光。该链条各环节均缺乏材料支撑，属待检验的假设，不能作为『核心机制』断言。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：把未经验证的多元因果链表述为『核心机制』，且用自建模型充当论据，属于以模型替代证据，必须降格为假设性表述。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-007",
+      "eventId": "5",
+      "path": "phaseSummary",
+      "action": "QUALIFY",
+      "before": "对立统一规律主要体现在制作方与演员在利益一致基础上的合作与潜在张力。",
+      "after": "材料呈现的是制作方与演员在作品成功上的公开一致表态，可据此讨论其利益一致的一面；至于是否存在潜在张力，材料未提供任何证据，只能作为未经证实的推测提出。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：『潜在张力』无来源支持，且与材料呈现的单向正面信息不符，须明确标注为推测。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-008",
+      "eventId": "5",
+      "path": "unityOfOpposites.identity",
+      "action": "QUALIFY",
+      "before": "制作方与演员在作品成功上利益一致：演员的表演贡献是作品热度的重要基础，制作方的感谢是对这一贡献的认可，双方共同依赖作品的成功实现各自利益。",
+      "after": "从材料可见，制作方对主演的表演给予公开肯定，双方在作品取得良好市场表现这一点上利益一致；至于表演对作品热度的实际贡献程度，材料仅有制作方一方的说法，不足以作为客观结论。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：利益一致的部分成立，但因果贡献部分仅有利益相关方口径，须降级。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-009",
+      "eventId": "5",
+      "path": "unityOfOpposites.struggle",
+      "action": "QUALIFY",
+      "before": "材料未直接呈现对抗，但制作方与演员在利益分配、创作主导权等方面可能存在潜在张力；",
+      "after": "材料中未出现任何冲突或分歧的描述。制作方与演员之间是否存在利益分配或创作主导权方面的张力，本材料完全没有涉及，属未被证实的推测，不应作为分析结论的组成部分。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：零证据的推测，虽已用『可能』限定，但仍需显式标注为无材料支撑的猜想，不得用于支撑辩证结论。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-010",
+      "eventId": "5",
+      "path": "unityOfOpposites.struggle",
+      "action": "REWRITE",
+      "before": "公开感谢可能是一种缓和或引导舆论的方式。",
+      "after": "（假设）若制作方与演员或外部舆论之间存在未公开的紧张关系，公开感谢也可能兼具缓和关系或引导舆论的功能；但本材料中不存在任何紧张关系的迹象，该说法纯属思辨性假设，不得作为对本事件动机的判断。",
+      "reason": "推断无直接来源支持，须降低确定性；复核：动机归因若无直接证据，只能是假设，且必须先说明其前提（存在对抗）在本案中并不成立。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-011",
+      "eventId": "5",
+      "path": "unityOfOpposites.particularity",
+      "action": "QUALIFY",
+      "before": "娱乐行业中的公开表扬具有宣传功能，不同于一般职场认可，它直接面向公众和潜在商业伙伴，带有市场策略性质。",
+      "after": "娱乐行业的公开表态具有传播属性，客观上会同时触达公众与合作方，因而可能附带宣传效果；但这只是对行业一般情形的概括，本材料未提供本次表态具有市场策略意图的任何证据。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：以未经来源支持的行业通识替代本案证据，须明确其通识属性并剥离对本案意图的暗示。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-012",
+      "eventId": "5",
+      "path": "unityOfOpposites.universality",
+      "action": "QUALIFY",
+      "before": "在商业合作中，合作方之间既相互依赖又存在利益博弈，表扬与感谢往往是维持合作关系、促进后续合作的常见手段。",
+      "after": "一般而言，商业合作方之间既有共同利益，也可能在具体条款上存在分歧，公开的相互肯定在客观上有利于关系维护；但这是对商业合作的一般性概括，本材料未提供适用于本事件的具体证据。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：属通识性概括而非本案证据，可用于框定讨论，但不能作为对本案的事实认定。",
+      "round": 1
+    },
+    {
+      "claimId": "5-r1-015",
+      "eventId": "5",
+      "path": "dataValidation.issues",
+      "action": "QUALIFY",
+      "before": "来源单一，仅为事件概述，无外部佐证",
+      "after": "材料仅为一段事件概述，无任何外部佐证；且所列 sourceUrl 指向与该事件无关的微博搜索页，实际上不存在可回溯到本事件的来源。",
+      "reason": "事实陈述未见来源支持，须标注为待核实；复核：指认方向正确但强度不足，需补入来源错配这一更严重的事实。",
+      "round": 1
+    }
+  ],
+  "publicationGate": {
+    "decision": "DEGRADE",
+    "reasons": [
+      "3-r1-001 无来源支持：暴力发生在日本公共场所，受害者为中国公民；",
+      "3-r1-002 无来源支持：嫌疑人已被控制，日方警方处置中；",
+      "3-r1-003 无来源支持：中国大使馆介入要求严惩，保护中国公民；",
+      "3-r1-004 无来源支持：监控视频提供证据。",
+      "3-r1-005 无来源支持：利益关系：受害者与嫌疑人之间是直接暴力冲突；",
+      "3-r1-006 无来源支持：中国公民在日安全与日本警方保护义务之间存在张力；",
+      "3-r1-007 无来源支持：外交层面有领事保护诉求。",
+      "3-r1-008 无来源支持：本事件是一起跨国暴力伤害案件，核心矛盾在于中国公民在日人身安全受到侵害与日本公共",
+      "3-r1-009 无来源支持：对立统一规律可以揭示该矛盾的内在结构；",
+      "3-r1-010 无来源支持：量变质变和否定之否定规律因缺乏历史过程和量化信息而不适用。",
+      "3-r1-011 无来源支持：分析基于有限信息，置信度中等。",
+      "3-r1-012 无来源支持：受害者与施暴者在日本公共场所发生接触，均处于日本法律和社会管理框架之下；",
+      "3-r1-013 无来源支持：中国外交机构与日本警方围绕案件处置形成工作联系。",
+      "3-r1-015 无来源支持：中国大使馆要求日方严惩，对日本司法处置形成外部压力。",
+      "3-r1-019 无来源支持：缺少施暴动机信息",
+      "3-r1-020 无来源支持：缺少日本警方处置细节",
+      "3-r1-021 无来源支持：缺少事件后续进展",
+      "3-r1-022 无来源支持：缺少类似事件背景数据",
+      "5-r1-001 无来源支持：影视公司高管公开表扬演员，属于行业评价；",
+      "5-r1-002 无来源支持：《小城良方》热度破万，商业成功；",
+      "5-r1-003 无来源支持：肖战作为主演，其表演被认可。",
+      "5-r1-006 无来源支持：材料仅提供结果性信息，缺乏量变质变和否定之否定过程的数据，因此后两条规律不适用；",
+      "5-r1-007 无来源支持：对立统一规律主要体现在制作方与演员在利益一致基础上的合作与潜在张力。",
+      "5-r1-008 无来源支持：制作方与演员在作品成功上利益一致：演员的表演贡献是作品热度的重要基础，制作方的感",
+      "5-r1-011 无来源支持：娱乐行业中的公开表扬具有宣传功能，不同于一般职场认可，它直接面向公众和潜在商业伙",
+      "5-r1-012 无来源支持：在商业合作中，合作方之间既相互依赖又存在利益博弈，表扬与感谢往往是维持合作关系、",
+      "5-r1-013 无来源支持：信息有限，分析基于单一来源，可信度低。",
+      "5-r1-014 无来源支持：缺乏具体数据支持（如热度破万的计算方式、时间范围）",
+      "5-r1-015 无来源支持：来源单一，仅为事件概述，无外部佐证",
+      "5-r1-016 无来源支持：无法验证表扬的真实动机和后续影响",
+      "仅有转载来源（10 条），无原始或独立来源"
+    ],
+    "blockingClaims": [],
+    "degradedClaims": [
+      "3-r1-001 无来源支持：暴力发生在日本公共场所，受害者为中国公民；",
+      "3-r1-002 无来源支持：嫌疑人已被控制，日方警方处置中；",
+      "3-r1-003 无来源支持：中国大使馆介入要求严惩，保护中国公民；",
+      "3-r1-004 无来源支持：监控视频提供证据。",
+      "3-r1-005 无来源支持：利益关系：受害者与嫌疑人之间是直接暴力冲突；",
+      "3-r1-006 无来源支持：中国公民在日安全与日本警方保护义务之间存在张力；",
+      "3-r1-007 无来源支持：外交层面有领事保护诉求。",
+      "3-r1-008 无来源支持：本事件是一起跨国暴力伤害案件，核心矛盾在于中国公民在日人身安全受到侵害与日本公共",
+      "3-r1-009 无来源支持：对立统一规律可以揭示该矛盾的内在结构；",
+      "3-r1-010 无来源支持：量变质变和否定之否定规律因缺乏历史过程和量化信息而不适用。",
+      "3-r1-011 无来源支持：分析基于有限信息，置信度中等。",
+      "3-r1-012 无来源支持：受害者与施暴者在日本公共场所发生接触，均处于日本法律和社会管理框架之下；",
+      "3-r1-013 无来源支持：中国外交机构与日本警方围绕案件处置形成工作联系。",
+      "3-r1-015 无来源支持：中国大使馆要求日方严惩，对日本司法处置形成外部压力。",
+      "3-r1-019 无来源支持：缺少施暴动机信息",
+      "3-r1-020 无来源支持：缺少日本警方处置细节",
+      "3-r1-021 无来源支持：缺少事件后续进展",
+      "3-r1-022 无来源支持：缺少类似事件背景数据",
+      "5-r1-001 无来源支持：影视公司高管公开表扬演员，属于行业评价；",
+      "5-r1-002 无来源支持：《小城良方》热度破万，商业成功；",
+      "5-r1-003 无来源支持：肖战作为主演，其表演被认可。",
+      "5-r1-006 无来源支持：材料仅提供结果性信息，缺乏量变质变和否定之否定过程的数据，因此后两条规律不适用；",
+      "5-r1-007 无来源支持：对立统一规律主要体现在制作方与演员在利益一致基础上的合作与潜在张力。",
+      "5-r1-008 无来源支持：制作方与演员在作品成功上利益一致：演员的表演贡献是作品热度的重要基础，制作方的感",
+      "5-r1-011 无来源支持：娱乐行业中的公开表扬具有宣传功能，不同于一般职场认可，它直接面向公众和潜在商业伙",
+      "5-r1-012 无来源支持：在商业合作中，合作方之间既相互依赖又存在利益博弈，表扬与感谢往往是维持合作关系、",
+      "5-r1-013 无来源支持：信息有限，分析基于单一来源，可信度低。",
+      "5-r1-014 无来源支持：缺乏具体数据支持（如热度破万的计算方式、时间范围）",
+      "5-r1-015 无来源支持：来源单一，仅为事件概述，无外部佐证",
+      "5-r1-016 无来源支持：无法验证表扬的真实动机和后续影响",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源",
+      "仅有转载来源（10 条），无原始或独立来源"
+    ]
+  }
+}
