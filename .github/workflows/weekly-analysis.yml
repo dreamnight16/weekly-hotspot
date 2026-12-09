@@ -28,7 +28,6 @@ jobs:
         with:
           repository: dreamnight16/Blog-mizuki
           path: blog
-          token: ${{ secrets.BLOG_PAT }}
 
       - name: Run weekly analysis
         env:
@@ -50,7 +49,27 @@ jobs:
             git push
           fi
 
+      - name: Check Blog PAT
+        id: blog_pat
+        env:
+          BLOG_PAT: ${{ secrets.BLOG_PAT }}
+        run: |
+          if [ -z "$BLOG_PAT" ]; then
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          status=$(curl -sS -o /dev/null -w "%{http_code}" \
+            -H "Authorization: Bearer $BLOG_PAT" \
+            https://api.github.com/repos/dreamnight16/Blog-mizuki)
+          if [ "$status" = "200" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::BLOG_PAT cannot access Blog-mizuki (HTTP $status); blog post is skipped."
+          fi
+
       - name: Push to Blog-mizuki
+        if: steps.blog_pat.outputs.available == 'true'
         working-directory: blog
         run: |
           git config user.name "weekly-bot"

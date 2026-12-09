@@ -134,7 +134,7 @@ python weekly-cli/evaluation/holdout.py
 
 ### 自動執行
 
-`.github/workflows/weekly-analysis.yml` 每週執行，把結果寫入 Blog-mizuki。可選 GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。
+`.github/workflows/weekly-analysis.yml` 每週執行，把結果寫入 Blog-mizuki。可選 GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。如果 `BLOG_PAT` 缺失或無法讀取 `Blog-mizuki`，跳過部落格推送，Web 資料仍會提交。
 
 ## 技術棧
 

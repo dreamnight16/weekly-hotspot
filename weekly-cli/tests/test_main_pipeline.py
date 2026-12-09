@@ -5,6 +5,11 @@ import main
 from schema import DialecticalUnfolding, EvidenceDossier, SourceRecord
 
 
+class TestResidualRiskWiring:
+    def test_scanner_is_imported(self):
+        assert main.scan_residual_risk({}) == []
+
+
 class TestPromptSetVersion:
     def test_is_stable(self):
         assert main._prompt_set_version() == main._prompt_set_version()

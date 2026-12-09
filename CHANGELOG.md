@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- 周报生成：补上 `scan_residual_risk` 导入；`uv.lock` 对齐 0.5.0；
+  Blog-mizuki checkout 不再依赖 `BLOG_PAT`，PAT 不可用时跳过博客推送，
+  Web 数据仍会提交。
+
 ### Changed
 
 - DNDL vendor 升级到 2.0.1（`e5327c9`）：焦点环改用 `--sys-focus-ring`，

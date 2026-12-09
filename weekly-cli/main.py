@@ -55,7 +55,13 @@ from narrative.article import (
     generate_narrative_article,
 )
 from narrative.revision import apply_revisions, summarise_records
-from quality import is_quality_event, publication_gate, sanitize_narrative, scan_text_risk
+from quality import (
+    is_quality_event,
+    publication_gate,
+    sanitize_narrative,
+    scan_residual_risk,
+    scan_text_risk,
+)
 from evidence.claims import extract_claims
 from evidence.collector import collect_dossier, dossier_to_text
 from evidence.store import has_new_information, load_recent_dossiers, save_dossiers
