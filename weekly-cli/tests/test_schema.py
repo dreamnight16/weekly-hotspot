@@ -122,6 +122,12 @@ class TestPhaseModels:
         )
         assert ci.overallContradictionLandscape == "整体格局"
 
+    def test_interest_intensity_clamped_to_schema_scale(self):
+        # Phase 2 has been observed returning 6-9 on a 1-5 field.
+        assert InterestStructure(intensity=8).intensity == 5
+        assert InterestStructure(intensity=0).intensity == 1
+        assert InterestStructure(intensity="高").intensity == 3
+
     def test_dialectical_unfolding(self):
         du = DialecticalUnfolding(
             phaseSummary="总结",

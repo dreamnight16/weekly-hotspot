@@ -234,6 +234,20 @@ class InterestStructure(BaseModel):
     relationshipType: str = "现实对抗"  # 现实对抗 | 潜在差异 | 共同利益
     evidenced: bool = False
 
+    @model_validator(mode="before")
+    @classmethod
+    def _clamp_intensity(cls, data: Any) -> Any:
+        """Clamp the model's 1-10 intensity onto the schema's 1-5 scale."""
+        if not isinstance(data, dict):
+            return data
+        clone = dict(data)
+        try:
+            value = int(round(float(clone.get("intensity", 3))))
+        except (TypeError, ValueError):
+            value = 3
+        clone["intensity"] = max(1, min(5, value))
+        return clone
+
 
 class ClassPosition(BaseModel):
     """Class position analysis in production relations."""
