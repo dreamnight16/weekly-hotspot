@@ -103,6 +103,26 @@ class TestVerifyAndReviseEvent:
         assert "可能希望" in revised["materialContent"]
         assert claims and records
 
+    def test_revision_result_can_replace_the_source_event(self):
+        """The pipeline rewrites each event with the returned analysis.
+
+        apply_revisions mutates in place, so returning the original object made
+        the caller clear the event it was about to replace.  W50 lost both
+        surviving events this way.
+        """
+        analysis = {"materialContent": "车企希望通过主动通报控制舆论，避免召回。"}
+        revised, _claims, _records = main._verify_and_revise_event(
+            event_analysis=analysis,
+            dossier=None,
+            event_id="e1",
+            round_no=1,
+            empirical_client=None,
+            log=main.logger,
+        )
+        analysis.clear()
+        analysis.update(revised)
+        assert analysis["materialContent"]
+
     def test_merges_reviewer_verdict(self):
         analysis = {"title": "事件", "summary": "概述", "materialContent": "该企业发布了召回公告。"}
         client = MagicMock()

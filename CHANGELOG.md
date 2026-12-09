@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - 周报生成：补上 `scan_residual_risk` 导入；`uv.lock` 对齐 0.5.0；
   Blog-mizuki checkout 不再依赖 `BLOG_PAT`，PAT 不可用时跳过博客推送，
   Web 数据仍会提交。
+- 修订循环：`apply_revisions` 原地修改并返回同一字典，调用方随后
+  `clear()` 会把待替换的事件清空。改为对副本应用修订，W50 两条留存事件不再丢失。
 
 ### Changed
 

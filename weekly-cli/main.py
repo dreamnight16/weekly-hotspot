@@ -14,6 +14,7 @@ Output: WeeklyIssue JSON + five-phase Markdown article
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import logging
 import re
@@ -64,7 +65,7 @@ from quality import (
 )
 from evidence.claims import extract_claims
 from evidence.collector import collect_dossier, dossier_to_text
-from evidence.store import has_new_information, load_recent_dossiers, save_dossiers
+from evidence.store import load_recent_dossiers, save_dossiers
 from schema import (
     WeeklyIssue,
     PhenomenonGrasping,
@@ -75,7 +76,6 @@ from schema import (
     EvidenceTrace,
     IssueMetadata,
 )
-from search import search_event
 from tracking.events import assign_event_identity, track_changes
 from utils import get_week_id, get_week_range
 
@@ -537,7 +537,12 @@ def _verify_and_revise_event(
 
             apply_review_verdicts(claims, challenges)
 
-    revised, records = apply_revisions(event_analysis, claims, round_no=round_no)
+    # apply_revisions mutates its argument and returns the same dict.  The
+    # caller replaces the stored event with the result, so returning the
+    # original would let it clear the object it is about to read.
+    revised, records = apply_revisions(
+        copy.deepcopy(event_analysis), claims, round_no=round_no,
+    )
     if records:
         log.info("    已修订断言: %s", summarise_records(records))
     return revised, claims, records
