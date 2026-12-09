@@ -117,26 +117,63 @@ def _source_url(event: dict) -> str:
     return match.group(1).strip() if match else ""
 
 
+def _title_key(value: object) -> str:
+    """Normalise a headline for identity fallback across model rewrites."""
+    return " ".join(str(value or "").split())
+
+
+def _dossier_for_event(event: dict, dossiers: dict | None):
+    """Find the evidence file for an event after model phases rewrite its id.
+
+    Phase 2 returns events with fresh numeric ids and no eventId, while
+    Phase 0.5 keys dossiers by the stable eventId.  A title match is the
+    fallback that keeps the evidence attached to the event it was gathered
+    for.
+    """
+    if not dossiers:
+        return None
+    event_id = str(event.get("eventId") or event.get("id") or "")
+    dossier = dossiers.get(event_id)
+    if dossier is not None:
+        return dossier
+
+    title = _title_key(event.get("title"))
+    if not title:
+        return None
+    for candidate in dossiers.values():
+        if _title_key(getattr(candidate, "title", "")) == title:
+            return candidate
+    return None
+
+
 def _carry_source_urls(events: list[dict], raw_events: list[dict]) -> list[dict]:
-    """Preserve scraper provenance when a model returns a new event shape."""
+    """Preserve scraper provenance when a model returns a new event shape.
+
+    The model may renumber ids and drop eventId between phases.  Carry the
+    stable identity along with the source URL so later phases can still find
+    the dossier gathered in Phase 0.5.
+    """
     by_id = {
-        str(event.get("id")): _source_url(event)
+        str(event.get("id")): event
         for event in raw_events
-        if event.get("id") and _source_url(event)
+        if event.get("id")
     }
     by_title = {
-        str(event.get("title", "")).strip(): _source_url(event)
+        _title_key(event.get("title")): event
         for event in raw_events
-        if str(event.get("title", "")).strip() and _source_url(event)
+        if _title_key(event.get("title"))
     }
     carried: list[dict] = []
     for event in events:
         item = dict(event)
+        source = by_id.get(str(item.get("id"))) or by_title.get(
+            _title_key(item.get("title"))
+        )
         item["sourceUrl"] = (
-            by_id.get(str(item.get("id")), "")
-            or by_title.get(str(item.get("title", "")).strip(), "")
-            or _source_url(item)
-        ) or None
+            _source_url(source) if source is not None else ""
+        ) or _source_url(item) or None
+        if source is not None and not item.get("eventId"):
+            item["eventId"] = source.get("eventId")
         carried.append(item)
     return carried
 
@@ -225,8 +262,7 @@ def _parallel_analyze(
     """
 
     def _analyze_one(idx: int, event: dict) -> tuple[int, dict | None]:
-        event_id = str(event.get("eventId") or event.get("id") or "")
-        dossier = (dossiers or {}).get(event_id)
+        dossier = _dossier_for_event(event, dossiers)
         dossier_text = None
         if dossier is not None:
             dossier_text = dossier_to_text(dossier, max_chars=4000)
@@ -829,7 +865,7 @@ def main(argv: list[str] | None = None) -> None:
                 continue
             revised, claims, records = _verify_and_revise_event(
                 event_analysis=event,
-                dossier=dossiers.get(event_id),
+                dossier=_dossier_for_event(event, dossiers),
                 event_id=event_id,
                 round_no=round_no,
                 empirical_client=empirical_client,
@@ -837,6 +873,8 @@ def main(argv: list[str] | None = None) -> None:
             )
             event.clear()
             event.update(revised)
+            if event_id:
+                event["eventId"] = event.get("eventId") or event_id
             claims_by_event[event_id] = claims
             revision_log.extend(records)
 

@@ -182,3 +182,40 @@ class TestClusterEvents:
 
     def test_empty_input(self):
         assert main._cluster_events([], main.logger) == []
+
+
+class TestDossierLookup:
+    def test_matches_stable_event_id(self):
+        dossier = EvidenceDossier(eventId="E-1", title="事件")
+        assert main._dossier_for_event(
+            {"eventId": "E-1", "id": "1"}, {"E-1": dossier}
+        ) is dossier
+
+    def test_falls_back_to_title_when_model_renumbers(self):
+        dossier = EvidenceDossier(eventId="E-1", title="纽约又有2名亚裔遇袭")
+        assert main._dossier_for_event(
+            {"id": "1", "title": "纽约又有2名亚裔遇袭"}, {"E-1": dossier}
+        ) is dossier
+
+    def test_title_match_ignores_extra_whitespace(self):
+        dossier = EvidenceDossier(eventId="E-1", title="事件 标题")
+        assert main._dossier_for_event(
+            {"id": "1", "title": " 事件\n标题 "}, {"E-1": dossier}
+        ) is dossier
+
+    def test_returns_none_without_a_match(self):
+        dossier = EvidenceDossier(eventId="E-1", title="事件")
+        assert main._dossier_for_event({"id": "9", "title": "别的"}, {"E-1": dossier}) is None
+
+
+class TestCarrySourceUrls:
+    def test_inherits_event_id_from_title_match(self):
+        raw = [{
+            "id": "raw-1",
+            "eventId": "E-1",
+            "title": "事件",
+            "sourceUrl": "https://example.com/a",
+        }]
+        carried = main._carry_source_urls([{"id": "1", "title": "事件"}], raw)
+        assert carried[0]["eventId"] == "E-1"
+        assert carried[0]["sourceUrl"] == "https://example.com/a"

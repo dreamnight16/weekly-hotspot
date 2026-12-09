@@ -14,6 +14,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Web 数据仍会提交。
 - 修订循环：`apply_revisions` 原地修改并返回同一字典，调用方随后
   `clear()` 会把待替换的事件清空。改为对副本应用修订，W50 两条留存事件不再丢失。
+- 证据档案关联：Phase 2 会把事件 id 重编号并丢掉 `eventId`，Phase 3 因此
+  找不到 Phase 0.5 建立的档案，W50 的 5 个事件全部因“无证据档案”被质量门禁剔除。
+  `_carry_source_urls` 现在保留稳定身份，Phase 3 与 3.5 按 id / eventId / 标题
+  回退查找档案；修订后仍保留事件 id。
 
 ### Changed
 
