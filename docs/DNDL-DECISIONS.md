@@ -23,7 +23,7 @@
 
 ## 结构与信息架构
 
-路由保持不变，仍为 4 类页面：`/`、`/week/{id}/`、`/method/`、`/quality/`，静态生成 17 期（2026-W21 至 2026-W51）。
+路由保持不变，仍为 4 类页面：`/`、`/week/{id}/`、`/method/`、`/quality/`，静态生成 16 期（2026-W21 至 2026-W51，按 `web/src/data/weekly/*.json` 实际文件数），连首页、方法页与评测页共 19 页。
 
 `web/src/layouts/BaseLayout.astro` 重写为 DNDL 4.0 外壳：`dndl-topbar[data-surface="ink"]` 顶栏（内联品牌标志、格物 · Dianalyze、期次 / 方法 / 评测导航、移动端抽屉按钮）、`dialog.dndl-drawer#mobile-menu`、`.dndl-skip-link`、`main#main`、`.dndl-footer[data-surface="ink"]` 三栏页脚与底栏、`dialog#dn-reader` 专注阅读对话框。旧侧栏、顶栏与主题切换按钮已删除。保留的原生脚本行为：`details.hs-ev` 展开时把对应面板移入专注阅读对话框、关闭时移回原位置；Esc 关闭当前展开的事件与对话框并把焦点归还到 `summary`；地址栏 hash 指向折叠事件时自动展开。
 
@@ -46,9 +46,9 @@
 
 ## 验收
 
-- 构建：源文件在 `C:\dev\m-astro-build\weekly` 做逐文件哈希比对，`src/` 与 `public/` 与仓库一致（0 差异）；`npm ci` 后执行 `npm run build`，退出码 0，生成 19 页（17 期 + 首页 + 方法 + 评测）。固定层更新到 44ae52b 后重新构建，退出码 0，仍为 19 页。
-- 真实浏览器：本地静态服务（4412）访问构建产物，`F:/dev/tools/shot.mjs` 在 1440×900 与 390×844 下取证。共 8 张：`home-1440`、`week-1440`、`method-1440`、`quality-1440`、`home-390`、`week-390`、`method-390`、`quality-390`（图片均在 `docs/screenshots/dndl4/`）。每页 `scrollWidth` 等于视口宽度、无横向溢出，Noto Sans SC / Saira / IBM Plex Mono 均 loaded，404 与 console error 均为 0，超宽元素列表为空。已逐张打开检查构图、裁切与移动端折叠。
+- 构建：源文件逐文件哈希比对一致后在独立构建目录执行 `npm ci` 与 `npm run build`，退出码 0，生成 19 页（16 期 + 首页 + 方法 + 评测）。固定层更新到 44ae52b 后重新构建，退出码 0，仍为 19 页。
+- 真实浏览器：本地静态服务访问构建产物，在 1440×900 与 390×844 下截图取证。共 8 张：`home-1440`、`week-1440`、`method-1440`、`quality-1440`、`home-390`、`week-390`、`method-390`、`quality-390`（图片均在 `docs/screenshots/dndl4/`）。每页 `scrollWidth` 等于视口宽度、无横向溢出，Noto Sans SC / Saira / IBM Plex Mono 均 loaded，404 与 console error 均为 0，超宽元素列表为空。已逐张打开检查构图、裁切与移动端折叠。
 - 溢出修复：390 宽的 `/week/2026-w51/` 首轮截图出现 `scrollWidth=807`；定位到九维评分摘要中较长的 `.hs-chip` 被 `white-space: nowrap` 撑开。将 `.hs-chip` 改为 `min-width: 0; white-space: normal; overflow-wrap: anywhere` 后重建重拍，`scrollWidth=390`。
 - 交互与无障碍：390 宽移动端抽屉可打开，关闭按钮在 ink 抽屉头部透明可见（固定层 44ae52b 修复，本仓库未写覆盖样式）；`data-hs-zoom`、`data-dn-panel` 与各阶段锚点、专注阅读对话框脚本保留。
-- 静态审计：`node F:/dev/tools/audit-dndl4.mjs F:/dev/repos/weekly-hotspot` 退出码 0，error 0、warning 0；旧前缀、旧固定层目录与旧设计文档引用的手工检索结果均为 0。
-- 未验证项：本仓库 Python 管线与测试未改动，未在本次迁移中重跑；F: 盘本地 `node_modules` 安装受环境限制，构建在字节一致的 C: 镜像目录执行。
+- 静态审计：用 DNDL 4.0 离线审计脚本检查本仓库，退出码 0，error 0、warning 0；旧前缀、旧固定层目录与旧设计文档引用的手工检索结果均为 0。
+- 后续验证（2026-12-20）：`python -m pytest -q` 617 passed, 11 skipped；`runner.py` 与 `holdout.py` 退出码 0；在源码哈希一致的独立目录执行 `npm ci && npm run build`，退出码 0，19 页。迁移时未重跑 Python 管线（未配置 API Key，不需要真实模型调用）。

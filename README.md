@@ -64,7 +64,7 @@ weekly-cli/              # Python CLI pipeline
   test_config.py test_main.py test_search.py
 
 web/                     # Static Astro site
-  src/pages/             #   Week list, week detail, method page
+  src/pages/             #   Week list, week detail, method and quality pages
   src/components/        #   .astro components
   src/data/weekly/       #   Weekly JSON consumed by the site
   src/lib/weeks.ts       #   Data loading and typing
@@ -105,7 +105,7 @@ Coverage returning `n/a` instead of 1.0 is deliberate: an empty high-risk set is
 ```bash
 # Optional: enables the analysis phases
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
+export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -117,9 +117,9 @@ The evidence-only path works without `DEEPSEEK_API_KEY`; model analysis addition
 
 ```bash
 cd web
-npm install
+npm ci
 npm run build
-npm run dev
+npm run preview
 ```
 
 ### Tests and evaluation
@@ -141,7 +141,7 @@ python weekly-cli/evaluation/holdout.py
 ## Tech Stack
 
 - **Core:** Python 3.11+, Pydantic v2, httpx, ddgs, pinned chinese-scraper-utils
-- **Optional analysis:** DeepSeek API (`deepseek-chat`) through the OpenAI SDK
+- **Optional analysis:** DeepSeek API (`deepseek-v4-pro` for dialectical phases, `deepseek-v4-flash` for empirical phases) through the OpenAI SDK
 - **Web:** Astro ^7.3.7, TypeScript ^7.0.2, static `.astro` components; no client-side framework; DNDL 4.0 fixed layer vendored under `web/public/vendor/dndl4/`, page styles use semantic tokens only
 - **Storage:** JSON files in the repository; no database
 

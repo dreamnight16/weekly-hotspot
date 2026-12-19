@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- 站点迁移到 DNDL 4.0（固定层 `44ae52b`）：`web/public/vendor/dndl4/` 整层替换旧 vendor，布局、组件与页面样式改为 4.0 语义令牌与自有 `hs-` 前缀类，移除旧 DNDL 2.x 固定层；决策与验收见 `docs/DNDL-DECISIONS.md`。
 - DNDL vendor 升级到 2.0.1（`e5327c9`）：焦点环改用 `--sys-focus-ring`，
   设计系统字号底线提高到 10/11px。删除 1.x 的 `materials.css` / `motion.css` /
   `tokens.css`，`site.css` 不再重复覆盖组件焦点环。

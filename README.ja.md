@@ -64,7 +64,7 @@ weekly-cli/              # Python CLI パイプライン
   test_config.py test_main.py test_search.py
 
 web/                     # Astro 静的サイト
-  src/pages/             #   週一覧、週詳細、方法ページ
+  src/pages/             #   週一覧、週詳細、方法ページ、評価ページ
   src/components/        #   .astro コンポーネント
   src/data/weekly/       #   サイトが読む週次 JSON
   src/lib/weeks.ts       #   データ読み込みと型
@@ -105,7 +105,7 @@ web/                     # Astro 静的サイト
 ```bash
 # 任意：分析フェーズを有効にする
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
+export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -117,9 +117,9 @@ cd weekly-cli && python main.py
 
 ```bash
 cd web
-npm install
+npm ci
 npm run build
-npm run dev
+npm run preview
 ```
 
 ### テストと評価
@@ -141,7 +141,7 @@ python weekly-cli/evaluation/holdout.py
 ## 技術スタック
 
 - **コア**：Python 3.11+、Pydantic v2、httpx、ddgs、コミット固定の chinese-scraper-utils
-- **任意の分析**：OpenAI SDK 経由の DeepSeek API（`deepseek-chat`）
+- **任意の分析**：OpenAI SDK 経由の DeepSeek API（弁証法フェーズは `deepseek-v4-pro`、実証フェーズは `deepseek-v4-flash`）
 - **フロントエンド**：Astro ^7.3.7、TypeScript ^7.0.2、静的 `.astro` コンポーネント。クライアント側フレームワークなし。画面はリポジトリ同梱の DNDL 4.0 固定レイヤー（`web/public/vendor/dndl4/`）を使用し、ページスタイルはセマンティックトークンのみを消費
 - **保存**：リポジトリ内の JSON ファイル。データベースなし
 

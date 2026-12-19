@@ -66,8 +66,9 @@
 
 命令与退出码：
 
+在仓库根目录执行：
+
 ```bash
-cd F:/dev/repos/weekly-hotspot
 python weekly-cli/evaluation/holdout.py
 # exit 0
 ```

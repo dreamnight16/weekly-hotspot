@@ -64,7 +64,7 @@ weekly-cli/              # Python CLI 流程
   test_config.py test_main.py test_search.py
 
 web/                     # Astro 靜態網站
-  src/pages/             #   週列表、週詳情、方法頁
+  src/pages/             #   週列表、週詳情、方法頁、評測頁
   src/components/        #   .astro 元件
   src/data/weekly/       #   網站讀取的每週 JSON
   src/lib/weeks.ts       #   資料載入與型別
@@ -105,7 +105,7 @@ web/                     # Astro 靜態網站
 ```bash
 # 可選：啟用分析階段
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR=/path/to/Blog-mizuki/src/content/weekly
+export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -117,9 +117,9 @@ cd weekly-cli && python main.py
 
 ```bash
 cd web
-npm install
+npm ci
 npm run build
-npm run dev
+npm run preview
 ```
 
 ### 測試與評測
@@ -141,7 +141,7 @@ python weekly-cli/evaluation/holdout.py
 ## 技術棧
 
 - **核心**：Python 3.11+、Pydantic v2、httpx、ddgs、固定提交的 chinese-scraper-utils
-- **可選分析**：透過 OpenAI SDK 呼叫 DeepSeek API（`deepseek-chat`）
+- **可選分析**：透過 OpenAI SDK 呼叫 DeepSeek API（辯證階段 `deepseek-v4-pro`，經驗階段 `deepseek-v4-flash`）
 - **前端**：Astro ^7.3.7、TypeScript ^7.0.2、靜態 `.astro` 元件；無客戶端框架；介面使用隨倉庫引入的 DNDL 4.0 固定層（`web/public/vendor/dndl4/`），頁面樣式只消費語意權杖
 - **儲存**：倉庫內 JSON 檔案；無資料庫
 
