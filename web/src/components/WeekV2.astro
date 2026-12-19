@@ -12,27 +12,24 @@ const titles = eventTitles(week);
 const synthesis = week.synthesis;
 ---
 
-<section class="hs-phase" id="synthesis" aria-labelledby="synthesis-title">
+<section class="hs-section hs-phase hs-phase--v2" id="synthesis" aria-labelledby="synthesis-title">
   <div class="hs-phase__head">
-    <div>
-      <p class="hs-phase__index">V2</p>
-    </div>
-    <div>
-      <p class="d3-kicker">CROSS-EVENT SYNTHESIS</p>
+    <div class="dndl-section-head">
       <h2 id="synthesis-title">跨事件综合</h2>
-      <p class="hs-phase__note">
-        本期数据属于 v2 结构：不包含 phase1–5 与断言核验档案，
-        综合结论以主题、趋势与正在运动的矛盾三种形式给出。
-      </p>
+      <p class="hs-meta">v2 五阶段结构</p>
     </div>
+    <p class="hs-phase__note">
+      本期数据属于 v2 结构：不包含 phase1–5 与断言核验档案，
+      综合结论以主题、趋势与正在运动的矛盾三种形式给出。
+    </p>
   </div>
 
   <div class="hs-phase__body">
     {synthesis ? (
       <>
         {synthesis.crossCuttingThemes.length > 0 && (
-          <section class="hs-sub" aria-labelledby="themes-title">
-            <h3 class="hs-sub__title" id="themes-title">跨事件主题</h3>
+          <section class="hs-subsection" aria-labelledby="themes-title">
+            <h3 class="hs-subsection__title" id="themes-title">跨事件主题</h3>
             <div class="hs-cards">
               {synthesis.crossCuttingThemes.map((theme) => (
                 <article class="hs-card">
@@ -51,15 +48,15 @@ const synthesis = week.synthesis;
         )}
 
         {synthesis.trends.length > 0 && (
-          <section class="hs-sub" aria-labelledby="trends-title">
-            <h3 class="hs-sub__title" id="trends-title">趋势</h3>
-            <ul class="hs-claims">
+          <section class="hs-subsection" aria-labelledby="trends-title">
+            <h3 class="hs-subsection__title" id="trends-title">趋势</h3>
+            <ul class="hs-list">
               {synthesis.trends.map((trend) => (
                 <li>
-                  <p class="hs-claim__meta">
-                    <span class="hs-claim__text">{trend.name}</span>
+                  <p class="hs-item__head">
+                    <span class="hs-item__name">{trend.name}</span>
                     {trend.direction && (
-                      <span class="d3-chip d3-chip--sm">走向 {trend.direction}</span>
+                      <span class="hs-chip">走向 {trend.direction}</span>
                     )}
                   </p>
                   {trend.description && <p>{trend.description}</p>}
@@ -71,15 +68,15 @@ const synthesis = week.synthesis;
         )}
 
         {synthesis.contradictionsInMotion.length > 0 && (
-          <section class="hs-sub" aria-labelledby="motion-title">
-            <h3 class="hs-sub__title" id="motion-title">正在运动的矛盾</h3>
-            <ul class="hs-claims">
+          <section class="hs-subsection" aria-labelledby="motion-title">
+            <h3 class="hs-subsection__title" id="motion-title">正在运动的矛盾</h3>
+            <ul class="hs-list">
               {synthesis.contradictionsInMotion.map((item) => (
                 <li>
-                  <p class="hs-claim__meta">
-                    <span class="hs-claim__text">{item.contradiction}</span>
+                  <p class="hs-item__head">
+                    <span class="hs-item__name">{item.contradiction}</span>
                     {item.currentState && (
-                      <span class="d3-chip d3-chip--sm">当前状态 {item.currentState}</span>
+                      <span class="hs-chip">当前状态 {item.currentState}</span>
                     )}
                   </p>
                   {item.opposingForces && (
@@ -94,9 +91,9 @@ const synthesis = week.synthesis;
         )}
 
         {synthesis.dataGaps.length > 0 && (
-          <section class="hs-sub" aria-labelledby="gaps-title">
-            <h3 class="hs-sub__title" id="gaps-title">数据缺口</h3>
-            <ul class="hs-notes">
+          <section class="hs-subsection" aria-labelledby="gaps-title">
+            <h3 class="hs-subsection__title" id="gaps-title">数据缺口</h3>
+            <ul class="hs-bullets">
               {synthesis.dataGaps.map((gap) => (
                 <li>{gap}</li>
               ))}
@@ -105,10 +102,13 @@ const synthesis = week.synthesis;
         )}
       </>
     ) : (
-      <p class="hs-empty">
-        本期数据中没有跨事件综合字段（synthesis），因此没有主题、趋势与矛盾运动的记录。
-        本节保留为空态，不用推测内容填充。
-      </p>
+      <div class="dndl-empty">
+        <p class="dndl-empty__title">本期没有跨事件综合</p>
+        <p class="dndl-empty__text">
+          本期数据中没有跨事件综合字段（synthesis），因此没有主题、趋势与矛盾运动的记录。
+          本节保留为空态，不用推测内容填充。
+        </p>
+      </div>
     )}
   </div>
 </section>

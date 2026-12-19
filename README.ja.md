@@ -11,11 +11,13 @@
 
 *現在の実装に基づくデータフロー。件数とスコアはリポジトリ内の fixture によるものです。製品のスクリーンショットではなく、技術図です。*
 
-![Dianalyze Web ホーム、1440×900 デスクトップ](web/public/images/home-1440.png)
+![Dianalyze Web ホーム、1440×900 デスクトップ](docs/screenshots/dndl4/home-1440.png)
 
-![Dianalyze Web ホーム、390×844 モバイル](web/public/images/home-390.png)
+![Dianalyze Web 号ページ、1440×900 デスクトップ](docs/screenshots/dndl4/week-1440.png)
 
-*Dianalyze Web ビルド、2026-W41：デスクトップ 1440×900 とモバイル 390×844。このコミットのローカル Astro ビルドから撮影。モバイル画像は 390 px の実ビューポートで、デスクトップ画像の縮小ではない。*
+![Dianalyze Web ホーム、390×844 モバイル](docs/screenshots/dndl4/home-390.png)
+
+*Dianalyze Web ビルド（DNDL 4.0）、2026-W51：デスクトップはホームと号ページ 1440×900、モバイルはホーム 390×844。このコミットのローカル Astro ビルドから撮影。モバイル画像は 390 px の実ビューポートで、デスクトップ画像の縮小ではない。*
 
 ## アーキテクチャ
 
@@ -140,7 +142,7 @@ python weekly-cli/evaluation/holdout.py
 
 - **コア**：Python 3.11+、Pydantic v2、httpx、ddgs、コミット固定の chinese-scraper-utils
 - **任意の分析**：OpenAI SDK 経由の DeepSeek API（`deepseek-chat`）
-- **フロントエンド**：Astro ^7.3.7、TypeScript ^7.0.2、静的 `.astro` コンポーネント。クライアント側フレームワークなし
+- **フロントエンド**：Astro ^7.3.7、TypeScript ^7.0.2、静的 `.astro` コンポーネント。クライアント側フレームワークなし。画面はリポジトリ同梱の DNDL 4.0 固定レイヤー（`web/public/vendor/dndl4/`）を使用し、ページスタイルはセマンティックトークンのみを消費
 - **保存**：リポジトリ内の JSON ファイル。データベースなし
 
 ## 制約

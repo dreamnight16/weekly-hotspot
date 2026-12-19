@@ -11,11 +11,13 @@
 
 *依目前實作繪製的資料流；計數與分數來自倉庫內的 fixture。這是技術圖，不是產品截圖。*
 
-![格物網頁首頁，1440×900 桌面](web/public/images/home-1440.png)
+![格物網頁首頁，1440×900 桌面](docs/screenshots/dndl4/home-1440.png)
 
-![格物網頁首頁，390×844 行動端](web/public/images/home-390.png)
+![格物網頁期次頁，1440×900 桌面](docs/screenshots/dndl4/week-1440.png)
 
-*格物網頁建置，2026-W41：桌面 1440×900 與行動端 390×844。截自本次提交的本地 Astro 建置。行動端是 390 px 真實視口，不是桌面截圖縮放。*
+![格物網頁首頁，390×844 行動端](docs/screenshots/dndl4/home-390.png)
+
+*格物網頁建置（DNDL 4.0），2026-W51：桌面端首頁與期次頁 1440×900，行動端首頁 390×844。截自本次提交的本地 Astro 建置。行動端是 390 px 真實視口，不是桌面截圖縮放。*
 
 ## 架構
 
@@ -140,7 +142,7 @@ python weekly-cli/evaluation/holdout.py
 
 - **核心**：Python 3.11+、Pydantic v2、httpx、ddgs、固定提交的 chinese-scraper-utils
 - **可選分析**：透過 OpenAI SDK 呼叫 DeepSeek API（`deepseek-chat`）
-- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、靜態 `.astro` 元件；無客戶端框架
+- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、靜態 `.astro` 元件；無客戶端框架；介面使用隨倉庫引入的 DNDL 4.0 固定層（`web/public/vendor/dndl4/`），頁面樣式只消費語意權杖
 - **儲存**：倉庫內 JSON 檔案；無資料庫
 
 ## 限制

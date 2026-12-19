@@ -4,25 +4,23 @@ import '../styles/site.css';
 interface Props {
   title: string;
   description?: string;
-  /** 顶栏显示的位置，不参与页面主标题 */
+  /** 保留给页面传入的当前位置，不参与页面主标题 */
   crumb?: string;
 }
 
 const {
   title,
   description = '格物（Dianalyze）— 每周热点的辩证分析：现象、矛盾与物质利益。',
-  crumb = '周报档案',
 } = Astro.props;
 
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/', label: '期次', en: 'ISSUES' },
-  { href: '/method/', label: '方法', en: 'METHOD' },
-  { href: '/quality/', label: '评测', en: 'QUALITY' },
+  { href: '/', label: '期次' },
+  { href: '/method/', label: '方法' },
+  { href: '/quality/', label: '评测' },
 ];
 const source = 'https://github.com/dreamnight16/weekly-hotspot';
 const isOn = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
-const activeIndex = nav.findIndex((item) => isOn(item.href)) + 1;
 ---
 
 <!doctype html>
@@ -33,84 +31,114 @@ const activeIndex = nav.findIndex((item) => isOn(item.href)) + 1;
     <meta name="description" content={description} />
     <meta name="color-scheme" content="light dark" />
     <title>{title}</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="stylesheet" href="/vendor/dndl3/tokens.css" />
-    <link rel="stylesheet" href="/vendor/dndl3/dndl.css" />
+    <link rel="icon" type="image/svg+xml" href="/vendor/dndl4/assets/favicon.svg" />
+    <link rel="stylesheet" href="/vendor/dndl4/tokens.css" />
+    <link rel="stylesheet" href="/vendor/dndl4/dndl.css" />
+    <script is:inline src="/vendor/dndl4/js/dndl.js" defer></script>
   </head>
-  <body class="d3-app">
-    <a class="d3-skip-link" href="#main">跳到主内容</a>
+  <body class="hs-body">
+    <a class="dndl-skip-link" href="#main">跳到主内容</a>
 
-    <aside class="d3-rail" aria-label="格物站点索引">
-      <a class="d3-rail__mark" href="/" aria-label="格物首页">格</a>
-      <span class="d3-rail__label" aria-hidden="true">Dianalyze · Weekly Analysis · 3.0</span>
-      <nav class="d3-rail__index" aria-label="页面索引">
-        {nav.map((item, i) => (
-          <a href={item.href} aria-current={isOn(item.href) ? 'page' : undefined} aria-label={`${item.label} · ${item.en}`}>
-            <span class="hs-rail-num">{String(i + 1).padStart(2, '0')}</span>
-          </a>
-        ))}
-      </nav>
-      <span class="d3-rail__status" aria-hidden="true"></span>
-    </aside>
-
-    <div class="d3-frame">
-      <header class="d3-topbar">
-        <a class="d3-topbar__brand" href="/">格物 <span>DIANALYZE / {String(activeIndex || 1).padStart(2, '0')} · {crumb}</span></a>
-        <nav class="d3-topbar__nav" aria-label="主导航">
-          {nav.map((item, i) => (
-            <a class="d3-topbar__link" href={item.href} aria-current={isOn(item.href) ? 'page' : undefined}>
-              {String(i + 1).padStart(2, '0')} {item.label}
+    <header class="dndl-topbar" data-surface="ink">
+      <div class="dndl-container dndl-container--wide dndl-topbar__inner">
+        <a class="dndl-brand" href="/">
+          <svg class="dndl-brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect x="1" y="1" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" />
+            <rect x="6" y="6" width="5" height="20" fill="var(--dndl-header-blue)" />
+            <rect x="15" y="6" width="11" height="5" fill="currentColor" />
+            <rect x="15" y="15" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" />
+          </svg>
+          <span class="dndl-brand__name">格物<sup>Dianalyze</sup></span>
+        </a>
+        <nav class="dndl-nav" aria-label="主导航">
+          {nav.map((item) => (
+            <a class="dndl-nav__link" href={item.href} aria-current={isOn(item.href) ? 'page' : undefined}>
+              {item.label}
             </a>
           ))}
         </nav>
-        <span class="d3-topbar__spacer"></span>
-        <span class="d3-topbar__meta">每周一更新 · 静态构建</span>
-        <button
-          class="d3-btn d3-btn--ghost d3-btn--sm d3-btn--icon"
-          type="button"
-          data-theme-toggle
-          data-theme-label="主题"
-          aria-label="切换纸面 / 终端主题"
-          data-tooltip="纸面 / 终端"
-          data-tooltip-pos="bottom"
-        >◐</button>
-      </header>
+        <div class="dndl-topbar__tools">
+          <span class="dndl-topbar__rev">每周一更新 · 静态构建</span>
+          <button
+            class="dndl-btn dndl-btn--icon dndl-btn--sm dndl-nav-toggle"
+            type="button"
+            data-dndl-drawer-open="#mobile-menu"
+            aria-label="打开导航菜单"
+          >
+            <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-menu"></use></svg>
+          </button>
+        </div>
+      </div>
+    </header>
 
-      <main id="main"><div class="d3-page"><slot /></div></main>
+    <dialog class="dndl-drawer" id="mobile-menu" aria-label="站点导航">
+      <div class="dndl-drawer__head">
+        <span class="dndl-brand__name">格物<sup>Dianalyze</sup></span>
+        <button class="dndl-btn dndl-btn--icon dndl-btn--sm" type="button" data-dndl-dialog-close aria-label="关闭导航菜单">
+          <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-close"></use></svg>
+        </button>
+      </div>
+      <nav class="dndl-drawer__nav" aria-label="移动端导航">
+        {nav.map((item) => (
+          <a href={item.href} aria-current={isOn(item.href) ? 'page' : undefined}>{item.label}</a>
+        ))}
+      </nav>
+      <div class="dndl-drawer__foot">
+        <p class="hs-meta">每周一 00:37 UTC 运行 · 静态构建</p>
+        <a href={source} target="_blank" rel="noopener">源码仓库</a>
+      </div>
+    </dialog>
 
-      <footer class="hs-footer">
-        <div class="hs-footer__main">
+    <main id="main" class="hs-main" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="dndl-footer" data-surface="ink">
+      <div class="dndl-container">
+        <div class="dndl-footer__grid">
           <div>
-            <p class="d3-kicker d3-kicker--plain">DIANALYZE · 格物</p>
-            <p class="d3-small d3-mt-2 hs-footer__note">
-              静态构建，不含实时接口、跟踪脚本或统计代码。周报由 weekly-cli 流水线生成，
-              数据提交在本仓库 web/src/data/weekly/。
+            <p class="dndl-footer__title">格物 <sup>Dianalyze</sup></p>
+            <p class="dndl-footer__desc">
+              每周热点辩证分析。静态构建，不含实时接口、跟踪脚本或统计代码。
             </p>
           </div>
-          <nav class="hs-footer__links" aria-label="页脚导航">
-            <a href="/method/">方法与证据层</a>
-            <a href="/quality/">评测切分</a>
-            <a href={source} target="_blank" rel="noopener">源码 ↗</a>
-            <a href="#main">回到顶部 ↑</a>
-          </nav>
+          <div>
+            <p class="dndl-footer__title">数据与运行</p>
+            <p class="dndl-footer__desc">
+              周报由 weekly-cli 流水线生成，数据提交在 web/src/data/weekly/。每周一 00:37 UTC 运行，文章同步发表于博客。
+            </p>
+          </div>
+          <div>
+            <p class="dndl-footer__title">入口</p>
+            <nav class="dndl-footer__links" aria-label="页脚导航">
+              <a href="/method/">方法与证据层</a>
+              <a href="/quality/">评测切分</a>
+              <a href={source} target="_blank" rel="noopener">源码仓库</a>
+              <a href="#main">回到顶部</a>
+            </nav>
+          </div>
         </div>
-        <p class="hs-footer__meta">
-          <span>每周一 00:37 UTC 运行</span>
-          <span>文章同步发表于博客</span>
-          <span>DNDL 3.0 · Precision Paper</span>
-        </p>
-      </footer>
-    </div>
-
-    <dialog id="dn-reader" class="d3-dialog d3-dialog--wide" aria-labelledby="dn-reader-title">
-      <div class="d3-dialog__head">
-        <div>
-          <p class="d3-kicker d3-dialog__eyebrow">FOCUS READER</p>
-          <h2 class="d3-dialog__title" id="dn-reader-title">专注阅读</h2>
+        <div class="dndl-footer__bar">
+          <span>静态构建 · 无实时接口</span>
+          <span>DNDL 4.0</span>
+          <span>数据来自仓库内周报文件</span>
         </div>
-        <button class="d3-dialog__close" type="button" data-hs-reader-close aria-label="关闭专注阅读">✕</button>
       </div>
-      <div class="d3-dialog__body" data-hs-reader-body></div>
+    </footer>
+
+    <dialog id="dn-reader" class="dndl-dialog hs-reader" aria-labelledby="dn-reader-title">
+      <div class="hs-reader__head">
+        <h2 class="hs-reader__title" id="dn-reader-title">专注阅读</h2>
+        <button
+          class="dndl-btn dndl-btn--icon dndl-btn--sm"
+          type="button"
+          data-hs-reader-close
+          aria-label="关闭专注阅读"
+        >
+          <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="hs-reader__body" data-hs-reader-body></div>
     </dialog>
 
     <script>

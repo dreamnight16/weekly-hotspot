@@ -11,11 +11,13 @@
 
 *按当前实现绘制的数据流；计数与分数来自仓库内的 fixture。这是技术图，不是产品截图。*
 
-![格物网页首页，1440×900 桌面](web/public/images/home-1440.png)
+![格物网页首页，1440×900 桌面](docs/screenshots/dndl4/home-1440.png)
 
-![格物网页首页，390×844 移动端](web/public/images/home-390.png)
+![格物网页期次页，1440×900 桌面](docs/screenshots/dndl4/week-1440.png)
 
-*格物网页构建，2026-W41：桌面 1440×900 与移动端 390×844。截自本提交的本地 Astro 构建。移动端是 390 px 真实视口，不是桌面截图缩放。*
+![格物网页首页，390×844 移动端](docs/screenshots/dndl4/home-390.png)
+
+*格物网页构建（DNDL 4.0），2026-W51：桌面端首页与期次页 1440×900，移动端首页 390×844。截自本提交的本地 Astro 构建。移动端是 390 px 真实视口，不是桌面截图缩放。*
 
 ## 架构
 
@@ -140,7 +142,7 @@ python weekly-cli/evaluation/holdout.py
 
 - **核心**：Python 3.11+、Pydantic v2、httpx、ddgs、固定提交的 chinese-scraper-utils
 - **可选分析**：通过 OpenAI SDK 调用 DeepSeek API（`deepseek-chat`）
-- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、静态 `.astro` 组件；无客户端框架
+- **前端**：Astro ^7.3.7、TypeScript ^7.0.2、静态 `.astro` 组件；无客户端框架；界面使用随仓库引入的 DNDL 4.0 固定层（`web/public/vendor/dndl4/`），页面样式只消费语义令牌
 - **存储**：仓库内 JSON 文件；无数据库
 
 ## 限制

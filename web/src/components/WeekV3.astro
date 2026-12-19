@@ -17,32 +17,22 @@ const phase5 = week.phase5;
 
 const candidates = (phase1?.excludedEvents.length ?? 0) + week.events.length;
 
-const severityTone: Record<string, string> = {
-  CRITICAL: 'chip-crimson',
-  HIGH: 'chip-orange',
-  MEDIUM: 'chip-amber',
-  LOW: 'chip-steel',
-};
 const severityText: Record<string, string> = {
   CRITICAL: '严重',
   HIGH: '高',
   MEDIUM: '中',
   LOW: '低',
 };
+const severityTone = (severity: string) =>
+  severity === 'CRITICAL' ? 'hs-chip--danger' : severity === 'LOW' ? '' : 'hs-chip--warn';
 const claimStatusTone = (status?: string) => {
-  if (!status) return 'chip-ghost';
-  if (status.includes('验证')) return 'chip-emerald';
-  if (status.includes('单源')) return 'chip-amber';
-  if (status.includes('推断')) return 'chip-orange';
-  if (status.includes('矛盾') || status.includes('否')) return 'chip-crimson';
-  return 'chip-steel';
+  if (!status) return '';
+  if (status.includes('验证')) return 'hs-chip--ok';
+  if (status.includes('单源') || status.includes('推断')) return 'hs-chip--warn';
+  if (status.includes('矛盾') || status.includes('否')) return 'hs-chip--danger';
+  return '';
 };
-const scoreTone = (score: number) => (score >= 7 ? 'bar-high' : score >= 4 ? 'bar-mid' : 'bar-low');
-const scenarioTone: Record<string, string> = {
-  baseline: 'chip-teal',
-  alternative: 'chip-violet',
-  wildcard: 'chip-orange',
-};
+const scoreTone = (score: number) => (score >= 7 ? 'high' : score >= 4 ? 'mid' : 'low');
 const scenarioName: Record<string, string> = {
   baseline: '基准情景',
   alternative: '替代情景',
@@ -50,65 +40,67 @@ const scenarioName: Record<string, string> = {
 };
 
 const duration = week.meta?.runDurationSeconds
-  ? `${Math.floor(week.meta.runDurationSeconds / 60)} 分 ${Math.round(week.meta.runDurationSeconds % 60)} 秒`
+  ? Math.floor(week.meta.runDurationSeconds / 60) + ' 分 ' + Math.round(week.meta.runDurationSeconds % 60) + ' 秒'
   : null;
-const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalApiCost.toFixed(4)}` : null;
+const cost = typeof week.meta?.totalApiCost === 'number' ? '$' + week.meta.totalApiCost.toFixed(4) : null;
 ---
 
 {phase1 && (
-  <section class="phase" id="phase1" aria-labelledby="phase1-title">
-    <header class="phase-head field field-cyan">
-      <div class="shell">
-        <p class="d3-kicker">PHASE 1</p>
-        <h2 id="phase1-title">现象把握</h2>
-        <p class="phase-note">
-          从抓取到的候选热点中筛选可分析的事件，记录排除理由，并在检索后给出信源评级与断言核验结果。
-        </p>
-        <p class="phase-flags">
-          <span class={`d3-chip d3-chip--sm ${phase1.empiricalVerified ? 'chip-emerald' : 'chip-steel'}`}>
-            经验层{phase1.empiricalVerified ? '已核验' : '未核验'}
-          </span>
-          <span class={`d3-chip d3-chip--sm ${phase1.empiricalDegraded ? 'chip-crimson' : 'chip-emerald'}`}>
-            {phase1.empiricalDegraded ? '本期经验层被降级' : '本期经验层未降级'}
-          </span>
-        </p>
-      </div>
-    </header>
+  <section class="hs-section hs-phase" id="phase1" aria-labelledby="phase1-title">
+    <div class="hs-phase__head">
+      <p class="dndl-kicker">Phase 1 · 现象把握</p>
+      <h2 id="phase1-title">现象把握</h2>
+      <p class="hs-phase__note">
+        从抓取到的候选热点中筛选可分析的事件，记录排除理由，并在检索后给出信源评级与断言核验结果。
+      </p>
+      <p class="hs-flags">
+        <span class={'hs-chip ' + (phase1.empiricalVerified ? 'hs-chip--ok' : '')}>
+          经验层{phase1.empiricalVerified ? '已核验' : '未核验'}
+        </span>
+        <span class={'hs-chip ' + (phase1.empiricalDegraded ? 'hs-chip--danger' : 'hs-chip--ok')}>
+          {phase1.empiricalDegraded ? '本期经验层被降级' : '本期经验层未降级'}
+        </span>
+      </p>
+    </div>
 
-    <div class="shell phase-body">
+    <div class="hs-phase__body">
       {phase1.phaseSummary && (
-        <div class="ledger">
-          <div class="rail rail-cyan"><h3>阶段小结</h3></div>
-          <p class="ledger-text">{phase1.phaseSummary}</p>
+        <div class="hs-ledger hs-ledger--accent">
+          <div class="hs-ledger__rail"><h3>阶段小结</h3></div>
+          <div class="hs-ledger__body"><p>{phase1.phaseSummary}</p></div>
         </div>
       )}
 
-      <div class="tally">
-        <div class="tally-item">
-          <p class="tally-value">{candidates}</p>
-          <p class="tally-label">条候选热点</p>
+      <div class="dndl-stat-grid hs-tally">
+        <div class="dndl-stat">
+          <p class="dndl-stat__label">候选热点</p>
+          <p class="dndl-stat__value">{candidates}<span class="dndl-stat__unit">条</span></p>
         </div>
-        <div class="tally-item">
-          <p class="tally-value">{week.events.length}</p>
-          <p class="tally-label">条进入分析</p>
+        <div class="dndl-stat">
+          <p class="dndl-stat__label">进入分析</p>
+          <p class="dndl-stat__value">{week.events.length}<span class="dndl-stat__unit">条</span></p>
         </div>
-        <div class="tally-item">
-          <p class="tally-value">{phase1.excludedEvents.length}</p>
-          <p class="tally-label">条被排除</p>
+        <div class="dndl-stat">
+          <p class="dndl-stat__label">被排除</p>
+          <p class="dndl-stat__value">{phase1.excludedEvents.length}<span class="dndl-stat__unit">条</span></p>
         </div>
       </div>
 
       {phase1.excludedEvents.length > 0 && (
-        <details class="sub">
-          <summary class="sub-row">
+        <details class="hs-sub">
+          <summary class="hs-sub__row">
             <span>被排除的候选项与理由（{phase1.excludedEvents.length} 条）</span>
-            <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+            <span class="hs-sub__toggle">
+              <span class="when-closed">展开</span>
+              <span class="when-open">收起</span>
+              <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+            </span>
           </summary>
-          <ul class="excluded">
+          <ul class="hs-excluded">
             {phase1.excludedEvents.map((item) => (
-              <li id={`excluded-${item.id}`}>
-                <p class="excluded-title">{item.title}</p>
-                <p class="excluded-reason">{item.exclusionReason}</p>
+              <li id={'excluded-' + item.id}>
+                <p class="hs-excluded__title">{item.title}</p>
+                <p class="hs-excluded__reason">{item.exclusionReason}</p>
               </li>
             ))}
           </ul>
@@ -116,66 +108,64 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase1.sourceQualityReport && (
-        <div class="ledger">
-          <div class="rail rail-cyan"><h3>来源质量报告</h3></div>
-          <p class="ledger-text">{phase1.sourceQualityReport}</p>
+        <div class="hs-ledger hs-ledger--accent">
+          <div class="hs-ledger__rail"><h3>来源质量报告</h3></div>
+          <div class="hs-ledger__body"><p>{phase1.sourceQualityReport}</p></div>
         </div>
       )}
 
       {phase1.dossiers.length > 0 && (
-        <section class="sub-section" aria-labelledby="dossiers-title">
-          <h3 class="sub-title" id="dossiers-title">证据核验档案</h3>
-          <p class="sub-note">
+        <section class="hs-subsection" aria-labelledby="dossiers-title">
+          <h3 class="hs-subsection__title" id="dossiers-title">证据核验档案</h3>
+          <p class="hs-note">
             每份档案对应一个入选事件：断言被拆成单条，逐条给出核验状态、独立来源数量与未解决的问题。
           </p>
           {phase1.dossiers.map((dossier, i) => {
             const eventId = dossier.achResults?.[0]?.eventId;
             const hit = eventId ? titles.get(String(eventId)) : undefined;
             return (
-              <article class="dossier">
-                <header class="dossier-head">
-                  <p class="dossier-no">档案 {i + 1}</p>
-                  <h4>{hit?.title ?? `核验档案 ${i + 1}`}</h4>
-                  <p class="dossier-facts">
-                    <span class="d3-chip d3-chip--sm chip-ghost">
-                      {dossier.verificationResults?.length ?? 0} 条断言
-                    </span>
-                    <span class="d3-chip d3-chip--sm chip-ghost">
-                      {dossier.sourceGrades?.length ?? 0} 个信源评级
-                    </span>
-                    <span class="d3-chip d3-chip--sm chip-ghost">
-                      {dossier.informationGaps?.length ?? 0} 个信息缺口
-                    </span>
+              <article class="hs-dossier">
+                <header class="hs-dossier__head">
+                  <p class="hs-dossier__no">档案 {i + 1}</p>
+                  <h4>{hit?.title ?? '核验档案 ' + (i + 1)}</h4>
+                  <p class="hs-dossier__facts">
+                    <span class="hs-chip">{dossier.verificationResults?.length ?? 0} 条断言</span>
+                    <span class="hs-chip">{dossier.sourceGrades?.length ?? 0} 个信源评级</span>
+                    <span class="hs-chip">{dossier.informationGaps?.length ?? 0} 个信息缺口</span>
                   </p>
                 </header>
 
                 {dossier.verificationSummary && (
-                  <p class="dossier-summary">{dossier.verificationSummary}</p>
+                  <p class="hs-dossier__summary">{dossier.verificationSummary}</p>
                 )}
 
                 {(dossier.verificationResults?.length ?? 0) > 0 && (
-                  <details class="sub sub-inset">
-                    <summary class="sub-row">
+                  <details class="hs-sub">
+                    <summary class="hs-sub__row">
                       <span>断言核验清单</span>
-                      <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                      <span class="hs-sub__toggle">
+                        <span class="when-closed">展开</span>
+                        <span class="when-open">收起</span>
+                        <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                      </span>
                     </summary>
-                    <ul class="claims">
+                    <ul class="hs-claims">
                       {(dossier.verificationResults ?? []).map((claim) => (
                         <li>
-                          <p class="claim-text">{claim.claim}</p>
-                          <p class="claim-meta">
-                            {claim.claimType && <span class="d3-chip d3-chip--sm chip-ghost">{claim.claimType}</span>}
-                            <span class={`d3-chip d3-chip--sm ${claimStatusTone(claim.verificationStatus)}`}>
+                          <p class="hs-claim__text">{claim.claim}</p>
+                          <p class="hs-claim__meta">
+                            {claim.claimType && <span class="hs-chip">{claim.claimType}</span>}
+                            <span class={'hs-chip ' + claimStatusTone(claim.verificationStatus)}>
                               核验状态 {claim.verificationStatus ?? '未标注'}
                             </span>
                             {claim.confidence && (
-                              <span class="d3-chip d3-chip--sm chip-ghost">置信度 {claim.confidence}</span>
+                              <span class="hs-chip">置信度 {claim.confidence}</span>
                             )}
-                            <span class="d3-chip d3-chip--sm chip-ghost">
+                            <span class="hs-chip">
                               独立来源 {claim.independentSources?.length ?? 0}
                             </span>
                           </p>
-                          {claim.verificationNote && <p class="claim-note">{claim.verificationNote}</p>}
+                          {claim.verificationNote && <p class="hs-note">{claim.verificationNote}</p>}
                         </li>
                       ))}
                     </ul>
@@ -183,23 +173,25 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
                 )}
 
                 {(dossier.sourceGrades?.length ?? 0) > 0 && (
-                  <details class="sub sub-inset">
-                    <summary class="sub-row">
+                  <details class="hs-sub">
+                    <summary class="hs-sub__row">
                       <span>信源评级</span>
-                      <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                      <span class="hs-sub__toggle">
+                        <span class="when-closed">展开</span>
+                        <span class="when-open">收起</span>
+                        <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                      </span>
                     </summary>
-                    <ul class="grades">
+                    <ul class="hs-claims">
                       {(dossier.sourceGrades ?? []).map((grade) => (
                         <li>
-                          <p class="grade-name">
+                          <p class="hs-grade__name">
                             {grade.sourceName}
-                            <span class="d3-chip d3-chip--sm chip-cyan">
-                              等级 {grade.reliability}/{grade.credibility}
-                            </span>
+                            <span class="hs-chip">等级 {grade.reliability}/{grade.credibility}</span>
                           </p>
                           {grade.rationale && <p>{grade.rationale}</p>}
                           {grade.impactOnAnalysis && (
-                            <p class="grade-impact">对分析的影响：{grade.impactOnAnalysis}</p>
+                            <p class="hs-note">对分析的影响：{grade.impactOnAnalysis}</p>
                           )}
                         </li>
                       ))}
@@ -208,22 +200,26 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
                 )}
 
                 {(dossier.informationGaps?.length ?? 0) > 0 && (
-                  <details class="sub sub-inset">
-                    <summary class="sub-row">
+                  <details class="hs-sub">
+                    <summary class="hs-sub__row">
                       <span>未解决的信息缺口</span>
-                      <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                      <span class="hs-sub__toggle">
+                        <span class="when-closed">展开</span>
+                        <span class="when-open">收起</span>
+                        <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                      </span>
                     </summary>
-                    <ul class="gaps">
+                    <ul class="hs-claims">
                       {(dossier.informationGaps ?? []).map((gap) => (
                         <li>
-                          <p class="gap-head">
-                            <span class={`d3-chip d3-chip--sm ${severityTone[gap.severity] ?? 'chip-steel'}`}>
+                          <p class="hs-claim__meta">
+                            <span class={'hs-chip ' + severityTone(gap.severity)}>
                               缺失程度 {severityText[gap.severity] ?? gap.severity}
                             </span>
                           </p>
                           <p>{gap.gapDescription}</p>
                           {gap.possibleSources && (
-                            <p class="gap-sources">可补来源：{gap.possibleSources}</p>
+                            <p class="hs-note">可补来源：{gap.possibleSources}</p>
                           )}
                         </li>
                       ))}
@@ -232,62 +228,72 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
                 )}
 
                 {(dossier.achResults?.length ?? 0) > 0 && (
-                  <details class="sub sub-inset">
-                    <summary class="sub-row">
+                  <details class="hs-sub">
+                    <summary class="hs-sub__row">
                       <span>竞争性假设检验（ACH）</span>
-                      <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                      <span class="hs-sub__toggle">
+                        <span class="when-closed">展开</span>
+                        <span class="when-open">收起</span>
+                        <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                      </span>
                     </summary>
-                    {(dossier.achResults ?? []).map((ach) => (
-                      <div class="ach">
-                        <p class="ach-prop">{ach.proposition}</p>
-                        <ul class="ach-list">
-                          {(ach.hypotheses ?? []).map((hypothesis) => (
-                            <li>
-                              <p class="ach-label">
-                                <span class="d3-chip d3-chip--sm chip-violet">{hypothesis.hypothesisLabel}</span>
-                                {hypothesis.description}
-                              </p>
-                              {hypothesis.consistencyWithEvidence && (
-                                <p class="ach-line">
-                                  <strong>与证据一致处　</strong>
-                                  {hypothesis.consistencyWithEvidence}
+                    <div class="hs-ach-list">
+                      {(dossier.achResults ?? []).map((ach) => (
+                        <div class="hs-ach">
+                          <p class="hs-ach__prop">{ach.proposition}</p>
+                          <ul class="hs-ach__list">
+                            {(ach.hypotheses ?? []).map((hypothesis) => (
+                              <li>
+                                <p class="hs-ach__label">
+                                  <span class="hs-chip">{hypothesis.hypothesisLabel}</span>
+                                  {hypothesis.description}
                                 </p>
-                              )}
-                              {hypothesis.contradictionsWithEvidence && (
-                                <p class="ach-line">
-                                  <strong>与证据矛盾处　</strong>
-                                  {hypothesis.contradictionsWithEvidence}
-                                </p>
-                              )}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
+                                {hypothesis.consistencyWithEvidence && (
+                                  <p class="hs-ach__line">
+                                    <strong>与证据一致处　</strong>
+                                    {hypothesis.consistencyWithEvidence}
+                                  </p>
+                                )}
+                                {hypothesis.contradictionsWithEvidence && (
+                                  <p class="hs-ach__line">
+                                    <strong>与证据矛盾处　</strong>
+                                    {hypothesis.contradictionsWithEvidence}
+                                  </p>
+                                )}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
                   </details>
                 )}
 
                 {(dossier.corroborationMatrix?.length ?? 0) > 0 && (
-                  <details class="sub sub-inset">
-                    <summary class="sub-row">
+                  <details class="hs-sub">
+                    <summary class="hs-sub__row">
                       <span>交叉印证矩阵</span>
-                      <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                      <span class="hs-sub__toggle">
+                        <span class="when-closed">展开</span>
+                        <span class="when-open">收起</span>
+                        <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                      </span>
                     </summary>
-                    <ul class="matrix">
+                    <ul class="hs-claims">
                       {(dossier.corroborationMatrix ?? []).map((row) => (
                         <li>
-                          <p class="matrix-fact">{row.factStatement}</p>
-                          <p class="matrix-meta">
-                            <span class="d3-chip d3-chip--sm chip-ghost">独立来源 {row.independentCount ?? 0}</span>
+                          <p class="hs-claim__text">{row.factStatement}</p>
+                          <p class="hs-claim__meta">
+                            <span class="hs-chip">独立来源 {row.independentCount ?? 0}</span>
                             {row.sourceDiversity && (
-                              <span class="d3-chip d3-chip--sm chip-ghost">多样性 {row.sourceDiversity}</span>
+                              <span class="hs-chip">多样性 {row.sourceDiversity}</span>
                             )}
                             {row.crossConsistency && (
-                              <span class="d3-chip d3-chip--sm chip-ghost">一致性 {row.crossConsistency}</span>
+                              <span class="hs-chip">一致性 {row.crossConsistency}</span>
                             )}
                           </p>
                           {(row.sources?.length ?? 0) > 0 && (
-                            <p class="matrix-sources">{row.sources?.join('、')}</p>
+                            <p class="hs-note">{row.sources?.join('、')}</p>
                           )}
                         </li>
                       ))}
@@ -304,43 +310,41 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 )}
 
 {phase2 && (
-  <section class="phase" id="phase2" aria-labelledby="phase2-title">
-    <header class="phase-head field field-violet">
-      <div class="shell">
-        <p class="d3-kicker">PHASE 2</p>
-        <h2 id="phase2-title">矛盾识别</h2>
-        <p class="phase-note">
-          把事件还原为阶级位置与物质利益，给出多维评分与相互竞争的假设，而不是先定结论。
-        </p>
-      </div>
-    </header>
+  <section class="hs-section hs-phase" id="phase2" aria-labelledby="phase2-title">
+    <div class="hs-phase__head">
+      <p class="dndl-kicker">Phase 2 · 矛盾识别</p>
+      <h2 id="phase2-title">矛盾识别</h2>
+      <p class="hs-phase__note">
+        把事件还原为阶级位置与物质利益，给出多维评分与相互竞争的假设，而不是先定结论。
+      </p>
+    </div>
 
-    <div class="shell phase-body">
+    <div class="hs-phase__body">
       {phase2.overallContradictionLandscape && (
-        <div class="statement">
-          <p class="d3-kicker">本期的矛盾图景</p>
-          <p class="statement-text">{phase2.overallContradictionLandscape}</p>
+        <div class="hs-statement">
+          <p class="dndl-kicker">本期的矛盾图景</p>
+          <p class="hs-statement__text">{phase2.overallContradictionLandscape}</p>
         </div>
       )}
 
       {phase2.phaseSummary && (
-        <div class="ledger">
-          <div class="rail rail-violet"><h3>阶段小结</h3></div>
-          <p class="ledger-text">{phase2.phaseSummary}</p>
+        <div class="hs-ledger hs-ledger--info">
+          <div class="hs-ledger__rail"><h3>阶段小结</h3></div>
+          <div class="hs-ledger__body"><p>{phase2.phaseSummary}</p></div>
         </div>
       )}
 
       {phase2.classPositions.length > 0 && (
-        <section class="sub-section" aria-labelledby="classes-title">
-          <h3 class="sub-title" id="classes-title">阶级位置与核心利益</h3>
-          <div class="cards">
+        <section class="hs-subsection" aria-labelledby="classes-title">
+          <h3 class="hs-subsection__title" id="classes-title">阶级位置与核心利益</h3>
+          <div class="hs-cards">
             {phase2.classPositions.map((cls) => (
-              <article class="class-card">
+              <article class="hs-card">
                 <h4>{cls.className}</h4>
                 {cls.position && <p><strong>位置　</strong>{cls.position}</p>}
                 {cls.coreInterest && <p><strong>核心利益　</strong>{cls.coreInterest}</p>}
                 {(cls.contradictions?.length ?? 0) > 0 && (
-                  <ul class="tension">
+                  <ul class="hs-tension">
                     {(cls.contradictions ?? []).map((item) => (
                       <li>{item}</li>
                     ))}
@@ -354,25 +358,25 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase2.interestStructures.length > 0 && (
-        <section class="sub-section" aria-labelledby="interests-title">
-          <h3 class="sub-title" id="interests-title">物质利益结构</h3>
-          <ul class="interests">
+        <section class="hs-subsection" aria-labelledby="interests-title">
+          <h3 class="hs-subsection__title" id="interests-title">物质利益结构</h3>
+          <ul class="hs-list">
             {phase2.interestStructures.map((item) => (
               <li>
-                <div class="interest-head">
-                  <p class="interest-group">{item.interestGroup}</p>
-                  <p class="interest-intensity">
+                <div class="hs-item__head">
+                  <p class="hs-item__name">{item.interestGroup}</p>
+                  <p class="hs-intensity">
                     <span>强度 {item.intensity ?? '—'}/5</span>
-                    <span class="meter" aria-hidden="true">
+                    <span class="hs-meter" aria-hidden="true">
                       {[1, 2, 3, 4, 5].map((step) => (
-                        <span class={`seg ${(item.intensity ?? 0) >= step ? 'seg-on' : ''}`} />
+                        <span class={'hs-seg' + ((item.intensity ?? 0) >= step ? ' hs-seg--on' : '')} />
                       ))}
                     </span>
                   </p>
                 </div>
                 {item.materialInterest && <p>{item.materialInterest}</p>}
                 {item.expressionForm && (
-                  <p class="interest-form">表现形式：{item.expressionForm}</p>
+                  <p class="hs-note">表现形式：{item.expressionForm}</p>
                 )}
                 <RelatedRefs ids={item.relatedEventIds} titles={titles} />
               </li>
@@ -382,51 +386,53 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase2.scorecards.length > 0 && (
-        <section class="sub-section" aria-labelledby="scores-title">
-          <h3 class="sub-title" id="scores-title">九维评分</h3>
-          <p class="sub-note">
+        <section class="hs-subsection" aria-labelledby="scores-title">
+          <h3 class="hs-subsection__title" id="scores-title">九维评分</h3>
+          <p class="hs-note">
             每个入选事件按九个维度打分，并标注每个维度评分的置信度与理由；
             综合分低不代表事件不重要，而常意味着可核验的信息不足。
           </p>
-          <div class="scores">
+          <div class="hs-scores">
             {phase2.scorecards.map((card) => (
-              <details class="score-card">
-                <summary class="score-row">
-                  <span class="score-value">{card.compositeScore?.toFixed(2) ?? '—'}</span>
-                  <span class="score-head">
-                    <span class="score-title">{card.eventTitle}</span>
-                    <span class="score-facts">
+              <details class="hs-score">
+                <summary class="hs-score__row">
+                  <span class="hs-score__value">{card.compositeScore?.toFixed(2) ?? '—'}</span>
+                  <span class="hs-score__head">
+                    <span class="hs-score__title">{card.eventTitle}</span>
+                    <span class="hs-score__facts">
                       {card.overallConfidence && (
-                        <span class="d3-chip d3-chip--sm chip-ghost">综合置信度 {card.overallConfidence}</span>
+                        <span class="hs-chip">综合置信度 {card.overallConfidence}</span>
                       )}
                       {card.informationSufficiency && (
-                        <span class="d3-chip d3-chip--sm chip-ghost">{card.informationSufficiency}</span>
+                        <span class="hs-chip">{card.informationSufficiency}</span>
                       )}
                     </span>
                   </span>
-                  <span class="sub-toggle" aria-hidden="true">展开 ▾</span>
+                  <span class="hs-sub__toggle" aria-hidden="true">
+                    <span class="when-closed">展开</span>
+                    <span class="when-open">收起</span>
+                    <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-chevron-down"></use></svg>
+                  </span>
                 </summary>
-                <div class="score-body">
-                  <ul class="dims">
+                <div class="hs-score__body">
+                  <ul class="hs-dims">
                     {(card.dimensions ?? []).map((dim) => (
                       <li>
-                        <p class="dim-head">
-                          <span class="dim-name">
-                            {dim.id} {dim.name}
-                          </span>
-                          <span class="dim-score">{dim.score}/10</span>
+                        <p class="hs-dim__head">
+                          <span class="hs-dim__name">{dim.id} {dim.name}</span>
+                          <span class="hs-dim__score">{dim.score}/10</span>
                         </p>
-                        <span class={`bar ${scoreTone(dim.score)}`}>
-                          <span class="bar-fill" style={`width:${Math.max(0, Math.min(100, dim.score * 10))}%`} />
+                        <span class={'hs-bar hs-bar--' + scoreTone(dim.score)}>
+                          <span class="hs-bar__fill" style={'width:' + Math.max(0, Math.min(100, dim.score * 10)) + '%'} />
                         </span>
-                        <p class="dim-note">
-                          {dim.confidence ? `置信度 ${dim.confidence} · ` : ''}
+                        <p class="hs-dim__note">
+                          {dim.confidence ? '置信度 ' + dim.confidence + ' · ' : ''}
                           {dim.rationale}
                         </p>
                       </li>
                     ))}
                   </ul>
-                  {card.scoringSummary && <p class="score-summary">{card.scoringSummary}</p>}
+                  {card.scoringSummary && <p class="hs-score__summary">{card.scoringSummary}</p>}
                 </div>
               </details>
             ))}
@@ -435,24 +441,24 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase2.competingHypotheses.length > 0 && (
-        <section class="sub-section" aria-labelledby="hyp-title">
-          <h3 class="sub-title" id="hyp-title">竞争性假设</h3>
-          <ul class="hypotheses">
+        <section class="hs-subsection" aria-labelledby="hyp-title">
+          <h3 class="hs-subsection__title" id="hyp-title">竞争性假设</h3>
+          <ul class="hs-list">
             {phase2.competingHypotheses.map((hypothesis) => (
               <li>
-                <div class="hyp-head">
-                  <p class="hyp-id">{hypothesis.hypothesisId}</p>
-                  <p class="hyp-prob">
+                <div class="hs-item__head">
+                  <p class="hs-item__name">{hypothesis.hypothesisId}</p>
+                  <p class="hs-prob">
                     评估概率 {Math.round((hypothesis.assessedProbability ?? 0) * 100)}%
                   </p>
                 </div>
-                <p class="hyp-desc">{hypothesis.description}</p>
-                <div class="hyp-cols">
+                <p class="hs-item__desc">{hypothesis.description}</p>
+                <div class="hs-cols">
                   {hypothesis.supportingEvidence && (
-                    <p class="hyp-col"><strong>支持证据　</strong>{hypothesis.supportingEvidence}</p>
+                    <p class="hs-col"><strong>支持证据　</strong>{hypothesis.supportingEvidence}</p>
                   )}
                   {hypothesis.contradictingEvidence && (
-                    <p class="hyp-col"><strong>相反证据　</strong>{hypothesis.contradictingEvidence}</p>
+                    <p class="hs-col"><strong>相反证据　</strong>{hypothesis.contradictingEvidence}</p>
                   )}
                 </div>
                 <RelatedRefs ids={hypothesis.relatedEventIds} titles={titles} />
@@ -466,40 +472,38 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 )}
 
 {phase4 && (
-  <section class="phase" id="phase4" aria-labelledby="phase4-title">
-    <header class="phase-head field field-amber">
-      <div class="shell">
-        <p class="d3-kicker">PHASE 4</p>
-        <h2 id="phase4-title">历史定位</h2>
-        <p class="phase-note">
-          把本周事件放进更长的时间尺度：时代主题、跨领域的隐藏联系、历史类比与系统原型。
-        </p>
-        <p class="phase-flags">
-          <span class={`d3-chip d3-chip--sm ${phase4.empiricalDegraded ? 'chip-crimson' : 'chip-emerald'}`}>
-            {phase4.empiricalDegraded ? '本期该阶段被降级' : '本期该阶段未降级'}
-          </span>
-        </p>
-      </div>
-    </header>
+  <section class="hs-section hs-phase" id="phase4" aria-labelledby="phase4-title">
+    <div class="hs-phase__head">
+      <p class="dndl-kicker">Phase 4 · 历史定位</p>
+      <h2 id="phase4-title">历史定位</h2>
+      <p class="hs-phase__note">
+        把本周事件放进更长的时间尺度：时代主题、跨领域的隐藏联系、历史类比与系统原型。
+      </p>
+      <p class="hs-flags">
+        <span class={'hs-chip ' + (phase4.empiricalDegraded ? 'hs-chip--danger' : 'hs-chip--ok')}>
+          {phase4.empiricalDegraded ? '本期该阶段被降级' : '本期该阶段未降级'}
+        </span>
+      </p>
+    </div>
 
-    <div class="shell phase-body">
+    <div class="hs-phase__body">
       {phase4.phaseSummary && (
-        <div class="ledger">
-          <div class="rail rail-amber"><h3>阶段小结</h3></div>
-          <p class="ledger-text">{phase4.phaseSummary}</p>
+        <div class="hs-ledger hs-ledger--warning">
+          <div class="hs-ledger__rail"><h3>阶段小结</h3></div>
+          <div class="hs-ledger__body"><p>{phase4.phaseSummary}</p></div>
         </div>
       )}
 
       {phase4.epochThemes.length > 0 && (
-        <section class="sub-section" aria-labelledby="epoch-title">
-          <h3 class="sub-title" id="epoch-title">时代主题</h3>
-          <div class="cards">
+        <section class="hs-subsection" aria-labelledby="epoch-title">
+          <h3 class="hs-subsection__title" id="epoch-title">时代主题</h3>
+          <div class="hs-cards">
             {phase4.epochThemes.map((theme) => (
-              <article class="class-card">
+              <article class="hs-card">
                 <h4>{theme.themeName}</h4>
                 {theme.description && <p>{theme.description}</p>}
                 {theme.relevanceToCurrentEvents && (
-                  <p class="theme-relevance">与本周事件的关联：{theme.relevanceToCurrentEvents}</p>
+                  <p class="hs-note">与本周事件的关联：{theme.relevanceToCurrentEvents}</p>
                 )}
                 <RelatedRefs ids={theme.relatedEventIds} titles={titles} />
               </article>
@@ -509,22 +513,22 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase4.hiddenConnections.length > 0 && (
-        <section class="sub-section" aria-labelledby="hidden-title">
-          <h3 class="sub-title" id="hidden-title">隐藏联系</h3>
-          <ul class="pairs">
+        <section class="hs-subsection" aria-labelledby="hidden-title">
+          <h3 class="hs-subsection__title" id="hidden-title">隐藏联系</h3>
+          <ul class="hs-list">
             {phase4.hiddenConnections.map((connection) => (
               <li>
-                <p class="pair-name">{connection.connectionName}</p>
-                <p class="pair-route">
+                <p class="hs-item__name">{connection.connectionName}</p>
+                <p class="hs-route">
                   <span>{connection.entityA}</span>
-                  <span class="pair-arrow" aria-hidden="true">↔</span>
+                  <span class="hs-route__arrow" aria-hidden="true">↔</span>
                   <span>{connection.entityB}</span>
                 </p>
                 {connection.connectionMechanism && (
                   <p><strong>作用机制　</strong>{connection.connectionMechanism}</p>
                 )}
                 {connection.significance && (
-                  <p class="pair-significance">意义：{connection.significance}</p>
+                  <p class="hs-note">意义：{connection.significance}</p>
                 )}
                 <RelatedRefs ids={connection.relatedEventIds} titles={titles} />
               </li>
@@ -534,27 +538,25 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase4.historicalAnalogies.length > 0 && (
-        <section class="sub-section" aria-labelledby="analogy-title">
-          <h3 class="sub-title" id="analogy-title">历史类比</h3>
-          <ul class="analogies">
+        <section class="hs-subsection" aria-labelledby="analogy-title">
+          <h3 class="hs-subsection__title" id="analogy-title">历史类比</h3>
+          <ul class="hs-list">
             {phase4.historicalAnalogies.map((analogy) => (
               <li>
-                <p class="analogy-name">{analogy.analogyName}</p>
+                <p class="hs-item__name">{analogy.analogyName}</p>
                 {analogy.historicalPeriod && (
-                  <p class="analogy-period">
-                    {analogy.historicalPeriod} · {analogy.historicalEvent}
-                  </p>
+                  <p class="hs-meta">{analogy.historicalPeriod} · {analogy.historicalEvent}</p>
                 )}
-                <div class="analogy-cols">
+                <div class="hs-cols">
                   {analogy.similarity && (
-                    <p class="analogy-col"><strong>相似　</strong>{analogy.similarity}</p>
+                    <p class="hs-col"><strong>相似　</strong>{analogy.similarity}</p>
                   )}
                   {analogy.difference && (
-                    <p class="analogy-col"><strong>差异　</strong>{analogy.difference}</p>
+                    <p class="hs-col"><strong>差异　</strong>{analogy.difference}</p>
                   )}
                 </div>
                 {analogy.lessonForToday && (
-                  <p class="analogy-lesson">对当下的启示：{analogy.lessonForToday}</p>
+                  <p class="hs-note">对当下的启示：{analogy.lessonForToday}</p>
                 )}
                 <RelatedRefs ids={analogy.relatedEventIds} titles={titles} />
               </li>
@@ -564,20 +566,20 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase4.systemArchetypes.length > 0 && (
-        <section class="sub-section" aria-labelledby="archetype-title">
-          <h3 class="sub-title" id="archetype-title">系统原型</h3>
-          <ul class="archetypes">
+        <section class="hs-subsection" aria-labelledby="archetype-title">
+          <h3 class="hs-subsection__title" id="archetype-title">系统原型</h3>
+          <ul class="hs-list">
             {phase4.systemArchetypes.map((archetype) => (
               <li>
-                <p class="archetype-name">
+                <p class="hs-item__name">
                   {archetype.patternName}
                   {archetype.archetypeType && (
-                    <span class="d3-chip d3-chip--sm chip-steel">{archetype.archetypeType}</span>
+                    <span class="hs-chip">{archetype.archetypeType}</span>
                   )}
                 </p>
                 {archetype.description && <p>{archetype.description}</p>}
                 {archetype.structuralFeatures && (
-                  <p class="archetype-structure">结构特征：{archetype.structuralFeatures}</p>
+                  <p class="hs-note">结构特征：{archetype.structuralFeatures}</p>
                 )}
                 <RelatedRefs ids={archetype.relatedEventIds} titles={titles} />
               </li>
@@ -590,51 +592,49 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 )}
 
 {phase5 && (
-  <section class="phase" id="phase5" aria-labelledby="phase5-title">
-    <header class="phase-head field field-emerald">
-      <div class="shell">
-        <p class="d3-kicker">PHASE 5</p>
-        <h2 id="phase5-title">实践导向</h2>
-        <p class="phase-note">
-          把判断落回可检验的形式：情景概率、先行信号与阈值、上周预测的校准结果。
-        </p>
-      </div>
-    </header>
+  <section class="hs-section hs-phase" id="phase5" aria-labelledby="phase5-title">
+    <div class="hs-phase__head">
+      <p class="dndl-kicker">Phase 5 · 实践导向</p>
+      <h2 id="phase5-title">实践导向</h2>
+      <p class="hs-phase__note">
+        把判断落回可检验的形式：情景概率、先行信号与阈值、上周预测的校准结果。
+      </p>
+    </div>
 
-    <div class="shell phase-body">
+    <div class="hs-phase__body">
       {phase5.practiceSignificance && (
-        <div class="statement">
-          <p class="d3-kicker">实践意义</p>
-          <p class="statement-text">{phase5.practiceSignificance}</p>
+        <div class="hs-statement">
+          <p class="dndl-kicker">实践意义</p>
+          <p class="hs-statement__text">{phase5.practiceSignificance}</p>
         </div>
       )}
 
       {phase5.scenarios.length > 0 && (
-        <section class="sub-section" aria-labelledby="scenario-title">
-          <h3 class="sub-title" id="scenario-title">情景推演</h3>
-          <div class="cards cards-3">
+        <section class="hs-subsection" aria-labelledby="scenario-title">
+          <h3 class="hs-subsection__title" id="scenario-title">情景推演</h3>
+          <div class="hs-cards hs-cards--3">
             {phase5.scenarios.map((scenario) => (
-              <article class="scenario">
-                <p class="scenario-prob">
+              <article class="hs-card hs-scenario">
+                <p class="hs-scenario__prob">
                   {Math.round((scenario.probability ?? 0) * 100)}%
                 </p>
-                <span class={`bar ${scoreTone((scenario.probability ?? 0) * 10)}`}>
+                <span class={'hs-bar hs-bar--' + scoreTone((scenario.probability ?? 0) * 10)}>
                   <span
-                    class="bar-fill"
-                    style={`width:${Math.min(100, Math.max(0, (scenario.probability ?? 0) * 100))}%`}
+                    class="hs-bar__fill"
+                    style={'width:' + Math.min(100, Math.max(0, (scenario.probability ?? 0) * 100)) + '%'}
                   />
                 </span>
-                <p class="scenario-kind">
-                  <span class={`d3-chip d3-chip--sm ${scenarioTone[scenario.scenarioType ?? ''] ?? 'chip-steel'}`}>
+                <p class="hs-scenario__kind">
+                  <span class="hs-chip">
                     {scenarioName[scenario.scenarioType ?? ''] ?? scenario.scenarioType ?? '未标注类型'}
                   </span>
                 </p>
                 <h4>{scenario.title}</h4>
                 {scenario.description && <p>{scenario.description}</p>}
                 {(scenario.keyAssumptions?.length ?? 0) > 0 && (
-                  <div class="scenario-block">
-                    <p class="scenario-label">关键假设</p>
-                    <ul>
+                  <div class="hs-scenario__block">
+                    <p class="hs-scenario__label">关键假设</p>
+                    <ul class="hs-bullets">
                       {(scenario.keyAssumptions ?? []).map((item) => (
                         <li>{item}</li>
                       ))}
@@ -642,9 +642,9 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
                   </div>
                 )}
                 {(scenario.earlySignals?.length ?? 0) > 0 && (
-                  <div class="scenario-block">
-                    <p class="scenario-label">先行信号</p>
-                    <ul>
+                  <div class="hs-scenario__block">
+                    <p class="hs-scenario__label">先行信号</p>
+                    <ul class="hs-bullets">
                       {(scenario.earlySignals ?? []).map((item) => (
                         <li>{item}</li>
                       ))}
@@ -659,24 +659,24 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase5.signalsToWatch.length > 0 && (
-        <section class="sub-section" aria-labelledby="signal-title">
-          <h3 class="sub-title" id="signal-title">待观察信号</h3>
-          <ul class="signals">
+        <section class="hs-subsection" aria-labelledby="signal-title">
+          <h3 class="hs-subsection__title" id="signal-title">待观察信号</h3>
+          <ul class="hs-list">
             {phase5.signalsToWatch.map((signal) => (
               <li>
-                <div class="signal-head">
-                  <p class="signal-name">{signal.signalName}</p>
-                  <p class="signal-meta">
+                <div class="hs-item__head">
+                  <p class="hs-item__name">{signal.signalName}</p>
+                  <p class="hs-chips">
                     {signal.priority !== undefined && (
-                      <span class="d3-chip d3-chip--sm chip-ghost">优先级 {signal.priority}</span>
+                      <span class="hs-chip">优先级 {signal.priority}</span>
                     )}
-                    {signal.trend && <span class="d3-chip d3-chip--sm chip-ghost">趋势 {signal.trend}</span>}
+                    {signal.trend && <span class="hs-chip">趋势 {signal.trend}</span>}
                   </p>
                 </div>
                 {signal.indicator && <p><strong>观察指标　</strong>{signal.indicator}</p>}
                 {signal.threshold && <p><strong>触发阈值　</strong>{signal.threshold}</p>}
                 {signal.currentValue && <p><strong>当前值　</strong>{signal.currentValue}</p>}
-                {signal.description && <p class="signal-note">{signal.description}</p>}
+                {signal.description && <p class="hs-note">{signal.description}</p>}
               </li>
             ))}
           </ul>
@@ -684,12 +684,12 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
       )}
 
       {phase5.calibration && (
-        <section class="sub-section" aria-labelledby="calib-title">
-          <h3 class="sub-title" id="calib-title">上周校准</h3>
-          <div class="calib">
-            <p class="calib-score">
+        <section class="hs-subsection" aria-labelledby="calib-title">
+          <h3 class="hs-subsection__title" id="calib-title">上周校准</h3>
+          <div class="hs-calib">
+            <p class="hs-calib__score">
               {typeof phase5.calibration.accuracyScore === 'number'
-                ? `准确度评分 ${phase5.calibration.accuracyScore.toFixed(2)}`
+                ? '准确度评分 ' + phase5.calibration.accuracyScore.toFixed(2)
                 : '准确度评分：本期未记录'}
             </p>
             {phase5.calibration.predictionSummary && (
@@ -709,328 +709,48 @@ const cost = typeof week.meta?.totalApiCost === 'number' ? `$${week.meta.totalAp
 )}
 
 {week.meta && (
-  <section class="run field field-steel" id="run" aria-labelledby="run-title">
-    <div class="shell">
-      <p class="d3-kicker">RUN RECORD</p>
+  <section class="hs-section hs-run" id="run" aria-labelledby="run-title">
+    <div class="dndl-section-head">
       <h2 id="run-title">生成记录</h2>
-      <p class="run-note">
-        以下数值由流水线在生成本期数据时自报，属于生成过程记录，不是页面的更新时间，
-        也不代表内容已通过外部审核。
-      </p>
-      <dl class="run-grid">
-        <div>
-          <dt>辩证层模型</dt>
-          <dd>{week.meta.modelVersions?.dialectical ?? '未记录'}</dd>
-        </div>
-        <div>
-          <dt>经验层模型</dt>
-          <dd>{week.meta.modelVersions?.empirical ?? '未记录'}</dd>
-        </div>
-        <div>
-          <dt>运行时长</dt>
-          <dd>{duration ?? '未记录'}</dd>
-        </div>
-        <div>
-          <dt>API 费用</dt>
-          <dd>{cost ?? '未记录'}</dd>
-        </div>
-        <div>
-          <dt>核验轮次</dt>
-          <dd>{week.meta.verificationPasses ?? '未记录'}</dd>
-        </div>
-        <div>
-          <dt>降级阶段</dt>
-          <dd>
-            {week.meta.empiricalDegradations.length > 0
-              ? week.meta.empiricalDegradations.join('、')
-              : '无'}
-          </dd>
-        </div>
-        <div>
-          <dt>运行编号</dt>
-          <dd>{week.meta.runId ?? '未记录'}</dd>
-        </div>
-      </dl>
+      <p class="hs-meta">流水线自报</p>
     </div>
+    <p class="hs-note">
+      以下数值由流水线在生成本期数据时自报，属于生成过程记录，不是页面的更新时间，
+      也不代表内容已通过外部审核。
+    </p>
+    <dl class="hs-run__grid">
+      <div>
+        <dt>辩证层模型</dt>
+        <dd>{week.meta.modelVersions?.dialectical ?? '未记录'}</dd>
+      </div>
+      <div>
+        <dt>经验层模型</dt>
+        <dd>{week.meta.modelVersions?.empirical ?? '未记录'}</dd>
+      </div>
+      <div>
+        <dt>运行时长</dt>
+        <dd>{duration ?? '未记录'}</dd>
+      </div>
+      <div>
+        <dt>API 费用</dt>
+        <dd>{cost ?? '未记录'}</dd>
+      </div>
+      <div>
+        <dt>核验轮次</dt>
+        <dd>{week.meta.verificationPasses ?? '未记录'}</dd>
+      </div>
+      <div>
+        <dt>降级阶段</dt>
+        <dd>
+          {week.meta.empiricalDegradations.length > 0
+            ? week.meta.empiricalDegradations.join('、')
+            : '无'}
+        </dd>
+      </div>
+      <div>
+        <dt>运行编号</dt>
+        <dd>{week.meta.runId ?? '未记录'}</dd>
+      </div>
+    </dl>
   </section>
 )}
-
-
-<style>
-  .phase {
-    margin-top: var(--d3-space-8);
-    padding-top: var(--d3-space-5);
-    border-top: 4px solid var(--d3-ink);
-  }
-  .phase-head { padding: 0 0 var(--d3-space-4); border-bottom: 1px solid var(--d3-line); }
-  .phase-head h2 {
-    margin-top: var(--d3-space-2);
-    font-size: var(--d3-fs-3xl);
-    letter-spacing: -0.02em;
-  }
-  .phase-note {
-    margin-top: var(--d3-space-2);
-    max-width: 68ch;
-    font-size: var(--d3-fs-sm);
-    line-height: 1.7;
-    color: var(--d3-ink-2);
-  }
-  .phase-flags { display: flex; flex-wrap: wrap; gap: var(--d3-space-1); margin-top: var(--d3-space-3); }
-  .phase-body {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--d3-space-7);
-    padding-top: var(--d3-space-6);
-  }
-  .phase-body > * { min-width: 0; }
-
-  .ledger {
-    display: grid;
-    gap: var(--d3-space-2);
-    padding: var(--d3-space-4) 0;
-    border-bottom: 1px solid var(--d3-line-soft);
-  }
-  @media (min-width: 860px) {
-    .ledger { grid-template-columns: 160px minmax(0, 1fr); gap: var(--d3-space-5); }
-  }
-  .rail { align-self: start; padding-left: var(--d3-space-2); border-left: 3px solid var(--d3-line-strong); }
-  .rail-cyan { border-left-color: var(--d3-signal); }
-  .rail-violet { border-left-color: var(--d3-accent-4); }
-  .rail-amber { border-left-color: var(--d3-warning); }
-  .rail h3 {
-    font-family: var(--d3-font-mono);
-    font-size: var(--d3-fs-2xs);
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    line-height: 1.5;
-    color: var(--d3-ink-2);
-  }
-  .ledger-text { max-width: 74ch; font-size: var(--d3-fs-base); line-height: 1.75; }
-
-  .tally {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    border-top: 2px solid var(--d3-ink);
-    border-bottom: 1px solid var(--d3-line);
-  }
-  .tally-item { padding: var(--d3-space-3) var(--d3-space-4) var(--d3-space-3) 0; border-right: 1px solid var(--d3-line); }
-  .tally-item:last-child { border-right: 0; }
-  .tally-value { font-family: var(--d3-font-narrow); font-size: var(--d3-fs-3xl); font-weight: 500; line-height: 1; }
-  .tally-label { margin-top: var(--d3-space-1); font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); letter-spacing: 0.08em; color: var(--d3-ink-3); }
-
-  .sub { border-top: 1px solid var(--d3-line); border-bottom: 1px solid var(--d3-line); }
-  .sub-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--d3-space-4);
-    min-height: 44px;
-    padding: var(--d3-space-3) 0;
-    cursor: pointer;
-    list-style: none;
-    font-size: var(--d3-fs-sm);
-    font-weight: 600;
-  }
-  .sub-row::-webkit-details-marker { display: none; }
-  .sub[open] > .sub-row { border-bottom: 1px solid var(--d3-line); }
-  .sub-toggle { font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); color: var(--d3-ink-3); white-space: nowrap; }
-  .sub[open] > .sub-row .sub-toggle { font-size: 0; }
-  .sub[open] > .sub-row .sub-toggle::after { content: '收起'; font-size: var(--d3-fs-2xs); }
-  .sub-inset { border-top: 1px solid var(--d3-line); }
-
-  .excluded { list-style: none; margin: 0; padding: var(--d3-space-3) 0 var(--d3-space-5); display: grid; gap: var(--d3-space-3); }
-  .excluded li { display: grid; gap: 2px; padding-left: var(--d3-space-3); border-left: 3px solid var(--d3-line-strong); }
-  .excluded-title { font-weight: 600; font-size: var(--d3-fs-sm); }
-  .excluded-reason { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-
-  .sub-section {
-    display: grid;
-    gap: var(--d3-space-3);
-    margin-top: var(--d3-space-6);
-    padding-top: var(--d3-space-4);
-    border-top: 2px solid var(--d3-ink);
-  }
-  .sub-section > * { min-width: 0; }
-  .sub-title { font-size: var(--d3-fs-xl); letter-spacing: -0.015em; }
-  .sub-note { max-width: 76ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-
-  .statement { padding: var(--d3-space-4); border-left: 3px solid var(--d3-ink); background: var(--d3-surface); }
-  .statement .d3-kicker { margin-bottom: var(--d3-space-2); }
-  .statement-text { max-width: 72ch; font-family: var(--d3-font-display); font-size: var(--d3-fs-lg); line-height: 1.75; }
-
-  .cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--d3-space-4); }
-  @media (min-width: 760px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 1000px) { .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-  .class-card {
-    display: grid;
-    gap: var(--d3-space-2);
-    align-content: start;
-    padding: var(--d3-space-4);
-    border: 1px solid var(--d3-line);
-    border-top: 3px solid var(--d3-ink);
-    background: var(--d3-surface-raised);
-  }
-  .class-card h4 { font-family: var(--d3-font-display); font-size: var(--d3-fs-lg); }
-  .class-card p { max-width: 72ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .class-card p strong { color: var(--d3-ink); }
-  .tension { display: grid; gap: 2px; margin-top: var(--d3-space-1); }
-  .tension li { padding-left: var(--d3-space-2); border-left: 2px solid var(--d3-danger); font-size: var(--d3-fs-sm); line-height: 1.65; color: var(--d3-ink-2); }
-
-  .interests, .signals, .hypotheses, .pairs, .analogies, .archetypes {
-    display: grid;
-    gap: 0;
-    border-top: 2px solid var(--d3-ink);
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .interests > li, .signals > li, .hypotheses > li, .pairs > li, .analogies > li, .archetypes > li {
-    display: grid;
-    gap: var(--d3-space-2);
-    padding: var(--d3-space-4) 0;
-    border-bottom: 1px solid var(--d3-line);
-  }
-  .interests p, .signals p, .hypotheses p, .pairs p, .analogies p, .archetypes p {
-    max-width: 74ch;
-    font-size: var(--d3-fs-sm);
-    line-height: 1.7;
-  }
-  .interest-head, .hyp-head, .signal-head {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--d3-space-2);
-  }
-  .interest-group, .hyp-id, .signal-name { font-family: var(--d3-font-display); font-size: var(--d3-fs-base); font-weight: 600; }
-  .interest-intensity { display: flex; align-items: center; gap: var(--d3-space-2); font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); color: var(--d3-ink-3); }
-  .meter { display: inline-flex; gap: 2px; }
-  .seg { width: 12px; height: 8px; background: var(--d3-line); }
-  .seg-on { background: var(--d3-signal); }
-  .hyp-prob { font-family: var(--d3-font-narrow); font-size: var(--d3-fs-md); }
-  .hyp-desc { font-weight: 600; color: var(--d3-ink); }
-  .hyp-cols, .analogy-cols { display: grid; gap: var(--d3-space-2); }
-  @media (min-width: 760px) {
-    .hyp-cols, .analogy-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--d3-space-5); }
-  }
-  .hyp-col, .analogy-col { font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .hyp-col strong, .analogy-col strong { color: var(--d3-ink); }
-  .pair-route { display: flex; flex-wrap: wrap; align-items: center; gap: var(--d3-space-2); }
-  .pair-name, .analogy-name { font-family: var(--d3-font-display); font-size: var(--d3-fs-lg); font-weight: 600; }
-  .pair-arrow { color: var(--d3-ink-3); }
-  .archetype-name { display: flex; flex-wrap: wrap; align-items: center; gap: var(--d3-space-1); font-family: var(--d3-font-display); font-size: var(--d3-fs-base); font-weight: 600; }
-
-  .scores { display: grid; gap: 0; }
-  .score-card { border-bottom: 1px solid var(--d3-line); }
-  .score-row {
-    display: flex;
-    align-items: center;
-    gap: var(--d3-space-4);
-    min-height: 56px;
-    padding: var(--d3-space-3) 0;
-    cursor: pointer;
-    list-style: none;
-  }
-  .score-row::-webkit-details-marker { display: none; }
-  .score-value { min-width: 4rem; font-family: var(--d3-font-narrow); font-size: var(--d3-fs-2xl); line-height: 1; }
-  .score-head { display: grid; gap: 2px; flex: 1; min-width: 0; }
-  .score-title { font-weight: 600; }
-  .score-facts { display: flex; flex-wrap: wrap; gap: var(--d3-space-1); }
-  .score-body { display: grid; gap: var(--d3-space-4); padding: var(--d3-space-2) 0 var(--d3-space-5); }
-  .score-summary { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.75; }
-  .dims { display: grid; gap: var(--d3-space-3); margin: 0; padding: 0; list-style: none; }
-  .dims li { display: grid; gap: 4px; }
-  .dim-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: var(--d3-space-4);
-    font-size: var(--d3-fs-sm);
-    font-weight: 600;
-  }
-  .dim-score { color: var(--d3-ink-2); }
-  .dim-note { max-width: 74ch; font-size: var(--d3-fs-2xs); line-height: 1.6; color: var(--d3-ink-3); }
-  .bar { display: block; height: 6px; background: var(--d3-surface-sunken); }
-  .bar-fill { display: block; height: 100%; background: var(--d3-ink); }
-  .bar-high .bar-fill { background: var(--d3-signal); }
-  .bar-mid .bar-fill { background: var(--d3-warning); }
-  .bar-low .bar-fill { background: var(--d3-danger); }
-
-  .claims, .grades, .gaps, .matrix { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
-  .claims > li, .grades > li, .gaps > li, .matrix > li {
-    display: grid;
-    gap: 4px;
-    padding: var(--d3-space-3) 0;
-    border-top: 1px solid var(--d3-line-soft);
-  }
-  .claims p, .grades p, .gaps p, .matrix p { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.7; }
-  .claim-text, .matrix-fact { font-weight: 600; color: var(--d3-ink); }
-  .claim-meta, .grade-name, .matrix-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--d3-space-1); }
-  .claim-note, .grade-impact, .gap-sources, .matrix-sources, .theme-relevance, .analogy-lesson, .archetype-structure, .interest-form, .signal-note, .pair-significance {
-    font-size: var(--d3-fs-2xs);
-    line-height: 1.65;
-    color: var(--d3-ink-3);
-  }
-
-  .dossier { display: grid; gap: var(--d3-space-3); padding-top: var(--d3-space-4); border-top: 2px solid var(--d3-ink); }
-  .dossier-head { display: grid; gap: var(--d3-space-1); }
-  .dossier-no { font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); letter-spacing: 0.1em; color: var(--d3-ink-3); }
-  .dossier h4 { font-family: var(--d3-font-display); font-size: var(--d3-fs-xl); }
-  .dossier-facts { display: flex; flex-wrap: wrap; gap: var(--d3-space-1); }
-  .dossier-summary { max-width: 76ch; font-size: var(--d3-fs-sm); line-height: 1.7; }
-  .ach { padding: var(--d3-space-3) 0; border-top: 1px solid var(--d3-line-soft); }
-  .ach-prop { font-weight: 600; font-size: var(--d3-fs-sm); line-height: 1.7; }
-  .ach-list { display: grid; gap: var(--d3-space-2); margin: var(--d3-space-2) 0 0; padding: 0; list-style: none; }
-  .ach-list > li { padding-left: var(--d3-space-3); border-left: 2px solid var(--d3-accent-4); }
-  .ach-label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--d3-space-1); font-size: var(--d3-fs-sm); line-height: 1.7; }
-  .ach-line { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .ach-line strong { color: var(--d3-ink); }
-
-  .scenario {
-    display: grid;
-    gap: var(--d3-space-2);
-    align-content: start;
-    padding: var(--d3-space-4);
-    border: 1px solid var(--d3-line);
-    border-top: 3px solid var(--d3-signal);
-    background: var(--d3-surface-raised);
-  }
-  .scenario-prob { font-family: var(--d3-font-narrow); font-size: var(--d3-fs-3xl); line-height: 1; }
-  .scenario-kind { display: flex; }
-  .scenario h4 { font-family: var(--d3-font-display); font-size: var(--d3-fs-lg); }
-  .scenario p { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .scenario-block { display: grid; gap: 4px; }
-  .scenario-label { font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); letter-spacing: 0.08em; color: var(--d3-ink-3); }
-  .scenario-block ul { display: grid; gap: 2px; margin: 0; padding-left: var(--d3-space-4); font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .calib { display: grid; gap: var(--d3-space-1); padding: var(--d3-space-4); border-left: 3px solid var(--d3-success); background: var(--d3-surface); }
-  .calib p { max-width: 74ch; font-size: var(--d3-fs-sm); line-height: 1.7; }
-  .calib-score { font-weight: 600; }
-
-  .run { margin-top: var(--d3-space-8); padding-top: var(--d3-space-5); border-top: 2px solid var(--d3-ink); }
-  .run h2 { margin-top: var(--d3-space-1); font-size: var(--d3-fs-2xl); }
-  .run-note { margin-top: var(--d3-space-2); max-width: 72ch; font-size: var(--d3-fs-sm); line-height: 1.7; color: var(--d3-ink-2); }
-  .run-grid {
-    display: grid;
-    gap: 1px;
-    grid-template-columns: minmax(0, 1fr);
-    margin: var(--d3-space-5) 0 0;
-    border: 1px solid var(--d3-line);
-    background: var(--d3-line);
-  }
-  @media (min-width: 640px) { .run-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (min-width: 1000px) { .run-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-  .run-grid > div { padding: var(--d3-space-3) var(--d3-space-4); background: var(--d3-surface); }
-  .run-grid dt { font-family: var(--d3-font-mono); font-size: var(--d3-fs-2xs); letter-spacing: 0.08em; color: var(--d3-ink-3); }
-  .run-grid dd { margin: var(--d3-space-1) 0 0; font-family: var(--d3-font-narrow); font-size: var(--d3-fs-md); }
-
-  .phase-body { overflow-wrap: anywhere; }
-  .scores, .score-card, .dims, .dims li { min-width: 0; }
-  .phase-body .d3-chip { max-width: 100%; white-space: normal; }
-
-  @media (max-width: 760px) {
-    .phase { margin-top: var(--d3-space-7); }
-    .tally-value { font-size: var(--d3-fs-2xl); }
-    .score-row { gap: var(--d3-space-2); }
-    .score-value { min-width: 3rem; }
-  }
-</style>

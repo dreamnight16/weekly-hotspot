@@ -14,9 +14,9 @@ const list = (ids ?? []).map((id) => ({ id: String(id), hit: titles.get(String(i
     <span class="hs-refs__label">{label}</span>
     {list.map(({ id, hit }) =>
       hit?.href ? (
-        <a class="d3-chip" href={hit.href}>{hit.title}</a>
+        <a class="hs-chip hs-chip--link" href={hit.href}>{hit.title}</a>
       ) : (
-        <span class="d3-chip">{hit?.title ?? '候选 #' + id}</span>
+        <span class="hs-chip">{hit?.title ?? '候选 #' + id}</span>
       ),
     )}
   </p>

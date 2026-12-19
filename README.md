@@ -11,11 +11,13 @@ Collects weekly hotspot material, builds an evidence dossier **before** analysis
 
 *Data flow as implemented. Counts and scores come from the committed fixtures; this is a technical chart, not a product screenshot.*
 
-![Dianalyze web home at 1440×900 (desktop)](web/public/images/home-1440.png)
+![Dianalyze web home at 1440×900 (desktop)](docs/screenshots/dndl4/home-1440.png)
 
-![Dianalyze web home at 390×844 (mobile)](web/public/images/home-390.png)
+![Dianalyze web issue page at 1440×900 (desktop)](docs/screenshots/dndl4/week-1440.png)
 
-*Dianalyze web build, 2026-W41: desktop 1440×900 and mobile 390×844. Captured from the local Astro build of this commit. The mobile image is a real 390 px viewport, not a scaled desktop screenshot.*
+![Dianalyze web home at 390×844 (mobile)](docs/screenshots/dndl4/home-390.png)
+
+*Dianalyze web build on DNDL 4.0, issue 2026-W51: home and issue detail at 1440×900, home at 390×844. Captured from the local Astro build of this commit. The mobile image is a real 390 px viewport, not a scaled desktop screenshot.*
 
 ## Architecture
 
@@ -140,7 +142,7 @@ python weekly-cli/evaluation/holdout.py
 
 - **Core:** Python 3.11+, Pydantic v2, httpx, ddgs, pinned chinese-scraper-utils
 - **Optional analysis:** DeepSeek API (`deepseek-chat`) through the OpenAI SDK
-- **Web:** Astro ^7.3.7, TypeScript ^7.0.2, static `.astro` components; no client-side framework
+- **Web:** Astro ^7.3.7, TypeScript ^7.0.2, static `.astro` components; no client-side framework; DNDL 4.0 fixed layer vendored under `web/public/vendor/dndl4/`, page styles use semantic tokens only
 - **Storage:** JSON files in the repository; no database
 
 ## Limitations
