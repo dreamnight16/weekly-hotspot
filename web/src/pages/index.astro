@@ -8,7 +8,6 @@ import {
   firstStart,
   lastEnd,
   daysBetween,
-  blogPostUrl,
 } from '../lib/weeks';
 
 const [feature, ...rest] = weeks;
@@ -55,10 +54,6 @@ const excerpt = (text: string, max = 160) => (text.length > max ? text.slice(0, 
           <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-arrow-right"></use></svg>
         </a>
         <a class="dndl-btn dndl-btn--outline" href="#archive">浏览全部期次</a>
-        <a class="dndl-btn dndl-btn--outline" href={blogPostUrl(feature.id)} target="_blank" rel="noopener">
-          博客文章
-          <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-external"></use></svg>
-        </a>
       </div>
     </div>
   </section>

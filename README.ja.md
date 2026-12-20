@@ -28,7 +28,7 @@ Weibo / Zhihu / Hacker News
   ↓ Phase 1-5：弁証法分析 + 実証チェック（任意のモデル）
   ↓ 主張の分類 → 修正（KEEP / QUALIFY / REWRITE / REMOVE）
   ↓ 公開ゲート：ALLOW / DEGRADE / BLOCK
-出力 → JSON + Markdown → Blog-mizuki；週次データ → Astro サイト
+出力 → JSON → web/src/data/weekly → Astro サイト
 ```
 
 ## プロジェクト構成
@@ -105,7 +105,6 @@ web/                     # Astro 静的サイト
 ```bash
 # 任意：分析フェーズを有効にする
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -136,7 +135,7 @@ python weekly-cli/evaluation/holdout.py
 
 ### 自動実行
 
-`.github/workflows/weekly-analysis.yml` が毎週実行され、結果を Blog-mizuki に書き込みます。任意の GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。`BLOG_PAT` が無い、または `Blog-mizuki` を読めない場合はブログへのプッシュをスキップし、Web データは引き続きコミットします。
+`.github/workflows/weekly-analysis.yml` は毎週実行され、JSON の結果を `web/src/data/weekly/` にコミットします。任意の GitHub Secret は `DEEPSEEK_API_KEY` のみです。未設定の場合は証拠整理のみのレポートを出力します。
 
 ## 技術スタック
 
@@ -156,7 +155,6 @@ python weekly-cli/evaluation/holdout.py
 ## 関連プロジェクト
 
 - [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — 本プロジェクトが使う共通ユーティリティ
-- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 週次レポートは dreamnight.net.cn で公開
 
 ---
 

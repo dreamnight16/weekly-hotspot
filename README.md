@@ -28,7 +28,7 @@ Weibo / Zhihu / Hacker News
   ↓ Phases 1-5: dialectical analysis + empirical checks (optional LLM)
   ↓ Claim typing → revision (KEEP / QUALIFY / REWRITE / REMOVE)
   ↓ Publication gate: ALLOW / DEGRADE / BLOCK
-Output → JSON + Markdown → Blog-mizuki; weekly data → Astro site
+Output → JSON → web/src/data/weekly → Astro site
 ```
 
 ## Project Structure
@@ -105,7 +105,6 @@ Coverage returning `n/a` instead of 1.0 is deliberate: an empty high-risk set is
 ```bash
 # Optional: enables the analysis phases
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -136,7 +135,7 @@ python weekly-cli/evaluation/holdout.py
 
 ### Automated run
 
-`.github/workflows/weekly-analysis.yml` runs weekly and writes the result to Blog-mizuki. Optional GitHub Secrets: `DEEPSEEK_API_KEY`, `BLOG_PAT`. If `BLOG_PAT` is missing or cannot read `Blog-mizuki`, the blog push is skipped and the web data is still committed.
+`.github/workflows/weekly-analysis.yml` runs weekly and commits the JSON output to `web/src/data/weekly/`. The only optional GitHub Secret is `DEEPSEEK_API_KEY`; without it the workflow publishes the evidence-only report.
 
 ## Tech Stack
 
@@ -156,7 +155,6 @@ python weekly-cli/evaluation/holdout.py
 ## Related
 
 - [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — Shared utilities used by this project
-- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — Weekly reports published at dreamnight.net.cn
 
 ---
 

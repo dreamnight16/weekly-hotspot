@@ -33,38 +33,21 @@ curl -H "Authorization: Bearer $DEEPSEEK_API_KEY" https://api.deepseek.com/v1/mo
 
 ---
 
-## 博客推送失败
-
-**现象：** GitHub Actions 每周工作流在 Push 步骤失败。
-
-**原因：**
-- `BLOG_PAT` 过期（Personal Access Token）
-- Blog-mizuki 仓库的写入权限未授予
-- 分支冲突
-
-**解决：**
-1. 重新生成 PAT：Settings → Developer settings → Tokens (classic) → 勾选 `repo` scope
-2. 更新 GitHub Secrets 中的 `BLOG_PAT`
-3. 检查 PAT 是否对 `dreamnight16/Blog-mizuki` 仓库有效
-
----
-
 ## 输出文件未生成
 
-**现象：** 流水线运行成功但 JSON/Markdown 没有出现在预期位置。
+**现象：** 流水线运行成功但 JSON 没有出现在预期位置。
 
 **原因：**
-- `BLOG_CONTENT_DIR` 路径配置错误
-- 路径在用户目录之外的路径安全校验被触发
+- `WEB_DATA_DIR` 路径配置错误
 - 磁盘空间不足
 - 目录权限不足
 
 **检查路径：**
 ```bash
-python -c "from config import BLOG_CONTENT_DIR; print(BLOG_CONTENT_DIR)"
+python -c "from config import WEB_DATA_DIR; print(WEB_DATA_DIR)"
 ```
 
-如果手动设置了 `BLOG_CONTENT_DIR`，确保它在用户主目录下（`config.py` 的安全校验）。
+默认输出目录是仓库内的 `web/src/data/weekly/`；手动设置 `WEB_DATA_DIR` 时以该值为准。
 
 ---
 

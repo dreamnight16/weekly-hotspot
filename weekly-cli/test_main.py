@@ -115,7 +115,6 @@ def test_main_writes_evidence_report_without_model(tmp_path, monkeypatch, missin
 
     output_dir = tmp_path / "weekly"
     monkeypatch.setattr(main_module, "DEEPSEEK_API_KEY", "test-key" if missing_sdk else "")
-    monkeypatch.setattr(main_module, "BLOG_CONTENT_DIR", output_dir)
     monkeypatch.setattr(main_module, "WEB_DATA_DIR", output_dir)
     events = [{
         "title": "测试素材",
@@ -132,9 +131,8 @@ def test_main_writes_evidence_report_without_model(tmp_path, monkeypatch, missin
     payload = json.loads(json_files[0].read_text(encoding="utf-8"))
     assert payload["metadata"]["modelVersions"] == {}
     assert payload["events"][0]["sourceUrl"] == "https://example.com/source"
-    article = (tmp_path / "posts" / json_files[0].stem / "index.md").read_text(encoding="utf-8")
-    assert "未进行模型分析" in article
-    assert "https://example.com/source" in article
+    assert "未生成模型分析结论" in payload["phase1"]["phaseSummary"]
+    assert not (tmp_path / "posts").exists()
 
 
 @pytest.mark.unit
@@ -160,7 +158,6 @@ def test_model_stage_preserves_scraper_source_url(model_url):
 def test_evidence_report_keeps_cost_of_completed_model_calls(tmp_path, monkeypatch):
     import main as main_module
 
-    monkeypatch.setattr(main_module, "BLOG_CONTENT_DIR", tmp_path / "weekly")
     monkeypatch.setattr(main_module, "WEB_DATA_DIR", tmp_path / "weekly")
     main_module._write_evidence_report(
         [{"title": "测试素材"}], False, False, total_cost=0.25,

@@ -28,7 +28,7 @@
   ↓ Phase 1-5：辯證分析 + 經驗檢驗（可選模型）
   ↓ 斷言分類 → 修訂（KEEP / QUALIFY / REWRITE / REMOVE）
   ↓ 發布閘門：ALLOW / DEGRADE / BLOCK
-輸出 → JSON + Markdown → Blog-mizuki；每週資料 → Astro 網站
+輸出 → JSON → web/src/data/weekly → Astro 網站
 ```
 
 ## 專案結構
@@ -105,7 +105,6 @@ web/                     # Astro 靜態網站
 ```bash
 # 可選：啟用分析階段
 export DEEPSEEK_API_KEY=sk-your-key
-export BLOG_CONTENT_DIR="$HOME/Documents/Blog-mizuki/src/content/weekly"
 
 python -m pip install -r weekly-cli/requirements.txt
 cd weekly-cli && python main.py
@@ -136,7 +135,7 @@ python weekly-cli/evaluation/holdout.py
 
 ### 自動執行
 
-`.github/workflows/weekly-analysis.yml` 每週執行，把結果寫入 Blog-mizuki。可選 GitHub Secrets：`DEEPSEEK_API_KEY`、`BLOG_PAT`。如果 `BLOG_PAT` 缺失或無法讀取 `Blog-mizuki`，跳過部落格推送，Web 資料仍會提交。
+`.github/workflows/weekly-analysis.yml` 每週執行，把 JSON 結果提交到 `web/src/data/weekly/`。可選的 GitHub Secret 只有 `DEEPSEEK_API_KEY`；未設定時輸出僅含證據整理的報告。
 
 ## 技術棧
 
@@ -156,7 +155,6 @@ python weekly-cli/evaluation/holdout.py
 ## 相關專案
 
 - [chinese-scraper-utils](https://github.com/dreamnight16/chinese-scraper-utils) — 本專案使用的通用工具庫
-- [Blog-mizuki](https://github.com/dreamnight16/Blog-mizuki) — 每週報告發布在 dreamnight.net.cn
 
 ---
 

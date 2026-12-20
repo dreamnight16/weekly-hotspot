@@ -576,7 +576,3 @@ export function eventTitles(week: Week): Map<string, { title: string; href?: str
   for (const e of week.events) map.set(String(e.id), { title: e.title, href: `#evt-${e.id}` });
   return map;
 }
-
-export function blogPostUrl(id: string): string {
-  return `https://blog.dreamnight.net.cn/posts/${id.toLowerCase()}/`;
-}

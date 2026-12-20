@@ -8,7 +8,7 @@ Phase 3: Dialectical Unfolding (parallel per-event + adversarial review)
 Phase 4: Historical Positioning (dialectical + empirical connections + causal loops)
 Phase 5: Practice Orientation (dialectical + empirical scenario planning)
 
-Output: WeeklyIssue JSON + five-phase Markdown article
+Output: WeeklyIssue JSON in web/src/data/weekly/
 """
 
 from __future__ import annotations
@@ -31,7 +31,6 @@ from config import (
     DEEPSEEK_API_KEY,
     DEEPSEEK_MODEL_DIALECTICAL,
     DEEPSEEK_MODEL_EMPIRICAL,
-    BLOG_CONTENT_DIR,
     WEB_DATA_DIR,
     setup_logging,
     get_logger,
@@ -49,20 +48,12 @@ from empirical.scenarios import plan_scenarios
 from empirical.scorer import score_event
 from empirical.verifier import verify_evidence
 from merger import merge_phase
-from narrative.article import (
-    assemble_article,
-    build_article_context,
-    generate_article,
-    generate_narrative_article,
-)
 from narrative.revision import apply_revisions, summarise_records
 from quality import (
     is_quality_event,
     prune_residual_risk,
     publication_gate,
-    sanitize_narrative,
     scan_residual_risk,
-    scan_text_risk,
 )
 from evidence.claims import extract_claims
 from evidence.collector import collect_dossier, dossier_to_text
@@ -638,14 +629,8 @@ def _write_outputs(
     issue: WeeklyIssue,
     events_payload: list[dict],
     phase_payloads: dict[str, Any] | None = None,
-    article_body: str | None = None,
 ) -> None:
-    """Write the JSON and Markdown forms of an issue.
-
-    `article_body` is the narrative section.  When it is absent the
-    deterministic five-phase rendering is used instead, so a failed narrative
-    degrades to a weaker article rather than to no article.
-    """
+    """Write the JSON form of an issue to WEB_DATA_DIR."""
     phase_payloads = phase_payloads or {}
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
     json_path = WEB_DATA_DIR / f"{issue.id}.json"
@@ -677,17 +662,7 @@ def _write_outputs(
         encoding="utf-8",
     )
 
-    blog_root = BLOG_CONTENT_DIR.parent
-    posts_dir = blog_root / "posts" / issue.id
-    posts_dir.mkdir(parents=True, exist_ok=True)
-    article_path = posts_dir / "index.md"
-    if article_body:
-        markdown = assemble_article(issue, article_body)
-    else:
-        markdown = generate_article(issue, blog_root)
-    article_path.write_text(markdown, encoding="utf-8")
     logger.info("输出 JSON: %s", json_path)
-    logger.info("输出文章: %s", article_path)
     logger.info("共 %d 个素材事件", len(events_payload))
 
 
@@ -1111,29 +1086,6 @@ def main(argv: list[str] | None = None) -> None:
         logger.info("API 费用: $%.4f", total_cost)
         return
 
-    # ---- Article: LLM narrative over the validated claims, else the template.
-    article_body: str | None = None
-    if gate.decision != "BLOCK":
-        context = build_article_context(
-            issue, claims_by_event, list(dossiers.values()), gate,
-            story_notes=tracking_notes,
-        )
-        article_body = generate_narrative_article(
-            dialectical_client, issue, context, gate=gate,
-        )
-        if article_body:
-            article_body, notes = sanitize_narrative(article_body)
-            remaining = scan_text_risk(article_body) if notes else []
-            if remaining:
-                logger.warning(
-                    "  正文仍残留 %d 条高风险断言，回退为模板渲染", len(remaining)
-                )
-                article_body = None
-            elif notes:
-                logger.info("  正文安全网修正 %d 处表述", len(notes))
-        else:
-            logger.info("  叙事生成不可用，使用模板渲染")
-
     _write_outputs(
         issue,
         quality_events,
@@ -1143,7 +1095,6 @@ def main(argv: list[str] | None = None) -> None:
             "phase4": p4_final,
             "phase5": p5_final,
         },
-        article_body=article_body,
     )
     logger.info("API 费用: $%.4f", total_cost)
 

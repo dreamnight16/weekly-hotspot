@@ -4,7 +4,7 @@ import EventCard from '../../components/EventCard.astro';
 import WeekSummary from '../../components/WeekSummary.astro';
 import WeekV3 from '../../components/WeekV3.astro';
 import WeekV2 from '../../components/WeekV2.astro';
-import { weeks, neighbours, blogPostUrl, type Week } from '../../lib/weeks';
+import { weeks, neighbours, type Week } from '../../lib/weeks';
 
 export function getStaticPaths() {
   return weeks.map((week) => ({
@@ -68,10 +68,6 @@ const nav = [
             <div><dt>数据代际</dt><dd>{generationLabel}</dd></div>
             <div><dt>覆盖日期</dt><dd>{week.start} — {week.end}</dd></div>
           </dl>
-          <a class="dndl-btn dndl-btn--outline dndl-btn--block" href={blogPostUrl(week.id)} target="_blank" rel="noopener">
-            博客文章
-            <svg aria-hidden="true" focusable="false"><use href="/vendor/dndl4/assets/icons.svg#i-external"></use></svg>
-          </a>
           {week.generation === 'v2' && (
             <p class="hs-note">本期为 v2 五阶段结构，没有断言核验档案与生成记录。</p>
           )}

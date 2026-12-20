@@ -14,11 +14,13 @@ def test_api_key_is_set():
 
 
 @pytest.mark.unit
-def test_blog_content_dir_resolves_within_home():
-    """Default blog dir resolves under user home."""
-    resolved = config.BLOG_CONTENT_DIR.resolve()
-    home = Path.home()
-    assert str(resolved).startswith(str(home))
+def test_web_data_dir_defaults_to_site_data_dir():
+    """Default output is the weekly data directory of the Astro site."""
+    repo_root = Path(__file__).resolve().parent.parent
+    expected = repo_root / "web" / "src" / "data" / "weekly"
+    if "WEB_DATA_DIR" in os.environ:
+        expected = Path(os.environ["WEB_DATA_DIR"])
+    assert config.WEB_DATA_DIR == expected
 
 
 @pytest.mark.unit
@@ -35,9 +37,6 @@ def test_models_configured():
 
 
 @pytest.mark.unit
-def test_path_safety_reject_outside_home(monkeypatch):
-    """The path safety check logic detects out-of-home paths."""
-    # Test fixture: a path outside $HOME, not an actual temp directory.
-    outside = Path("/tmp/evil/path/outside/home")  # nosec B108
-    home = Path.home()
-    assert not str(outside.resolve()).startswith(str(home))
+def test_blog_content_dir_is_not_configured():
+    """Weekly output no longer targets Blog-mizuki content."""
+    assert not hasattr(config, "BLOG_CONTENT_DIR")
